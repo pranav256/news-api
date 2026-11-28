@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Lulu Garcia-Navarro",
+      "content": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
+      "description": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
+      "publishedAt": "2026-11-28T14:48:44Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
+      "url": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/06/magazine/06mag-interview-pascal-05/06mag-interview-pascal-05-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Rachel Waldholz",
+      "content": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
+      "description": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
+      "publishedAt": "2026-11-28T14:28:45Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+      "urlToImage": null
+    },
+    {
       "author": "Marc Santora",
       "content": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
       "description": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
@@ -61,7 +87,7 @@
         "id": "npr-news",
         "name": "NPR News"
       },
-      "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
       "urlToImage": null
     },
@@ -77,19 +103,6 @@
       "title": "Retail Therapy",
       "url": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/28themorning-nl/28themorning-nl-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Lulu Garcia-Navarro",
-      "content": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
-      "description": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
-      "publishedAt": "2026-11-28T10:15:09Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
-      "url": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/06/magazine/06mag-interview-pascal-05/06mag-interview-pascal-05-mediumSquareAt3X.jpg"
     },
     {
       "author": "Jason DeParle and Emily Kask",
@@ -573,6 +586,19 @@
       "urlToImage": null
     },
     {
+      "author": "Vanessa Romo",
+      "content": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.",
+      "description": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.",
+      "publishedAt": "2026-11-27T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
+      "urlToImage": null
+    },
+    {
       "author": "Sequoia Carrillo",
       "content": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.",
       "description": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.",
@@ -596,19 +622,6 @@
       },
       "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
       "url": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
-      "urlToImage": null
-    },
-    {
-      "author": "Vanessa Romo",
-      "content": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.",
-      "description": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.",
-      "publishedAt": "2026-11-27T10:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
       "urlToImage": null
     },
     {
@@ -2719,5 +2732,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 209
+  "totalResults": 210
 }
