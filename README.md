@@ -186,3 +186,7 @@ You can also dispatch the workflow manually from GitHub Actions.
 The scheduler uses a fine-grained GitHub token restricted to this repository
 with Actions read/write permission. **Renew the token in cron-job.org's
 Authorization header before December 28, 2026**, when the current token expires.
+
+## Author
+
+Built by **Pranav PK** (`@pranav256`) — [Portfolio](https://pranav256.vercel.app) · [GitHub](https://github.com/pranav256)
