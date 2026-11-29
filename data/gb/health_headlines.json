@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+      "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+      "publishedAt": "2026-11-29T14:37:52Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Why solo dining is a rising self-care trend",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png"
+    },
+    {
       "author": "Melody Schreiber",
       "content": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the country as social media influencers tout the medications and federal regulators remove black-box warnings. “There definitely seems to be a surge in dispensing as well as demand,” said Dana Sarnak, a sexual and reproductive health researcher at Johns Hopkins University and lead author of the study published in Jama last week. “It’s creating challenges for patients and adding to clinicians’ workload as they help patients locate supplies and consider alternatives.” Continue reading...",
       "description": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the country as social media influencers tout the medications and federal regulators remove black-box warnings. “There definitely seems to be a surge in dispensing as well as demand,” said Dana Sarnak, a sexual and reproductive health researcher at Johns Hopkins University and lead author of the study published in Jama last week. “It’s creating challenges for patients and adding to clinicians’ workload as they help patients locate supplies and consider alternatives.” Continue reading...",
@@ -38,19 +51,6 @@
       "title": "Heal with the Princess of Wales",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035ltp?at_medium=RSS&at_campaign=rss",
       "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppg4rk.jpg"
-    },
-    {
-      "author": null,
-      "content": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "publishedAt": "2026-11-29T10:42:17Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Table for one: Why my self-care treat is a fancy meal on my own",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png"
     },
     {
       "author": "Morwenna Ferrier",
@@ -1421,7 +1421,7 @@
   "articles_count": 109,
   "category": "health",
   "country": "gb",
-  "fetched_at": "2026-11-29T14:18:17.264627Z",
+  "fetched_at": "2026-11-29T15:18:29.651733Z",
   "providers": [
     "rss"
   ],

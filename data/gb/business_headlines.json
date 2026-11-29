@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+      "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+      "publishedAt": "2026-11-29T14:37:52Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Why solo dining is a rising self-care trend",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png"
+    },
+    {
       "author": "Eduardo Porter",
       "content": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang made his fortune in chips. Zara’s Amancio Ortega makes clothes. Rupert Murdoch owns rightwing TV. The heirs of Sam Walton’s Walmart empire made their billions from groceries. Continue reading...",
       "description": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang made his fortune in chips. Zara’s Amancio Ortega makes clothes. Rupert Murdoch owns rightwing TV. The heirs of Sam Walton’s Walmart empire made their billions from groceries. Continue reading...",
@@ -12,19 +25,6 @@
       "title": "Who will reap the riches of the AI Gilded Age?",
       "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
       "urlToImage": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=140&quality=85&auto=format&fit=max&s=31f1c0198818522221791103493857de"
-    },
-    {
-      "author": null,
-      "content": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "publishedAt": "2026-11-29T10:42:17Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Table for one: Why my self-care treat is a fancy meal on my own",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png"
     },
     {
       "author": null,
@@ -1629,7 +1629,7 @@
   "articles_count": 125,
   "category": "business",
   "country": "gb",
-  "fetched_at": "2026-11-29T14:18:17.264627Z",
+  "fetched_at": "2026-11-29T15:18:29.651733Z",
   "providers": [
     "rss"
   ],
