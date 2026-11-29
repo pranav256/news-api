@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Alexander Nazaryan",
+      "content": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.",
+      "description": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.",
+      "publishedAt": "2026-11-29T10:01:03Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Can Exposure to Black Mold Really Induce Murderous Rage?",
+      "url": "https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/28/science/28sci-mold-rage/28sci-mold-rage-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Sara Talpos",
       "content": "The peptide epitalon is now available by prescription in the United States. Its origin story starts with a Soviet meat-processing plant.",
       "description": "The peptide epitalon is now available by prescription in the United States. Its origin story starts with a Soviet meat-processing plant.",
@@ -651,19 +664,6 @@
       "urlToImage": "https://media.wired.com/photos/6afec80a658c126f4fca9f94/191:100/w_1280,c_limit/Abiotic-metabolism%20cr-Samuel%20Velasco-Lede.jpg"
     },
     {
-      "author": "Kenneth Chang and Siobhan Roberts",
-      "content": "If confirmed, the proof of the Riemann hypothesis would cement the sense that A.I. might be capable of mastering any problem in the field.",
-      "description": "If confirmed, the proof of the Riemann hypothesis would cement the sense that A.I. might be capable of mastering any problem in the field.",
-      "publishedAt": "2026-11-21T16:52:42Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Anthropic Mathematician Claims to Solve Riemann Hypothesis With Help From Claude",
-      "url": "https://www.nytimes.com/2026/11/20/science/anthropic-ai-math-riemann-hypothesis.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/20/multimedia/20SCI-AI-RIEMANN-01-jtkm/20SCI-AI-RIEMANN-01-jtkm-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Nathan Rott",
       "content": "Scientists were able to sequence the entire genome of a whale using samples of its snot. They used sharp flying skills and commercial drones affixed with petri dishes to collect the samples.",
       "description": "Scientists were able to sequence the entire genome of a whale using samples of its snot. They used sharp flying skills and commercial drones affixed with petri dishes to collect the samples.",
@@ -758,7 +758,7 @@
   "articles_count": 58,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-11-29T09:18:23.972157Z",
+  "fetched_at": "2026-11-29T10:18:35.528938Z",
   "providers": [
     "rss"
   ],
