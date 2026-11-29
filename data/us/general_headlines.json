@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Chandelis Duster",
+      "content": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "description": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "publishedAt": "2026-11-29T02:03:19Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "urlToImage": null
+    },
+    {
+      "author": "Amy Graff",
+      "content": "The storm could bring the biggest rainfall event of the season so far to Southern California and lead to flooding and mudslides, forecasters said.",
+      "description": "The storm could bring the biggest rainfall event of the season so far to Southern California and lead to flooding and mudslides, forecasters said.",
+      "publishedAt": "2026-11-29T01:37:53Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Powerful Storm Is Poised to Inundate Southern California Next Week",
+      "url": "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/28/multimedia/28wea-california-mzhl/28wea-california-mzhl-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Aaron Boxerman",
       "content": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
       "description": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
@@ -2913,10 +2939,10 @@
       "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6afb96c11f41c-1794873025.jpg?resize=1920%2C1440"
     }
   ],
-  "articles_count": 224,
+  "articles_count": 226,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-11-29T01:18:20.614022Z",
+  "fetched_at": "2026-11-29T02:18:36.776165Z",
   "providers": [
     "rss"
   ],
