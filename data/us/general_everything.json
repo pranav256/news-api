@@ -1,10 +1,23 @@
 {
   "articles": [
     {
+      "author": "Troy Closson",
+      "content": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
+      "description": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
+      "publishedAt": "2026-11-29T20:56:58Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Gen Z New Yorkers Can’t Afford to Skip This Line",
+      "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/24/multimedia/24met-jobs-line1-01-tzjm/24met-jobs-line1-01-tzjm-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Jim Farber",
       "content": "He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.",
       "description": "He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.",
-      "publishedAt": "2026-11-29T19:44:37Z",
+      "publishedAt": "2026-11-29T20:55:49Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -12,6 +25,19 @@
       "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
       "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
       "urlToImage": "https://static01.nyt.com/images/2026/10/13/obituaries/00love_mike-group/00love_mike-group-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Benjamin Oreskes",
+      "content": "Andrea Stewart-Cousins had been unanimously re-elected as leader weeks before her sudden death on Friday. Several lawmakers are jousting to replace her.",
+      "description": "Andrea Stewart-Cousins had been unanimously re-elected as leader weeks before her sudden death on Friday. Several lawmakers are jousting to replace her.",
+      "publishedAt": "2026-11-29T20:21:37Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Who Might Be the Next Leader of the New York State Senate?",
+      "url": "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/29/multimedia/29met-albany-power-vacuum-phfg/29met-albany-power-vacuum-phfg-mediumSquareAt3X.jpg"
     },
     {
       "author": "Ben Sisario",
@@ -324,19 +350,6 @@
       "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
       "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Troy Closson",
-      "content": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
-      "description": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
-      "publishedAt": "2026-11-29T08:00:11Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Apply for Jobs in Person? Young New Yorkers Can’t Wait to Line Up.",
-      "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/24/multimedia/24met-jobs-line1-01-tzjm/24met-jobs-line1-01-tzjm-mediumSquareAt3X.jpg"
     },
     {
       "author": "Chloe Veltman",
@@ -3901,10 +3914,10 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/17/multimedia/00bizsun-retiring-save-01-v2-kqfw/00bizsun-retiring-save-01-v2-kqfw-mediumSquareAt3X-v3.jpg"
     }
   ],
-  "articles_count": 300,
+  "articles_count": 301,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-11-29T20:18:35.408604Z",
+  "fetched_at": "2026-11-29T21:18:11.134916Z",
   "providers": [
     "rss"
   ],
