@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Staff writers",
+      "content": "The Australian sharemarket has opened higher with mining stocks leading the way in early trade.",
+      "description": "The Australian sharemarket has opened higher with mining stocks leading the way in early trade.",
+      "publishedAt": "2026-11-29T23:48:05Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "ASX rises, miners jump as AI trade comes alive",
+      "url": "https://www.smh.com.au/business/markets/asx-set-to-rise-as-wall-street-bounces-higher-20261130-p61i9w.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.3022%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_68/t_crop_custom/q_86%2Cf_auto/5eaa7517b1a6b66fb09b2e31963320254c5489db"
+    },
+    {
+      "author": "Kavina Kumar and Abbey Halter",
+      "content": "A new fertiliser manufacturing plant approved in outback Queensland aims to turn locally mined phosphate into fertiliser for Australian farmers, reducing reliance on overseas imports and strengthening the nation's food security.",
+      "description": "A new fertiliser manufacturing plant approved in outback Queensland aims to turn locally mined phosphate into fertiliser for Australian farmers, reducing reliance on overseas imports and strengthening the nation's food security.",
+      "publishedAt": "2026-11-29T23:48:02Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Outback fertiliser plant aims to reduce Australia's reliance on imports",
+      "url": "https://www.abc.net.au/news/2026-11-30/outback-queensland-fertiliser-plant-approved-reduce-imports/107435114",
+      "urlToImage": null
+    },
+    {
       "author": "Jen McCutcheon",
       "content": "Indigenous students from western NSW have been given an opportunity to explore careers in aviation.",
       "description": "Indigenous students from western NSW have been given an opportunity to explore careers in aviation.",
@@ -9,7 +35,7 @@
         "id": "abc-news-australia",
         "name": "ABC News Australia"
       },
-      "title": "Four Indigenous students take to the skies as they pursue aviation dreams",
+      "title": "Indigenous students take to the skies in pursuit of aviation dreams",
       "url": "https://www.abc.net.au/news/2026-11-30/indigenous-students-aviation-training-pilot-careers/107429406",
       "urlToImage": null
     },
@@ -77,19 +103,6 @@
       "title": "Employers that failed workplace gender reporting laws named",
       "url": "https://www.abc.net.au/news/2026-11-30/employers-which-failed-workplace-gender-reporting-laws-named/107434770",
       "urlToImage": null
-    },
-    {
-      "author": "Damian Troise",
-      "content": "Stocks jumped on Wall Street and nudged the market to its strongest week in more than a year, despite several days of erratic swings.",
-      "description": "Stocks jumped on Wall Street and nudged the market to its strongest week in more than a year, despite several days of erratic swings.",
-      "publishedAt": "2026-11-29T18:18:39Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "ASX set to rise as AI trade comes alive on Wall Street",
-      "url": "https://www.smh.com.au/business/markets/asx-set-to-rise-as-wall-street-bounces-higher-20261130-p61i9w.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_132%2C$y_234/t_crop_custom/q_86%2Cf_auto/a535b34fa4288175ec5a2a0ce8ca894baafcc0e6"
     },
     {
       "author": "Clancy Yeates",
@@ -2666,10 +2679,10 @@
       "urlToImage": "https://i.guim.co.uk/img/media/58dd92d6c0ca3ceae07489520d9833605e415eb7/33_0_1748_1399/master/1748.jpg?width=140&quality=85&auto=format&fit=max&s=6ff5ee8e79217555965e6f8035b8acab"
     }
   ],
-  "articles_count": 205,
+  "articles_count": 206,
   "category": "business",
   "country": "au",
-  "fetched_at": "2026-11-29T23:18:22.318640Z",
+  "fetched_at": "2026-11-30T00:18:31.726516Z",
   "providers": [
     "rss"
   ],
