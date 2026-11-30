@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Geoff Brumfiel",
+      "content": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+      "description": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+      "publishedAt": "2026-11-30T20:10:35Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "urlToImage": null
+    },
+    {
       "author": "K. R. Callaway",
       "content": "And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.",
       "description": "And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.",
@@ -261,19 +274,6 @@
       "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2023/02/52674646862_dbe4378754_k-1152x648.jpg"
     },
     {
-      "author": "Cade Metz",
-      "content": "A rising technology based on “neutral atoms” has accelerated the competition — prompting many experts to believe that a usable machine could arrive this decade.",
-      "description": "A rising technology based on “neutral atoms” has accelerated the competition — prompting many experts to believe that a usable machine could arrive this decade.",
-      "publishedAt": "2026-11-23T19:55:42Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "The Race to Build a Quantum Computer Has Become a Sprint",
-      "url": "https://www.nytimes.com/2026/11/20/science/quantum-computer-neutral-atoms.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/19/multimedia/19SCI-QUANTUM-COMPUTING-stillpromo/19SCI-QUANTUM-COMPUTING-stillpromo-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Chico Harlan and Lisa Friedman",
       "content": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas.",
       "description": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas.",
@@ -402,25 +402,12 @@
       "title": "Far from home, Voyager 1 will soon be a 'light-day' from Earth",
       "url": "https://www.npr.org/2026/11/15/nx-s1-6041716/a-long-long-ways-from-home-voyager-1-is-now-farther-than-anything-man-has-sent-into-space",
       "urlToImage": null
-    },
-    {
-      "author": "The Associated Press",
-      "content": "The company's spacecraft returned to its Texas launchpad in dramatic fashion — by carefully lowering itself until two metal arms attached to the launch tower could secure it.",
-      "description": "The company's spacecraft returned to its Texas launchpad in dramatic fashion — by carefully lowering itself until two metal arms attached to the launch tower could secure it.",
-      "publishedAt": "2026-11-14T21:42:41Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "SpaceX successfully catches Starship and makes history",
-      "url": "https://www.npr.org/2026/11/14/g-s1-153786/spacex-successfully-catches-starship-and-makes-history",
-      "urlToImage": null
     }
   ],
-  "articles_count": 32,
+  "articles_count": 31,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-11-30T19:18:14.364437Z",
+  "fetched_at": "2026-11-30T20:18:43.620542Z",
   "providers": [
     "rss"
   ],

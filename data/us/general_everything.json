@@ -1,6 +1,58 @@
 {
   "articles": [
     {
+      "author": "Geoff Brumfiel",
+      "content": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+      "description": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+      "publishedAt": "2026-11-30T20:10:35Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "urlToImage": null
+    },
+    {
+      "author": "Nazaneen Ghaffar and Judson Jones",
+      "content": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
+      "description": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
+      "publishedAt": "2026-11-30T20:04:40Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
+      "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Hamed Aleaziz",
+      "content": "Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.",
+      "description": "Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.",
+      "publishedAt": "2026-11-30T19:39:30Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+      "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Christina Anderson and Jeffrey Gettleman",
+      "content": "A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.",
+      "description": "A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.",
+      "publishedAt": "2026-11-30T19:29:42Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
+      "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-sweden-government-01-zwvq/30int-sweden-government-01-zwvq-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Sarah Lyall",
       "content": "Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.",
       "description": "Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.",
@@ -25,32 +77,6 @@
       "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
       "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
       "urlToImage": "https://static01.nyt.com/images/2026/09/09/multimedia/30pol-rnc-wtk-hp-promo/30pol-rnc-wtk-hp-promo-mediumSquareAt3X-v2.jpg"
-    },
-    {
-      "author": "Hamed Aleaziz",
-      "content": "Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.",
-      "description": "Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.",
-      "publishedAt": "2026-11-30T18:08:55Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
-      "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Nazaneen Ghaffar and Judson Jones",
-      "content": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
-      "description": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
-      "publishedAt": "2026-11-30T18:07:15Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
-      "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg"
     },
     {
       "author": "Verena Hölzl, Aie Balagtas See and Jeanna Smialek",
@@ -4564,10 +4590,10 @@
       "urlToImage": "https://static01.nyt.com/images/2026/10/13/multimedia/00wea-california-elnino/00wea-california-elnino-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 351,
+  "articles_count": 353,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-11-30T19:18:14.364437Z",
+  "fetched_at": "2026-11-30T20:18:43.620542Z",
   "providers": [
     "rss"
   ],
