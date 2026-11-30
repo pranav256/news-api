@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Ari Rabinovitch",
+      "content": "The Canadian economy saw solid growth of 2.2 per cent in the third quarter on an annualized basis despite shrinking 0.3 per cent in September compared to August, says StatCan.",
+      "description": "The Canadian economy saw solid growth of 2.2 per cent in the third quarter on an annualized basis despite shrinking 0.3 per cent in September compared to August, says StatCan.",
+      "publishedAt": "2026-11-30T14:11:09Z",
+      "source": {
+        "id": "global-news",
+        "name": "Global News"
+      },
+      "title": "Canada’s GDP grew by 2.2% in Q3 despite weaker September, says StatCan",
+      "url": "https://globalnews.ca/news/12171196/canada-gdp-september-q3/",
+      "urlToImage": "https://globalnews.ca/wp-content/uploads/2026/11/CP177196026-e1796045252934.jpg?quality=65&strip=all&w=720&h=480&crop=1"
+    },
+    {
+      "author": "Aaron D'Andrea",
+      "content": "York Regional Police say 11 people have been arrested after officers dismantled what they describe as an alleged murder-for-hire network.",
+      "description": "York Regional Police say 11 people have been arrested after officers dismantled what they describe as an alleged murder-for-hire network.",
+      "publishedAt": "2026-11-30T13:19:47Z",
+      "source": {
+        "id": "global-news",
+        "name": "Global News"
+      },
+      "title": "11 arrested as York police dismantle alleged murder-for-hire network",
+      "url": "https://globalnews.ca/news/12171195/york-police-project-playmaker-murder-for-hire/",
+      "urlToImage": "https://globalnews.ca/wp-content/uploads/2026/10/6c6625de93893cbdac10908ccdd58b50f02120f6ab6109c71af2e413ad6ebbe9_64f801.jpg?quality=65&strip=all&w=720&h=480&crop=1"
+    },
+    {
       "author": "globalnewsdigital",
       "content": "The CRA has revoked the charitable status of a B.C. charity after multiple audits revealed \"significant and systemic\" breaches of tax legislation dating back to the 1980s.",
       "description": "The CRA has revoked the charitable status of a B.C. charity after multiple audits revealed \"significant and systemic\" breaches of tax legislation dating back to the 1980s.",
@@ -110,8 +136,8 @@
       "description": "The conservative Popular Party, or PP, and the far-right Vox party secured a combined total well over the threshold of 176 seats needed to form government.",
       "publishedAt": "2026-11-30T00:01:01Z",
       "source": {
-        "id": "global-news",
-        "name": "Global News"
+        "id": "global-national",
+        "name": "Global National"
       },
       "title": "Spain’s Sanchez defeated by conservative, far-right parties in election",
       "url": "https://globalnews.ca/news/12170899/spain-election-results/",
@@ -123,8 +149,8 @@
       "description": "The foreign ministers called on the Palestinian Authority to organize legislative and presidential elections in the first quarter of next year.",
       "publishedAt": "2026-11-29T23:53:29Z",
       "source": {
-        "id": "global-news",
-        "name": "Global News"
+        "id": "global-national",
+        "name": "Global National"
       },
       "title": "Canada joins 7 countries in call for Palestinian elections early next year",
       "url": "https://globalnews.ca/news/12170897/canada-anand-urges-palestinian-elections-next-year/",
@@ -3005,5 +3031,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 231
+  "totalResults": 233
 }
