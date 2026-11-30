@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Johnny Diaz",
+      "content": "A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.",
+      "description": "A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.",
+      "publishedAt": "2026-11-30T21:09:09Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree",
+      "url": "https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30xp-gtaarrest-vpcg/30xp-gtaarrest-vpcg-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Joe Rennison and Eshe Nelson",
+      "content": "The S&P 500 had its worst monthly performance since March, despite a rally in the last week.",
+      "description": "The S&P 500 had its worst monthly performance since March, despite a rally in the last week.",
+      "publishedAt": "2026-11-30T21:05:29Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
+      "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Michael Levenson",
       "content": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
       "description": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
@@ -12,19 +38,6 @@
       "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
       "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30xp-collegeboard-zwpc/30xp-collegeboard-zwpc-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Joe Rennison and Eshe Nelson",
-      "content": "The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.",
-      "description": "The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.",
-      "publishedAt": "2026-11-30T19:44:01Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
-      "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg"
     },
     {
       "author": "Jordyn Holman",
@@ -1468,25 +1481,12 @@
       "title": "Nvidia stock has best day since May 2003, gaining nearly $1T in market cap after Jensen Huang is reinstated as CEO - Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/article/nvidia-stock-has-best-day-since-may-2003-gaining-nearly-1t-in-market-cap-after-jensen-huang-is-reinstated-as-ceo-212735744.html",
       "urlToImage": "https://s.yimg.com/lo/mysterio/api/fdb917782b1855d9c544cfa9291f57fca6bb138d0824e10ea650867ae03fa16e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-10%2F9d1fc1c2-e102-41a6-9c92-b0ed4f355e5a"
-    },
-    {
-      "author": "Willa Rubin",
-      "content": "A near-record number of people are expected to travel this Thanksgiving week — and they'll be paying more for it.",
-      "description": "A near-record number of people are expected to travel this Thanksgiving week — and they'll be paying more for it.",
-      "publishedAt": "2026-11-23T21:07:16Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "How the high cost of fuel is affecting Thanksgiving travel",
-      "url": "https://www.npr.org/2026/11/23/nx-s1-6042357/thanksgiving-travel-gas-airfare-prices",
-      "urlToImage": null
     }
   ],
   "articles_count": 114,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-11-30T20:18:43.620542Z",
+  "fetched_at": "2026-11-30T21:18:22.492070Z",
   "providers": [
     "rss"
   ],
