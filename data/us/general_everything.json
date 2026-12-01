@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "The Associated Press",
+      "content": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+      "description": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+      "publishedAt": "2026-12-01T01:47:24Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "North Korea's Kim Jong Un heads to China for first state visit",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+      "urlToImage": null
+    },
+    {
+      "author": "John Ismay and Jenna Ebbers",
+      "content": "Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.",
+      "description": "Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.",
+      "publishedAt": "2026-12-01T01:41:38Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Judge Delays Execution of Fort Hood Shooter",
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/arts/2026-11-30T153455Z_1420251621_RC28YOAQUUV9_RTRMADP_3_USA-MILITARY-EXECUTION/2026-11-30T153455Z_1420251621_RC28YOAQUUV9_RTRMADP_3_USA-MILITARY-EXECUTION-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Shawn McCreesh and Haiyun Jiang",
       "content": "The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.",
       "description": "The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.",
@@ -25,19 +51,6 @@
       "title": "An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.",
       "url": "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30nat-la-anxiety-gphj/30nat-la-anxiety-gphj-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "John Ismay and Jenna Ebbers",
-      "content": "Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.",
-      "description": "Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.",
-      "publishedAt": "2026-11-30T23:41:03Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Judge Delays Execution of Fort Hood Shooter",
-      "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-hasan-kwpz/30dc-hasan-kwpz-mediumSquareAt3X.jpg"
     },
     {
       "author": "Mihir Zaveri and Cassidy Jensen",
@@ -3823,10 +3836,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 294,
+  "articles_count": 295,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-01T01:18:26.945670Z",
+  "fetched_at": "2026-12-01T02:18:41.204293Z",
   "providers": [
     "rss"
   ],
