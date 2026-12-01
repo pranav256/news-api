@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
+      "description": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
+      "publishedAt": "2026-12-01T18:02:08Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "New children's hospital now £130m over budget, says whistleblower",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/e4cbf2d0-1098-11f0-b6ff-f7b4e8c1b1b9.jpg"
+    },
+    {
+      "author": "Guardian Staff",
+      "content": "People should not have to be experts to know who is operating on them, writes Tim Lane , the president of the Royal College of Surgeons of England Your investigation into backstreet cosmetic surgeons is a stark reminder of the dangers that patients face when cosmetic surgery is not properly regulated ( The bleph lady: Britain’s backstreet cosmetic surgeon, 26 November ). But there is another problem: the law itself does not ensure that doctors performing cosmetic surgery have specialist surgical training. General Medical Council and Care Quality Commission registration may sound reassuring on paper, but neither guarantees that the practitioner is a trained surgeon. Continue reading...",
+      "description": "People should not have to be experts to know who is operating on them, writes Tim Lane , the president of the Royal College of Surgeons of England Your investigation into backstreet cosmetic surgeons is a stark reminder of the dangers that patients face when cosmetic surgery is not properly regulated ( The bleph lady: Britain’s backstreet cosmetic surgeon, 26 November ). But there is another problem: the law itself does not ensure that doctors performing cosmetic surgery have specialist surgical training. General Medical Council and Care Quality Commission registration may sound reassuring on paper, but neither guarantees that the practitioner is a trained surgeon. Continue reading...",
+      "publishedAt": "2026-12-01T17:47:17Z",
+      "source": {
+        "id": "the-guardian",
+        "name": "The Guardian"
+      },
+      "title": "A dangerous gap in the law on cosmetic surgery | Letter",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/a-dangerous-gap-in-the-law-on-cosmetic-surgery",
+      "urlToImage": "https://i.guim.co.uk/img/media/8fb88dfcae8de31deb1991b56aae0f0dce51d4ae/0_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=b625f487a9882f59518f13c33bfc8b3f"
+    },
+    {
       "author": "Guardian Staff",
       "content": "According to the British Heart Foundation, the classic festive song has a CPR-friendly beat that could aid resuscitation Name: Last Christmas. Age: 42. Continue reading...",
       "description": "According to the British Heart Foundation, the classic festive song has a CPR-friendly beat that could aid resuscitation Name: Last Christmas. Age: 42. Continue reading...",
@@ -1237,19 +1263,6 @@
     },
     {
       "author": null,
-      "content": "Aberfoyle Medical Practice in Derry says its doctors are treating 60 patients each every day.",
-      "description": "Aberfoyle Medical Practice in Derry says its doctors are treating 60 patients each every day.",
-      "publishedAt": "2026-11-24T18:12:52Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "GP surgery suspends routine appointments due to 'tsunami' of demand",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pze6xn37o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca8/live/4160e700-e7e6-11f1-8b26-c1adae33e7f2.jpg"
-    },
-    {
-      "author": null,
       "content": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests.",
       "description": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests.",
       "publishedAt": "2026-11-24T00:00:47Z",
@@ -1574,10 +1587,10 @@
       "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b66e/live/35af95b0-22c4-11f1-934f-036468834728.jpg"
     }
   ],
-  "articles_count": 121,
+  "articles_count": 122,
   "category": "health",
   "country": "gb",
-  "fetched_at": "2026-12-01T17:18:50.517052Z",
+  "fetched_at": "2026-12-01T18:18:24.108717Z",
   "providers": [
     "rss"
   ],
