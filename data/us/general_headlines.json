@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Judson Jones",
+      "content": "Here are the key things to know about the storm hitting Southern California this week.",
+      "description": "Here are the key things to know about the storm hitting Southern California this week.",
+      "publishedAt": "2026-12-01T02:44:37Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
+      "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-intensity-vkjm/30wea-intensity-vkjm-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "The Associated Press",
       "content": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
       "description": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
@@ -77,19 +90,6 @@
       "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
       "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Judson Jones",
-      "content": "Here are the key things to know about the storm hitting Southern California this week.",
-      "description": "Here are the key things to know about the storm hitting Southern California this week.",
-      "publishedAt": "2026-11-30T23:35:00Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
-      "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-intensity-vkjm/30wea-intensity-vkjm-mediumSquareAt3X.jpg"
     },
     {
       "author": "Tony Romm and Carl Hulse",
@@ -236,8 +236,8 @@
     },
     {
       "author": "Geoff Brumfiel",
-      "content": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
-      "description": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+      "content": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+      "description": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
       "publishedAt": "2026-11-30T20:10:35Z",
       "source": {
         "id": "npr-news",
@@ -3839,7 +3839,7 @@
   "articles_count": 295,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-01T02:18:41.204293Z",
+  "fetched_at": "2026-12-01T03:18:30.269302Z",
   "providers": [
     "rss"
   ],
