@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Raymond Zhong",
+      "content": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
+      "description": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
+      "publishedAt": "2026-12-01T12:09:51Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
+      "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Carolyn Y. Johnson",
       "content": "Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.",
       "description": "Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.",
@@ -12,19 +25,6 @@
       "title": "‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s",
       "url": "https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/26/multimedia/00SCI-EARLY-ALZHEIMERS-01-ftgc/00SCI-EARLY-ALZHEIMERS-01-ftgc-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Raymond Zhong",
-      "content": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
-      "description": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
-      "publishedAt": "2026-12-01T05:01:06Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
-      "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg"
     },
     {
       "author": "Ari Daniel",
@@ -394,7 +394,7 @@
   "articles_count": 30,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-01T11:18:17.667080Z",
+  "fetched_at": "2026-12-01T12:18:48.241592Z",
   "providers": [
     "rss"
   ],
