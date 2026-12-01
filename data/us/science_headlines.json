@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Cade Metz",
+      "content": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+      "description": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+      "publishedAt": "2026-12-01T16:47:02Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+      "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01SCI-ENCRYPTION-QA-01-tfqw/01SCI-ENCRYPTION-QA-01-tfqw-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Carolyn Y. Johnson",
+      "content": "Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.",
+      "description": "Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.",
+      "publishedAt": "2026-12-01T16:44:26Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s",
+      "url": "https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/26/multimedia/00SCI-EARLY-ALZHEIMERS-01-ftgc/00SCI-EARLY-ALZHEIMERS-01-ftgc-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Christina Jewett",
+      "content": "Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.",
+      "description": "Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.",
+      "publishedAt": "2026-12-01T16:29:28Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner",
+      "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-fda-brenner-qwlh/01dc-fda-brenner-qwlh-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Raymond Zhong",
       "content": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
       "description": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
@@ -12,19 +51,6 @@
       "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
       "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Carolyn Y. Johnson",
-      "content": "Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.",
-      "description": "Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.",
-      "publishedAt": "2026-12-01T10:01:00Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s",
-      "url": "https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/26/multimedia/00SCI-EARLY-ALZHEIMERS-01-ftgc/00SCI-EARLY-ALZHEIMERS-01-ftgc-mediumSquareAt3X.jpg"
     },
     {
       "author": "Ari Daniel",
@@ -300,19 +326,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/25/multimedia/25sp-women-thompson-inyt-01-cmlp/25sp-women-thompson-inyt-01-cmlp-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Lisa Friedman and Chico Harlan",
-      "content": "With big diplomatic efforts faltering, smaller pacts, local leaders and booming clean energy take center stage.",
-      "description": "With big diplomatic efforts faltering, smaller pacts, local leaders and booming clean energy take center stage.",
-      "publishedAt": "2026-11-23T16:18:49Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "COP31 Climate Talks Broke Down. Now What?",
-      "url": "https://www.nytimes.com/2026/11/23/climate/cop31-collapse-what-next.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/23/multimedia/23CLI-COP31-WHAT-NOW-1-fpgh/23CLI-COP31-WHAT-NOW-1-fpgh-mediumSquareAt3X-v2.jpg"
-    },
-    {
       "author": "Julie Rovner",
       "content": "Several newly elected Democratic U.S. senators campaigned on Medicare for All. Could this be the time it actually gets traction?",
       "description": "Several newly elected Democratic U.S. senators campaigned on Medicare for All. Could this be the time it actually gets traction?",
@@ -323,19 +336,6 @@
       },
       "title": "'Medicare for all' is back on the drawing board. Does it stand a better chance this time?",
       "url": "https://www.npr.org/2026/11/23/nx-s1-6047706/health-medicare-for-all-chances",
-      "urlToImage": null
-    },
-    {
-      "author": "Emily Baumgaertner Nunn",
-      "content": "After centuries, the nature versus nurture debate still rages. Now the fight is over “missing heritability” — whether science can find a way to pinpoint inheritance in the human genome.",
-      "description": "After centuries, the nature versus nurture debate still rages. Now the fight is over “missing heritability” — whether science can find a way to pinpoint inheritance in the human genome.",
-      "publishedAt": "2026-11-23T12:10:26Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "When It Comes to Nature vs. Nurture, How Much Do Our Genes Matter?",
-      "url": "https://www.nytimes.com/2026/11/23/science/missing-heritability.html",
       "urlToImage": null
     },
     {
@@ -394,7 +394,7 @@
   "articles_count": 30,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-01T16:18:34.627949Z",
+  "fetched_at": "2026-12-01T17:18:50.517052Z",
   "providers": [
     "rss"
   ],
