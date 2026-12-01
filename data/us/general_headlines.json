@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Nazaneen Ghaffar and Judson Jones",
+      "content": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
+      "description": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
+      "publishedAt": "2026-12-01T05:13:12Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
+      "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Jason Horowitz",
+      "content": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
+      "description": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
+      "publishedAt": "2026-12-01T05:01:09Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+      "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-spain-assess-01-htlk/01int-spain-assess-01-htlk-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Raymond Zhong",
+      "content": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
+      "description": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
+      "publishedAt": "2026-12-01T05:01:06Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
+      "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Choe Sang-Hun",
       "content": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
       "description": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
@@ -103,19 +142,6 @@
       "title": "Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece",
       "url": "https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30met-flatbush-tkbl/30met-flatbush-tkbl-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Nazaneen Ghaffar and Judson Jones",
-      "content": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
-      "description": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
-      "publishedAt": "2026-11-30T23:37:13Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
-      "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg"
     },
     {
       "author": "Tony Romm and Carl Hulse",
@@ -3849,10 +3875,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 296,
+  "articles_count": 298,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-01T04:18:13.927482Z",
+  "fetched_at": "2026-12-01T05:18:35.005029Z",
   "providers": [
     "rss"
   ],
