@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Reece Rogers",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "urlToImage": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/master/pass/Cover%20-%20YouTube%20Recap.png"
+    },
+    {
       "author": "Manisha Krishnan",
       "content": null,
       "description": null,
@@ -63,7 +76,7 @@
       },
       "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
       "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X.jpg"
+      "urlToImage": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X-v2.jpg"
     },
     {
       "author": "Emmy Martin and Camille Cohen",
@@ -116,19 +129,6 @@
       "title": "Canadian government detects suspected AI-assisted cyberattack",
       "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
       "urlToImage": null
-    },
-    {
-      "author": "Louryn Strampe",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-01T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Loop Earplugs Discount Codes: 25% Off",
-      "url": "https://www.wired.com/story/loop-earplugs-discount-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png"
     },
     {
       "author": "Molly Higgins",
@@ -222,7 +222,7 @@
       "urlToImage": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png"
     },
     {
-      "author": "Molly Higgins",
+      "author": "Louryn Strampe",
       "content": null,
       "description": null,
       "publishedAt": "2026-12-01T06:00:00Z",
@@ -230,9 +230,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "Target Promo Code: $50 Off | December 2026",
-      "url": "https://www.wired.com/story/target-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg"
+      "title": "Loop Earplugs Discount Codes: 25% Off",
+      "url": "https://www.wired.com/story/loop-earplugs-discount-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png"
     },
     {
       "author": "Molly Higgins",
@@ -282,9 +282,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "Petlibro Offers: 30% Off in December 2026",
-      "url": "https://www.wired.com/story/petlibro-discount-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
+      "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+      "url": "https://www.wired.com/story/hr-block-coupon/",
+      "urlToImage": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg"
     },
     {
       "author": "Molly Higgins",
@@ -295,9 +295,22 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
-      "url": "https://www.wired.com/story/hr-block-coupon/",
-      "urlToImage": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg"
+      "title": "Target Promo Code: $50 Off | December 2026",
+      "url": "https://www.wired.com/story/target-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg"
+    },
+    {
+      "author": "Molly Higgins",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-01T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Petlibro Offers: 30% Off in December 2026",
+      "url": "https://www.wired.com/story/petlibro-discount-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
     },
     {
       "author": "Molly Taft",
@@ -3330,5 +3343,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 256
+  "totalResults": 257
 }

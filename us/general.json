@@ -1,10 +1,23 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.",
+      "description": "The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.",
+      "publishedAt": "2026-12-01T13:52:02Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "The 10 Best Books of 2026",
+      "url": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
+      "urlToImage": null
+    },
+    {
       "author": "David M. Halbfinger and Ronen Bergman",
       "content": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
       "description": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
-      "publishedAt": "2026-12-01T12:53:26Z",
+      "publishedAt": "2026-12-01T12:53:27Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -30,7 +43,7 @@
       "author": "Claire Moses",
       "content": "The school district, the country’s second largest, said it planned to continue to provide instruction and essential services.",
       "description": "The school district, the country’s second largest, said it planned to continue to provide instruction and essential services.",
-      "publishedAt": "2026-12-01T12:22:59Z",
+      "publishedAt": "2026-12-01T12:23:00Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -180,7 +193,7 @@
       },
       "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
       "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X.jpg"
+      "urlToImage": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X-v2.jpg"
     },
     {
       "author": "Catie Edmondson, David McCabe and Cecilia Kang",
@@ -191,7 +204,7 @@
         "id": "the-new-york-times",
         "name": "The New York Times"
       },
-      "title": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
+      "title": "Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill",
       "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-nvidia-hwvb/01dc-nvidia-hwvb-mediumSquareAt3X.jpg"
     },
@@ -261,19 +274,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/30/world/30int-icc-attack-top-art-wb/30int-icc-attack-top-art-wb-mediumSquareAt3X.jpg"
     },
     {
-      "author": null,
-      "content": "The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.",
-      "description": "The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.",
-      "publishedAt": "2026-12-01T10:00:43Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "The 10 Best Books of 2026",
-      "url": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
-      "urlToImage": null
-    },
-    {
       "author": "Annie Correal, José María León Cabrera and Eric Schmitt",
       "content": "U.S. forces blew up eight large fishing vessels off the coast of Ecuador, saying they were refueling drug boats. One boat’s crew described what happened.",
       "description": "U.S. forces blew up eight large fishing vessels off the coast of Ecuador, saying they were refueling drug boats. One boat’s crew described what happened.",
@@ -313,19 +313,6 @@
       "urlToImage": null
     },
     {
-      "author": "Maham Javaid",
-      "content": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
-      "description": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
-      "publishedAt": "2026-12-01T10:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-      "urlToImage": null
-    },
-    {
       "author": "Odette Yousef",
       "content": "Twenty-five years after the Sept. 11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
       "description": "Twenty-five years after the Sept. 11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
@@ -336,6 +323,19 @@
       },
       "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
       "url": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
+      "urlToImage": null
+    },
+    {
+      "author": "Maham Javaid",
+      "content": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+      "description": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
       "urlToImage": null
     },
     {
