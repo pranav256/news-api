@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Jeremy White",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-01T09:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
+      "url": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+      "urlToImage": "https://media.wired.com/photos/6b0e7ffdfbde81b736b2e52c/master/pass/KULTURELL_03.jpg"
+    },
+    {
       "author": "The Associated Press",
       "content": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
       "description": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
@@ -3446,10 +3459,10 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/23/multimedia/23dc-trump-nvidia-TOP-tbvl/23dc-trump-nvidia-TOP-tbvl-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 265,
+  "articles_count": 266,
   "category": "technology",
   "country": "us",
-  "fetched_at": "2026-12-01T08:18:22.143947Z",
+  "fetched_at": "2026-12-01T09:18:16.215732Z",
   "providers": [
     "rss"
   ],
