@@ -1,10 +1,36 @@
 {
   "articles": [
     {
+      "author": "The New York Times",
+      "content": "Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.",
+      "description": "Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.",
+      "publishedAt": "2026-12-02T04:01:00Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Michael Caine: A Life in Pictures",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01cul-caine-lip-jpqc/01cul-caine-lip-jpqc-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Catie Edmondson, David McCabe and Cecilia Kang",
+      "content": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
+      "description": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
+      "publishedAt": "2026-12-02T03:52:12Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X-v3.jpg"
+    },
+    {
       "author": "Robert Jimison and Ana Swanson",
       "content": "The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.",
       "description": "The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.",
-      "publishedAt": "2026-12-02T03:11:54Z",
+      "publishedAt": "2026-12-02T03:51:03Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -14,17 +40,17 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Catie Edmondson, David McCabe and Cecilia Kang",
-      "content": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
-      "description": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
-      "publishedAt": "2026-12-02T03:02:25Z",
+      "author": "Mack Liederman, Sejal Govindarao and Madison Malone Kircher",
+      "content": "Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.",
+      "description": "Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.",
+      "publishedAt": "2026-12-02T03:35:57Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
       },
-      "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
-      "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X-v3.jpg"
+      "title": "In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain",
+      "url": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01california-storm-venturacounty2-pcfw/01california-storm-venturacounty2-pcfw-mediumSquareAt3X-v2.jpg"
     },
     {
       "author": "Thomas L. Friedman",
@@ -103,19 +129,6 @@
       "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
       "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Nvidia-China-01-mtjp/01Biz-Nvidia-China-01-mtjp-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "The New York Times",
-      "content": "Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.",
-      "description": "Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.",
-      "publishedAt": "2026-12-02T00:48:43Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Michael Caine: A Life in Pictures",
-      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01cul-caine-lip-jpqc/01cul-caine-lip-jpqc-mediumSquareAt3X.jpg"
     },
     {
       "author": "Heather Knight",
@@ -4458,47 +4471,8 @@
       "title": "Late Night Rips Into Trump for Honoring Rudy Giuliani",
       "url": "https://www.nytimes.com/2026/11/25/arts/television/late-night-rips-into-trump-for-honoring-rudy-giuliani.html",
       "urlToImage": null
-    },
-    {
-      "author": "Stephen Witt",
-      "content": "If I were on the board at Nvidia, I would have voted to bring him back, too.",
-      "description": "If I were on the board at Nvidia, I would have voted to bring him back, too.",
-      "publishedAt": "2026-11-25T03:56:57Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Why Jensen Huang Was Reinstated at Nvidia",
-      "url": "https://www.nytimes.com/2026/11/24/opinion/jensen-huang-nvidia-ceo-reinstated.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/26/multimedia/24witt-vzbp/24witt-vzbp-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Ken Belson",
-      "content": "Mrs. Ford, who took over the team after the 2014 death of her husband, William Clay Ford Sr., was one of a handful of female owners in the N.F.L.",
-      "description": "Mrs. Ford, who took over the team after the 2014 death of her husband, William Clay Ford Sr., was one of a handful of female owners in the N.F.L.",
-      "publishedAt": "2026-11-25T03:52:08Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Martha Firestone Ford, Owner of Detroit Lions, Dies at 101",
-      "url": "https://www.nytimes.com/2026/11/24/business/martha-firestone-ford-dead.html",
-      "urlToImage": "https://static01.nyt.com/images/2021/02/22/obituaries/Ford-01/Ford-01-mediumSquareAt3X-v2.jpg"
-    },
-    {
-      "author": "Evan Halper, Quinn Glabicki and Hiroko Tabuchi",
-      "content": "Freezing temperatures threaten to make the chemicals even more unstable, while winds could carry a toxic lead plume up to 100 miles away.",
-      "description": "Freezing temperatures threaten to make the chemicals even more unstable, while winds could carry a toxic lead plume up to 100 miles away.",
-      "publishedAt": "2026-11-25T03:36:32Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Army’s Iowa Ammunition Plant Explosion on Schedule for Wednesday Morning",
-      "url": "https://www.nytimes.com/2026/11/24/climate/iowa-army-ammunition-plant-explostion.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/24/multimedia/24CLI-IOWA-BLAST-PRESS1-hwmf/24CLI-IOWA-BLAST-PRESS1-hwmf-mediumSquareAt3X.jpg"
     }
   ],
   "status": "ok",
-  "totalResults": 346
+  "totalResults": 344
 }
