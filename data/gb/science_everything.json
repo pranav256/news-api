@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+      "description": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+      "publishedAt": "2026-12-02T11:31:35Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3f1/live/b7509290-ee3e-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
       "author": "Ian Sample Science editor",
       "content": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope. The record-breaking mission studied 2.8bn stars and other celestial objects in the galaxy and beyond to produce a “goldmine” of information that researchers will pore over for decades to come. The data, more than 400 terabytes worth, was released on Wednesday. Continue reading...",
       "description": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come Astronomers have discovered dozens of dormant black holes and thousands of potential planets in more than a trillion observations of the Milky Way by the European Space Agency’s flagship Gaia space telescope. The record-breaking mission studied 2.8bn stars and other celestial objects in the galaxy and beyond to produce a “goldmine” of information that researchers will pore over for decades to come. The data, more than 400 terabytes worth, was released on Wednesday. Continue reading...",
@@ -38,19 +51,6 @@
       "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
       "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
       "urlToImage": "https://i.guim.co.uk/img/media/c06b060516c0fdcc85726fec881e0dedec4c66f8/907_0_6139_4912/master/6139.jpg?width=140&quality=85&auto=format&fit=max&s=a75fefb4e9151d75ffd72fc74529a216"
-    },
-    {
-      "author": null,
-      "content": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-      "description": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-      "publishedAt": "2026-12-02T02:37:27Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e55/live/30f0c5f0-ede7-11f1-8f7f-9f802976b4bc.jpg"
     },
     {
       "author": "Associated Press",
@@ -1330,7 +1330,7 @@
   "articles_count": 102,
   "category": "science",
   "country": "gb",
-  "fetched_at": "2026-12-02T11:18:14.204712Z",
+  "fetched_at": "2026-12-02T12:18:22.012726Z",
   "providers": [
     "rss"
   ],
