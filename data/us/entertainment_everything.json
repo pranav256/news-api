@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "The New York Times",
+      "content": "Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.",
+      "description": "Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.",
+      "publishedAt": "2026-12-02T00:48:43Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Michael Caine: A Life in Pictures",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01cul-caine-lip-jpqc/01cul-caine-lip-jpqc-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Ella Mitchell",
       "content": "Each year, Pantone selects a color representing the cultural zeitgeist. This year's pick is a blue-green hue meant to refresh",
       "description": "Each year, Pantone selects a color representing the cultural zeitgeist. This year's pick is a blue-green hue meant to refresh",
@@ -1873,10 +1886,10 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/24/arts/24cul-dwts-3/24cul-dwts-3-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 144,
+  "articles_count": 145,
   "category": "entertainment",
   "country": "us",
-  "fetched_at": "2026-12-02T00:18:19.828801Z",
+  "fetched_at": "2026-12-02T01:18:34.109519Z",
   "providers": [
     "rss"
   ],
