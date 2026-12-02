@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Will Knight",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-02T19:38:13Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "urlToImage": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg"
+    },
+    {
+      "author": "Paresh Dave, Caroline Haskins",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-02T19:33:33Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+      "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+      "urlToImage": "https://media.wired.com/photos/6b1056d6ae82a2773d699478/master/pass/Flock-Safety-Layoffs-Culture-2225774709.jpg"
+    },
+    {
+      "author": "Aruni Soni",
+      "content": "A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.",
+      "description": "A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.",
+      "publishedAt": "2026-12-02T19:14:52Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+      "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-ford-recall-bkjv/02biz-ford-recall-bkjv-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Tripp Mickle",
       "content": "In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.",
       "description": "In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.",
@@ -25,19 +64,6 @@
       "title": "California Judge Likely to Rule Against Tesla in Racism Case",
       "url": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
       "urlToImage": "https://static01.nyt.com/images/2026/10/29/multimedia/00biz-Tesla-trial-bpzm/00biz-Tesla-trial-bpzm-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Aruni Soni",
-      "content": "A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.",
-      "description": "A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.",
-      "publishedAt": "2026-12-02T18:10:14Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
-      "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-ford-recall-bkjv/02biz-ford-recall-bkjv-mediumSquareAt3X.jpg"
     },
     {
       "author": "Dhruv Mehrotra, Ali Winston",
@@ -100,7 +126,7 @@
         "id": "the-new-york-times",
         "name": "The New York Times"
       },
-      "title": "Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors",
+      "title": "Tim Teter, Nvidia’s Top Lawyer, Testifies to Congress Behind Closed Doors",
       "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg"
     },
@@ -3304,5 +3330,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 254
+  "totalResults": 256
 }
