@@ -1,10 +1,36 @@
 {
   "articles": [
     {
+      "author": "Melissa Kirsch",
+      "content": "Remember to breathe, home as time capsule and shopping music.",
+      "description": "Remember to breathe, home as time capsule and shopping music.",
+      "publishedAt": "2026-12-02T21:10:54Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "The Good List: 6 Things to Add Joy to Your Day",
+      "url": "https://www.nytimes.com/2026/12/02/briefing/02-the-good-list-downstate-breathing.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02-the-good-list-nl-lede/02-the-good-list-nl-lede-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Alex Williams",
+      "content": "A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.",
+      "description": "A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.",
+      "publishedAt": "2026-12-02T20:17:31Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.",
+      "url": "https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html",
+      "urlToImage": null
+    },
+    {
       "author": "Ted Loos",
       "content": "Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Art Center.",
       "description": "Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Art Center.",
-      "publishedAt": "2026-12-02T20:11:24Z",
+      "publishedAt": "2026-12-02T20:11:25Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -30,7 +56,7 @@
       "author": "Rachel Felder",
       "content": "The amount of art fairs worldwide has swelled, as has the price for galleries to participate. What’s the art world to do?",
       "description": "The amount of art fairs worldwide has swelled, as has the price for galleries to participate. What’s the art world to do?",
-      "publishedAt": "2026-12-02T20:06:07Z",
+      "publishedAt": "2026-12-02T20:06:08Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -82,7 +108,7 @@
       "author": "Calum Marsh and Alex Williams",
       "content": "The British actor had a voice everyone loved to imitate — including Caine himself.",
       "description": "The British actor had a voice everyone loved to imitate — including Caine himself.",
-      "publishedAt": "2026-12-02T19:26:50Z",
+      "publishedAt": "2026-12-02T19:26:51Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -102,19 +128,6 @@
       },
       "title": "Best Movies of 2026",
       "url": "https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html",
-      "urlToImage": null
-    },
-    {
-      "author": "Alex Williams",
-      "content": "A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.",
-      "description": "A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.",
-      "publishedAt": "2026-12-02T19:19:45Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.",
-      "url": "https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html",
       "urlToImage": null
     },
     {
@@ -714,6 +727,19 @@
       "title": "The Pianist Daniil Trifonov’s Repertoire Has No Limits",
       "url": "https://www.nytimes.com/2026/12/01/arts/music/daniil-trifonov-piano.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-daniil-trifonov-01-vzcp/06cul-daniil-trifonov-01-vzcp-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "A Martínez",
+      "content": "The hitmaking producer reflects on the gamble that changed his life, the thrill of an audience and the unexpected joys of fatherhood in his 70s.",
+      "description": "The hitmaking producer reflects on the gamble that changed his life, the thrill of an audience and the unexpected joys of fatherhood in his 70s.",
+      "publishedAt": "2026-12-01T09:45:14Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "David Foster, the man behind the world's biggest love songs, is still a piano man",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6032783/david-foster-kennedy-center-honors-piano-man",
+      "urlToImage": null
     },
     {
       "author": "A Martínez",
@@ -1874,5 +1900,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 144
+  "totalResults": 146
 }
