@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Andrew Ross Sorkin and Michael J. de la Merced",
+      "content": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+      "description": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+      "publishedAt": "2026-12-02T13:05:42Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+      "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Jack Ewing",
+      "content": "Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.",
+      "description": "Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.",
+      "publishedAt": "2026-12-02T13:00:05Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+      "url": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "urlToImage": null
+    },
+    {
       "author": "Francesca Regalado",
       "content": "The billionaire investor, who died on Tuesday at 96, favored long-term holdings in strong brands with loyal customers, like himself.",
       "description": "The billionaire investor, who died on Tuesday at 96, favored long-term holdings in strong brands with loyal customers, like himself.",
@@ -116,19 +142,6 @@
       "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
       "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
       "urlToImage": null
-    },
-    {
-      "author": "Andrew Ross Sorkin and Michael J. de la Merced",
-      "content": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
-      "description": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
-      "publishedAt": "2026-12-02T05:13:07Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-      "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg"
     },
     {
       "author": "Ana Swanson, Paul Abowd, Shawn Paik, Jon Hazell, Pierre Kattar and Thomas Vollkommer",
@@ -1273,25 +1286,12 @@
       "title": "What to know before using AI agents for Black Friday shopping",
       "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
       "urlToImage": null
-    },
-    {
-      "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount",
-      "content": "Jensen Huang may be running Nvidia again, but investors are losing faith in the artificial intelligence boom the chipmaker has underpinned.",
-      "description": "Jensen Huang may be running Nvidia again, but investors are losing faith in the artificial intelligence boom the chipmaker has underpinned.",
-      "publishedAt": "2026-11-25T12:53:55Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Why the Nvidia Rally Fizzled",
-      "url": "https://www.nytimes.com/2026/11/25/business/dealbook/nvidia-huang-ai-rally.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/25/multimedia/25db-nvda-kfvq/25db-nvda-kfvq-mediumSquareAt3X.jpg"
     }
   ],
   "articles_count": 99,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-02T12:18:22.012726Z",
+  "fetched_at": "2026-12-02T13:18:31.573153Z",
   "providers": [
     "rss"
   ],
