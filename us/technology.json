@@ -1,6 +1,58 @@
 {
   "articles": [
     {
+      "author": "Simon Hill",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Motorola Signature 27 Review: Daring and Decadent",
+      "url": "https://www.wired.com/review/motorola-signature-27/",
+      "urlToImage": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg"
+    },
+    {
+      "author": "Jason Parham",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "urlToImage": "https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/master/pass/IMG_1924.JPG"
+    },
+    {
+      "author": "Ej Dickson",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Farts Are Taking Over the Internet",
+      "url": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
+      "urlToImage": "https://media.wired.com/photos/6b108e13386974474b21671c/master/pass/Fart-Content-Culture.jpg"
+    },
+    {
+      "author": "Ali Watkins",
+      "content": "Unusual mass orders are a windfall for sellers. But some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+      "description": "Unusual mass orders are a windfall for sellers. But some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+      "publishedAt": "2026-12-03T13:39:41Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png"
+    },
+    {
       "author": "Ryan Mac",
       "content": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
       "description": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
@@ -181,19 +233,6 @@
       "title": "Jensen Huang Faces Senate Grilling in First Public Testimony",
       "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/NVIDIA-HEARING-01-lzqm/NVIDIA-HEARING-01-lzqm-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Ali Watkins",
-      "content": "Unusual mass orders are a windfall for sellers. But some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-      "description": "Unusual mass orders are a windfall for sellers. But some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-      "publishedAt": "2026-12-03T10:00:40Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png"
     },
     {
       "author": "Caroline Haskins",
@@ -638,6 +677,19 @@
       "urlToImage": null
     },
     {
+      "author": "Boutayna Chokrane",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-02T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "20% Off Brooks Promo Code | December 2026",
+      "url": "https://www.wired.com/story/brooks-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg"
+    },
+    {
       "author": "Molly Higgins",
       "content": null,
       "description": null,
@@ -662,19 +714,6 @@
       "title": "Office Depot Coupons: $20 Off December 2026",
       "url": "https://www.wired.com/story/office-depot-promo-codes/",
       "urlToImage": "https://media.wired.com/photos/66ea077039cb65abef27cd6f/master/pass/WIRED-Coupons-9.jpg"
-    },
-    {
-      "author": "Boutayna Chokrane",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-02T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "20% Off Brooks Promo Code | December 2026",
-      "url": "https://www.wired.com/story/brooks-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg"
     },
     {
       "author": "Molly Higgins",
@@ -3330,5 +3369,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 256
+  "totalResults": 259
 }
