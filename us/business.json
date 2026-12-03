@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "The New York Times",
+      "content": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+      "description": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+      "publishedAt": "2026-12-03T22:14:44Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+      "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/jensen-huang-senate-hearing-takeaways",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-takeaways-tqbg/03jensen-huang-live-takeaways-tqbg-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Ali Watkins",
+      "content": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+      "description": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+      "publishedAt": "2026-12-03T21:46:45Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png"
+    },
+    {
       "author": "Colby Smith",
       "content": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
       "description": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
@@ -17,7 +43,7 @@
       "author": "Kalley Huang",
       "content": "The chief executive of Nvidia revealed new details about his relationship with Alice Huang, whom U.S. officials believe to be an asset for Chinese intelligence.",
       "description": "The chief executive of Nvidia revealed new details about his relationship with Alice Huang, whom U.S. officials believe to be an asset for Chinese intelligence.",
-      "publishedAt": "2026-12-03T21:02:21Z",
+      "publishedAt": "2026-12-03T21:02:22Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -25,19 +51,6 @@
       "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
       "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-relationship-revelations-01-jbhc/03jensen-huang-live-relationship-revelations-01-jbhc-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Ali Watkins",
-      "content": "Unusual mass orders are a windfall for sellers. But some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-      "description": "Unusual mass orders are a windfall for sellers. But some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-      "publishedAt": "2026-12-03T20:56:18Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png"
     },
     {
       "author": "Maggie Haberman, Jonathan Swan and Julian E. Barnes",
@@ -1406,5 +1419,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 108
+  "totalResults": 109
 }
