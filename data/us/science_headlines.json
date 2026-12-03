@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Emily Anthes",
+      "content": "In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.",
+      "description": "In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.",
+      "publishedAt": "2026-12-03T10:03:35Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "The Filmmakers Training Their Lens on Polar Bears and People",
+      "url": "https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Erik Piepenburg",
+      "content": "The actor’s last Broadway show flopped 14 years ago. Now he is returning in a new musical that he hopes will “inject some energy back into the art form.”",
+      "description": "The actor’s last Broadway show flopped 14 years ago. Now he is returning in a new musical that he hopes will “inject some energy back into the art form.”",
+      "publishedAt": "2026-12-03T10:03:06Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Raúl Esparza Thinks ‘Galileo’ Is Worth the Risk",
+      "url": "https://www.nytimes.com/2026/12/03/theater/raul-esparza-galileo-broadway.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03cul-raul-esparza-whct/03cul-raul-esparza-whct-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Livia Albeck-Ripka and Loren Elliott",
       "content": "The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.",
       "description": "The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.",
@@ -313,19 +339,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/23/25SCI-HERA-ASTEROID-DARTCAM-78-cover/25SCI-HERA-ASTEROID-DARTCAM-78-cover-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Stella Raine Chu",
-      "content": "Excavated in 1956, “Rodhals Man” lived — and ate — at the cusp of one of the biggest shifts in human history, a new study says.",
-      "description": "Excavated in 1956, “Rodhals Man” lived — and ate — at the cusp of one of the biggest shifts in human history, a new study says.",
-      "publishedAt": "2026-11-24T17:31:16Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "This Danish Man Was a Rare Witness to the Agricultural Revolution",
-      "url": "https://www.nytimes.com/2026/11/24/science/rodhals-man-neolithic-farming-witness.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/19SCI-RODHALS-MAN-01-gwfc/19SCI-RODHALS-MAN-01-gwfc-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Ari Daniel",
       "content": "Ants disperse seeds, scavenge, turn soil and serve as a food source in their ecosystems. If local ants are displaced by invasive ants from elsewhere, the effects are widely felt.",
       "description": "Ants disperse seeds, scavenge, turn soil and serve as a food source in their ecosystems. If local ants are displaced by invasive ants from elsewhere, the effects are widely felt.",
@@ -404,10 +417,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 31,
+  "articles_count": 32,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-03T09:18:38.254531Z",
+  "fetched_at": "2026-12-03T10:18:32.446350Z",
   "providers": [
     "rss"
   ],
