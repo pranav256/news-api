@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "John Ismay",
+      "content": "Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009. The American Civil Liberties Union said it plans to appeal to the Supreme Court.",
+      "description": "Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009. The American Civil Liberties Union said it plans to appeal to the Supreme Court.",
+      "publishedAt": "2026-12-03T00:51:14Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-hasan-HFO-lqzc/00dc-hasan-HFO-lqzc-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Roger Lowenstein",
+      "content": "Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.",
+      "description": "Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.",
+      "publishedAt": "2026-12-03T00:41:16Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Warren Buffett’s Idea of Investing",
+      "url": "https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02lowenstein-buffett-qkhp/02lowenstein-buffett-qkhp-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Robert Jimison",
       "content": "While the party is united around ending the conflict, many Democratic senators appear reluctant to force a government shutdown over a proposal to cut off war funds.",
       "description": "While the party is united around ending the conflict, many Democratic senators appear reluctant to force a government shutdown over a proposal to cut off war funds.",
@@ -14,17 +40,17 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-dems-warfunding-pwfm/02dc-dems-warfunding-pwfm-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Roger Lowenstein",
-      "content": "Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.",
-      "description": "Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.",
-      "publishedAt": "2026-12-02T23:43:57Z",
+      "author": "Nina Totenberg",
+      "content": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+      "description": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+      "publishedAt": "2026-12-02T23:53:57Z",
       "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
+        "id": "npr-news",
+        "name": "NPR News"
       },
-      "title": "Warren Buffett Didn’t Change. That Was Good.",
-      "url": "https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02lowenstein-buffett-qkhp/02lowenstein-buffett-qkhp-mediumSquareAt3X.jpg"
+      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+      "urlToImage": null
     },
     {
       "author": "Alice Callahan and Dani Blum",
@@ -194,6 +220,19 @@
       "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
       "url": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-prexy-01-wpbc/30dc-prexy-01-wpbc-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Keith Collins and Michael J. de la Merced",
+      "content": "From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies.",
+      "description": "From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies.",
+      "publishedAt": "2026-12-02T21:32:40Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More",
+      "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html",
+      "urlToImage": null
     },
     {
       "author": "Ann E. Marimow and Abbie VanSickle",
@@ -4850,10 +4889,10 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-trump-econ-zmgl/25dc-trump-econ-zmgl-mediumSquareAt3X-v2.jpg"
     }
   ],
-  "articles_count": 373,
+  "articles_count": 376,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-03T00:18:31.804836Z",
+  "fetched_at": "2026-12-03T01:18:13.272543Z",
   "providers": [
     "rss"
   ],
