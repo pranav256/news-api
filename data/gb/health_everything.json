@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+      "description": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+      "publishedAt": "2026-12-03T23:02:29Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
+      "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45ea/live/e5aac1d0-495f-11f1-8cde-350b393d70a2.png"
+    },
+    {
       "author": "Denis Campbell Health policy editor",
       "content": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the number of people in beds because of flu than at the start of winter last year: 3,834 on average last week, compared with 1,718. That means that patients whose health has been badly affected by flu now occupy about 4% of the NHS’s 100,000 beds. Continue reading...",
       "description": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the number of people in beds because of flu than at the start of winter last year: 3,834 on average last week, compared with 1,718. That means that patients whose health has been badly affected by flu now occupy about 4% of the NHS’s 100,000 beds. Continue reading...",
@@ -1237,19 +1250,6 @@
     },
     {
       "author": null,
-      "content": "ME: Campaigners warn people 'can die' without changes to services",
-      "description": "ME: Campaigners warn people 'can die' without changes to services",
-      "publishedAt": "2026-11-26T23:00:19Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "My partner has ME and it's kept her in bed for five years",
-      "url": "https://www.bbc.co.uk/news/videos/cq8r7yld3jzlo?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a34/live/90693e80-e983-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "author": null,
       "content": "The Competitions and Market Authority says reforms are needed to make sure people get a fair deal.",
       "description": "The Competitions and Market Authority says reforms are needed to make sure people get a fair deal.",
       "publishedAt": "2026-11-26T14:19:32Z",
@@ -1551,7 +1551,7 @@
   "articles_count": 119,
   "category": "health",
   "country": "gb",
-  "fetched_at": "2026-12-03T22:18:45.901267Z",
+  "fetched_at": "2026-12-03T23:18:24.394697Z",
   "providers": [
     "rss"
   ],
