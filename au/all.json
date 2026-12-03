@@ -1,6 +1,97 @@
 {
   "articles": [
     {
+      "author": "Julia Kollewe",
+      "content": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography immediately, and eight of the largest technology companies backed the call. Andersen Cheng, a London-based cyber security entrepreneur and chief executive at Post-Quantum, agrees, but warns that migration “will take many years”. Two points need saying plainly. First, no one has publicly shown that RSA [encryption] is broken, and US agencies say there is no immediate, widespread threat. Second, that is no comfort. Adversaries are collecting encrypted traffic today so they can read it once the means exist. This is ‘harvest now, decrypt later’, a threat Post-Quantum identified in 2016. AI-assisted research, not only quantum computing, has shortened the time left for a safe migration. The research Anthropic published shows that no single family of mathematics should be trusted alone. For ten years we have warned that encrypted data stolen today will be read tomorrow. This week, tomorrow moved closer. Nobody should wait for proof that a system is broken, because by then the data is already gone. Start with what matters most, make it quantum-safe end to end, and keep a way to communicate when the main network cannot be trusted. Frontier SI [super intelligence] have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use”. NSS [national security systems], critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available. Today’s advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC’s advised timelines to post-quantum cryptography (PQC) migration , with a particular focus on completing the highest priority actions by 1 January 2031. Continue reading...",
+      "description": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography immediately, and eight of the largest technology companies backed the call. Andersen Cheng, a London-based cyber security entrepreneur and chief executive at Post-Quantum, agrees, but warns that migration “will take many years”. Two points need saying plainly. First, no one has publicly shown that RSA [encryption] is broken, and US agencies say there is no immediate, widespread threat. Second, that is no comfort. Adversaries are collecting encrypted traffic today so they can read it once the means exist. This is ‘harvest now, decrypt later’, a threat Post-Quantum identified in 2016. AI-assisted research, not only quantum computing, has shortened the time left for a safe migration. The research Anthropic published shows that no single family of mathematics should be trusted alone. For ten years we have warned that encrypted data stolen today will be read tomorrow. This week, tomorrow moved closer. Nobody should wait for proof that a system is broken, because by then the data is already gone. Start with what matters most, make it quantum-safe end to end, and keep a way to communicate when the main network cannot be trusted. Frontier SI [super intelligence] have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use”. NSS [national security systems], critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available. Today’s advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC’s advised timelines to post-quantum cryptography (PQC) migration , with a particular focus on completing the highest priority actions by 1 January 2031. Continue reading...",
+      "publishedAt": "2026-12-03T12:14:53Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "urlToImage": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=140&quality=85&auto=format&fit=max&s=727fac13989c1540b12b3e2d517ac610"
+    },
+    {
+      "author": null,
+      "content": "Global technology companies have called for the bolstering of internet security systems with a form of encryption aimed at limiting quantum computers from accessing sensitive data.",
+      "description": "Global technology companies have called for the bolstering of internet security systems with a form of encryption aimed at limiting quantum computers from accessing sensitive data.",
+      "publishedAt": "2026-12-03T12:04:32Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Tech companies issue joint encryption warning amid supercomputer fears",
+      "url": "https://www.abc.net.au/news/2026-12-03/tech-companies-ai-warning-about-encryption/107459512",
+      "urlToImage": null
+    },
+    {
+      "author": "Alex Daniel",
+      "content": "App capitalises on popularity of of secondhand clothes shopping, as it takes on eBay and Facebook Marketplace ‘Give every item a long life’: Vinted boss on how the site is moving beyond fashion Business live – latest updates Vinted, the secondhand sales app beloved by bargain hunters, is reportedly seeking a far from thrifty price tag of its own – with investors in fundraising talks that would value the company at €16bn (£13.4bn). Founded in 2008, the resale platform has become a popular alternative to eBay and Facebook Marketplace in Europe, having expanded into books, electronics and homeware in recent years. Continue reading...",
+      "description": "App capitalises on popularity of of secondhand clothes shopping, as it takes on eBay and Facebook Marketplace ‘Give every item a long life’: Vinted boss on how the site is moving beyond fashion Business live – latest updates Vinted, the secondhand sales app beloved by bargain hunters, is reportedly seeking a far from thrifty price tag of its own – with investors in fundraising talks that would value the company at €16bn (£13.4bn). Founded in 2008, the resale platform has become a popular alternative to eBay and Facebook Marketplace in Europe, having expanded into books, electronics and homeware in recent years. Continue reading...",
+      "publishedAt": "2026-12-03T11:58:19Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "Vinted could double its valuation to €16bn in new fundraising talks",
+      "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+      "urlToImage": "https://i.guim.co.uk/img/media/6d4b25cc5607708ecd711a05467709a1a4ba3725/702_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2ab9c354c9a7900819275c813310eac4"
+    },
+    {
+      "author": "Tom McIlroy and Patrick Commins",
+      "content": "Exclusive: The treasurer on the ‘disaster’ of the Victorian election, his commitment to property tax changes – and the bite of interest rates Jim Chalmers on Labor’s ‘disaster’ in Victoria and the government’s fight against inflation – Full Story podcast Get our daily political email , free app or daily news podcast The federal treasurer, Jim Chalmers , is preparing to unveil “quite substantial” cuts across six portfolio areas in the upcoming mid-year budget update, as he warned of a $14bn hit to tax receipts and bigger deficits beyond this financial year. The savings are expected to come from changes to demand-driven green programs, such as the home batteries scheme, as well as cuts to the public service and funding for state-run infrastructure projects. Continue reading...",
+      "description": "Exclusive: The treasurer on the ‘disaster’ of the Victorian election, his commitment to property tax changes – and the bite of interest rates Jim Chalmers on Labor’s ‘disaster’ in Victoria and the government’s fight against inflation – Full Story podcast Get our daily political email , free app or daily news podcast The federal treasurer, Jim Chalmers , is preparing to unveil “quite substantial” cuts across six portfolio areas in the upcoming mid-year budget update, as he warned of a $14bn hit to tax receipts and bigger deficits beyond this financial year. The savings are expected to come from changes to demand-driven green programs, such as the home batteries scheme, as well as cuts to the public service and funding for state-run infrastructure projects. Continue reading...",
+      "publishedAt": "2026-12-03T11:30:49Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "Jim Chalmers preparing ‘quite substantial’ cuts to fight inflation as he warns of $14bn budget hit",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/jim-chalmers-preparing-quite-substantial-cuts-to-fight-inflation-as-he-warns-of-14bn-budget-hit",
+      "urlToImage": "https://i.guim.co.uk/img/media/7c2d37e1902d93e30b64af6f43ad6914bfbcac4c/1623_1473_4574_3659/master/4574.jpg?width=140&quality=85&auto=format&fit=max&s=67063f6e1cb3f75dd58ebe43d9d1e8f9"
+    },
+    {
+      "author": "Presented by Tom McIlroy with Patrick Commins. Produced by Allison Chan and Joe Koning, who also did the sound design and mix. The executive producer of Full Story is Hannah Parkes",
+      "content": "While the Labor party reflects on its thumping losses to the Liberals, the Greens and One Nation in last Saturday’s Victorian election, the Albanese government is facing major criticism over its economic management on multiple fronts. This week, it was confirmed house prices have had their largest and fastest drop in 40 years. Economic growth slowed in the last quarter, while unemployment and inflation continue to be high. Speaking with political editor Tom McIlroy and economics editor Patrick Commins , the treasurer, Jim Chalmers, talks about how federal Labor is attempting to curb red-hot anger at the political status quo Read more: Exclusive: Jim Chalmers preparing ‘quite substantial’ cuts to fight inflation as he warns of $14bn budget hit Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax More affordable homes mean house prices must come down. This is a hard truth | Patrick Commins ‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese Continue reading...",
+      "description": "While the Labor party reflects on its thumping losses to the Liberals, the Greens and One Nation in last Saturday’s Victorian election, the Albanese government is facing major criticism over its economic management on multiple fronts. This week, it was confirmed house prices have had their largest and fastest drop in 40 years. Economic growth slowed in the last quarter, while unemployment and inflation continue to be high. Speaking with political editor Tom McIlroy and economics editor Patrick Commins , the treasurer, Jim Chalmers, talks about how federal Labor is attempting to curb red-hot anger at the political status quo Read more: Exclusive: Jim Chalmers preparing ‘quite substantial’ cuts to fight inflation as he warns of $14bn budget hit Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax More affordable homes mean house prices must come down. This is a hard truth | Patrick Commins ‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese Continue reading...",
+      "publishedAt": "2026-12-03T11:30:49Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "Jim Chalmers on Labor’s ‘disaster’ in Victoria and the government’s fight against inflation - podcast",
+      "url": "https://www.theguardian.com/australia-news/audio/2026/dec/03/jim-chalmers-labor-disaster-in-victoria-and-the-governments-fight-against-inflation-full-story-podcast",
+      "urlToImage": "https://i.guim.co.uk/img/media/f76a8242bd8c59fd3a9a2cab1701c2dc8865984f/313_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=6cd16eb6e250cbe61f1c385bc2321d6d"
+    },
+    {
+      "author": "Tom Crowley",
+      "content": "Treasurer Jim Chalmers will hand down the mid-year budget later this month, in what he describes as a \"difficult period\" for the economy.",
+      "description": "Treasurer Jim Chalmers will hand down the mid-year budget later this month, in what he describes as a \"difficult period\" for the economy.",
+      "publishedAt": "2026-12-03T11:30:00Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Sweeping cuts, lower tax collection in mid-year budget update",
+      "url": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538",
+      "urlToImage": null
+    },
+    {
+      "author": "Shane Wright",
+      "content": "Jim Chalmers will collect an extra $8 billion in taxes this year, but income tax collections alone will be $26 billion lower than expected in the three years after as unemployment climbs.",
+      "description": "Jim Chalmers will collect an extra $8 billion in taxes this year, but income tax collections alone will be $26 billion lower than expected in the three years after as unemployment climbs.",
+      "publishedAt": "2026-12-03T11:30:00Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Short-term gain, long-term pain as budget bottom line deteriorates",
+      "url": "https://www.smh.com.au/politics/federal/short-term-gain-long-term-pain-as-budget-bottom-line-deteriorates-20261203-p61jb3.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.2883%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_38%2C$y_70/t_crop_custom/q_86%2Cf_auto/16b5e43b450497d10c3ed2e302b5f91112dd8e68"
+    },
+    {
       "author": "Sam Lewis",
       "content": "A report titled Your Voice, Your Game highlights the issues that still exist, three years after Matildas’ successful home World Cup The past three years have been transformational for women’s football in Australia. The 2023 Women’s World Cup smashed domestic broadcast and attendance records with the Matildas’ run to the semi-finals catapulting them into the role of the nation’s most recognisable sports team. At the community level, participation rates and levels of government investment boomed. Women and girls flocked to their nearest grassroots clubs that were suddenly afforded funding opportunities for facilities, equipment, resources and programs they had never had before. Continue reading...",
       "description": "A report titled Your Voice, Your Game highlights the issues that still exist, three years after Matildas’ successful home World Cup The past three years have been transformational for women’s football in Australia. The 2023 Women’s World Cup smashed domestic broadcast and attendance records with the Matildas’ run to the semi-finals catapulting them into the role of the nation’s most recognisable sports team. At the community level, participation rates and levels of government investment boomed. Women and girls flocked to their nearest grassroots clubs that were suddenly afforded funding opportunities for facilities, equipment, resources and programs they had never had before. Continue reading...",
@@ -90,19 +181,6 @@
       "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
       "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
       "urlToImage": "https://i.guim.co.uk/img/media/f21eb53dc72fa9cd7d67a5b46be72b0bfc245c09/820_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=eba6f4bbd121a71fe89abb6d28435d5a"
-    },
-    {
-      "author": "Julia Kollewe",
-      "content": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography immediately, and eight of the largest technology companies backed the call. Andersen Cheng, a London-based cyber security entrepreneur and chief executive at Post-Quantum, agrees, but warns that migration “will take many years”. Two points need saying plainly. First, no one has publicly shown that RSA [encryption] is broken, and US agencies say there is no immediate, widespread threat. Second, that is no comfort. Adversaries are collecting encrypted traffic today so they can read it once the means exist. This is ‘harvest now, decrypt later’, a threat Post-Quantum identified in 2016. AI-assisted research, not only quantum computing, has shortened the time left for a safe migration. The research Anthropic published shows that no single family of mathematics should be trusted alone. For ten years we have warned that encrypted data stolen today will be read tomorrow. This week, tomorrow moved closer. Nobody should wait for proof that a system is broken, because by then the data is already gone. Start with what matters most, make it quantum-safe end to end, and keep a way to communicate when the main network cannot be trusted. Frontier SI [super intelligence] have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use”. NSS [national security systems], critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available. Today’s advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC’s advised timelines to post-quantum cryptography (PQC) migration , with a particular focus on completing the highest priority actions by 1 January 2031. Continue reading...",
-      "description": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography immediately, and eight of the largest technology companies backed the call. Andersen Cheng, a London-based cyber security entrepreneur and chief executive at Post-Quantum, agrees, but warns that migration “will take many years”. Two points need saying plainly. First, no one has publicly shown that RSA [encryption] is broken, and US agencies say there is no immediate, widespread threat. Second, that is no comfort. Adversaries are collecting encrypted traffic today so they can read it once the means exist. This is ‘harvest now, decrypt later’, a threat Post-Quantum identified in 2016. AI-assisted research, not only quantum computing, has shortened the time left for a safe migration. The research Anthropic published shows that no single family of mathematics should be trusted alone. For ten years we have warned that encrypted data stolen today will be read tomorrow. This week, tomorrow moved closer. Nobody should wait for proof that a system is broken, because by then the data is already gone. Start with what matters most, make it quantum-safe end to end, and keep a way to communicate when the main network cannot be trusted. Frontier SI [super intelligence] have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use”. NSS [national security systems], critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available. Today’s advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC’s advised timelines to post-quantum cryptography (PQC) migration , with a particular focus on completing the highest priority actions by 1 January 2031. Continue reading...",
-      "publishedAt": "2026-12-03T10:42:34Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-      "urlToImage": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=140&quality=85&auto=format&fit=max&s=727fac13989c1540b12b3e2d517ac610"
     },
     {
       "author": "Luke Cooper",
@@ -388,7 +466,7 @@
       },
       "title": "Revealed: Who got the nod for Lachlan Murdoch’s elite Christmas party",
       "url": "https://www.smh.com.au/cbd/revealed-who-gets-the-nod-for-lachlan-murdoch-s-elite-christmas-party-20261203-p61jmh.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_1.5129%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/217b5a2700a982cced5b6aea80978829750dd94a1e243ee9eae1e911d3fb6c40"
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.5515625%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_15/t_crop_custom/q_86%2Cf_auto/434a4e792fbec05cb222f04ff926312f77c8963d370bcbc4b2629abb4019017c"
     },
     {
       "author": "Paul Sakkal",
@@ -6421,84 +6499,6 @@
       "title": "Investor flight can help home buyers",
       "url": "https://www.smh.com.au/national/nsw/investor-flight-can-help-home-buyers-20261202-p61ite.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
       "urlToImage": "https://static.ffx.io/images/$zoom_1.0107434579048575%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1731%2C$y_941/t_crop_custom/q_86%2Cf_auto/10e7f9b88235d0e30cc5f996c2fd9b659f213dd2"
-    },
-    {
-      "author": null,
-      "content": "The treasurer has declared the “fight against inflation will be a priority” after new figures showed the Australian economy is growing at a slower rate than expected.",
-      "description": "The treasurer has declared the “fight against inflation will be a priority” after new figures showed the Australian economy is growing at a slower rate than expected.",
-      "publishedAt": "2026-12-02T07:26:35Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Treasurer declares flight against inflation a priority as economic growth slows",
-      "url": "https://www.smh.com.au/national/treasurer-declares-flight-against-inflation-a-priority-as-economic-growth-slows-20261202-p61j9v.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/1d5e59ce8d3c5251cb8c3374857c6be214b07a4e"
-    },
-    {
-      "author": "Sandy Powell",
-      "content": "The dream of two Tasmanian brothers, both health professionals, to redevelop an unused university campus into a health hub for their local north-west community has become a reality.",
-      "description": "The dream of two Tasmanian brothers, both health professionals, to redevelop an unused university campus into a health hub for their local north-west community has become a reality.",
-      "publishedAt": "2026-12-02T07:26:12Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "PM opens 'extraordinary' Burnie Health Hub he thinks others will replicate",
-      "url": "https://www.abc.net.au/news/2026-12-02/albanese-rockliff-burnie-health-hub-medical-services-centre/107450592",
-      "urlToImage": null
-    },
-    {
-      "author": "Nicole Precel, Caroline Schelle",
-      "content": "Some schools that were struggling with NAPLAN results have turned the ship around.",
-      "description": "Some schools that were struggling with NAPLAN results have turned the ship around.",
-      "publishedAt": "2026-12-02T07:24:54Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "The Victorian schools beating the odds with massive NAPLAN gains",
-      "url": "https://www.smh.com.au/national/victoria/the-victorian-schools-beating-the-odds-with-massive-naplan-gains-20261202-p61ito.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.352%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_99%2C$y_0/t_crop_custom/q_86%2Cf_auto/be19220ce9357c66546523e9a3fc7cbc47698aaa"
-    },
-    {
-      "author": "Rachel Hagan",
-      "content": "Carnarvon residents want to know what went wrong with their previous council as they prepare to vote for a new one.",
-      "description": "Carnarvon residents want to know what went wrong with their previous council as they prepare to vote for a new one.",
-      "publishedAt": "2026-12-02T07:21:53Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Ratepayers still in the dark on country council's collapse ahead of vote",
-      "url": "https://www.abc.net.au/news/2026-12-02/former-carnarvon-shire-president-says-shire-had-a-toxic-culture/107390052",
-      "urlToImage": null
-    },
-    {
-      "author": "Craig Kerry",
-      "content": "Racing NSW has made immediate changes to the minimum standards when it comes to the handling of dead racehorses after the So You Are controversy.",
-      "description": "Racing NSW has made immediate changes to the minimum standards when it comes to the handling of dead racehorses after the So You Are controversy.",
-      "publishedAt": "2026-12-02T07:21:21Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Racing NSW changes rules on handling of dead horses, but delays body bags",
-      "url": "https://www.smh.com.au/sport/racing/racing-nsw-changes-rules-on-handling-of-dead-horses-but-delays-body-bags-20261202-p61jbk.html?ref=rss&utm_medium=rss&utm_source=rss_sport",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.15591872791519434%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/ddcdfe5f32ee3a41ed06f6df4ba36c0753b2a28b"
-    },
-    {
-      "author": "Thomas Kelsall",
-      "content": "Adelaide Lord Mayor Jane Lomax-Smith says the integrity of her council's 2027 Australia Day Citizen of the Year awards have been \"fundamentally compromised\" after two of the 10 nominees were leaked to the media.",
-      "description": "Adelaide Lord Mayor Jane Lomax-Smith says the integrity of her council's 2027 Australia Day Citizen of the Year awards have been \"fundamentally compromised\" after two of the 10 nominees were leaked to the media.",
-      "publishedAt": "2026-12-02T07:13:02Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Calls to scrap Adelaide council's Australia Day awards over nominee leak",
-      "url": "https://www.abc.net.au/news/2026-12-02/adelaide-city-council-australia-day-award-leaks/107453222",
-      "urlToImage": null
     }
   ],
   "status": "ok",
