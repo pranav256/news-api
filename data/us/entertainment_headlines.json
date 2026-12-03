@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Glenn Kenny",
+      "content": "John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.",
+      "description": "John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.",
+      "publishedAt": "2026-12-03T13:00:05Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "‘November 1963’ Review: What if the Mob Helped Oswald?",
+      "url": "https://www.nytimes.com/2026/12/03/movies/november-1963-review.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Julia Halperin and Lucia Bell-Epstein",
+      "content": "We were putting our bodies and minds into the hands of a woman most of us had never met. We surrendered our watches and our phones…",
+      "description": "We were putting our bodies and minds into the hands of a woman most of us had never met. We surrendered our watches and our phones…",
+      "publishedAt": "2026-12-03T12:55:24Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "‘What Would Happen if I Screamed?’ Surviving Marina Abramovic’s Boot Camp",
+      "url": "https://www.nytimes.com/2026/12/03/arts/design/marina-abramovic-balkan-erotic-epic-art-workshop.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03cul-marina-armory-bcvh/03cul-marina-armory-bcvh-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Alice Newell-Hanson, Mark Kean and Suzanne Koller",
       "content": "How the German actress, who has four movies out this year alone, has become an undeniable star.",
       "description": "How the German actress, who has four movies out this year alone, has become an undeniable star.",
@@ -220,19 +246,6 @@
       "title": "Can a Tradition Be New? Three Holiday Plays Take on the Season.",
       "url": "https://www.nytimes.com/2026/12/03/theater/hanukkah-spectacular-charmz-reindeer-thornton-wilder.html",
       "urlToImage": null
-    },
-    {
-      "author": "Julia Halperin and Lucia Bell-Epstein",
-      "content": "We were putting our bodies and minds into the hands of a woman most of us had never met. We surrendered our watches and our phones…",
-      "description": "We were putting our bodies and minds into the hands of a woman most of us had never met. We surrendered our watches and our phones…",
-      "publishedAt": "2026-12-03T10:00:59Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "‘What Would Happen if I Screamed?’ Surviving Marina Abramovic’s Boot Camp",
-      "url": "https://www.nytimes.com/2026/12/03/arts/design/marina-abramovic-balkan-erotic-epic-art-workshop.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03cul-marina-armory-bcvh/03cul-marina-armory-bcvh-mediumSquareAt3X.jpg"
     },
     {
       "author": "Ali Watkins",
@@ -2094,10 +2107,10 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/26/multimedia/26cul-nutcracker-angels-promo-bthk/26cul-nutcracker-angels-promo-bthk-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 161,
+  "articles_count": 162,
   "category": "entertainment",
   "country": "us",
-  "fetched_at": "2026-12-03T12:18:39.440099Z",
+  "fetched_at": "2026-12-03T13:18:35.564585Z",
   "providers": [
     "rss"
   ],

@@ -1,10 +1,23 @@
 {
   "articles": [
     {
+      "author": "Catie Edmondson",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-03T13:08:01Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
+      "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-opening-statement-wkvl/03jensen-huang-live-opening-statement-wkvl-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Ryan Mac",
       "content": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
       "description": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
-      "publishedAt": "2026-12-03T11:51:48Z",
+      "publishedAt": "2026-12-03T13:01:02Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -12,6 +25,32 @@
       "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
       "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-eu-meta-hmgl/03biz-eu-meta-hmgl-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount",
+      "content": "The embattled C.E.O. of Nvidia could face another grilling on Capitol Hill on Thursday over questions about chips and national security.",
+      "description": "The embattled C.E.O. of Nvidia could face another grilling on Capitol Hill on Thursday over questions about chips and national security.",
+      "publishedAt": "2026-12-03T12:50:54Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Round 2 in Washington for Jensen Huang",
+      "url": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03db-huang-klqh/03db-huang-klqh-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Isabella Kwai and Ryan Mac",
+      "content": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
+      "description": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
+      "publishedAt": "2026-12-03T12:23:38Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg"
     },
     {
       "author": "David McCabe, Catie Edmondson and Cecilia Kang",
@@ -664,19 +703,6 @@
       "urlToImage": null
     },
     {
-      "author": "Maham Javaid",
-      "content": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
-      "description": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
-      "publishedAt": "2026-12-01T10:00:00Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-      "urlToImage": null
-    },
-    {
       "author": "Jasmine Garsd",
       "content": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
       "description": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
@@ -687,6 +713,19 @@
       },
       "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
       "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "urlToImage": null
+    },
+    {
+      "author": "Maham Javaid",
+      "content": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+      "description": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
       "urlToImage": null
     },
     {
@@ -1262,10 +1301,10 @@
       "urlToImage": "https://static01.nyt.com/images/2026/11/27/multimedia/27dc-dem-agenda--01-wzbj/27dc-dem-agenda--01-wzbj-mediumSquareAt3X-v2.jpg"
     }
   ],
-  "articles_count": 97,
+  "articles_count": 100,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-03T12:18:39.440099Z",
+  "fetched_at": "2026-12-03T13:18:35.564585Z",
   "providers": [
     "rss"
   ],
