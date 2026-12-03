@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "description": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "publishedAt": "2026-12-03T17:33:59Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "What is the threat to online security and how worried should we be?",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg"
+    },
+    {
       "author": "Dan Milmo, Robert Booth, Aisha Down and Patrick Greenfield",
       "content": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
       "description": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems protecting sensitive information”. Continue reading...",
@@ -12,6 +25,19 @@
       "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
       "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
       "urlToImage": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=140&quality=85&auto=format&fit=max&s=582bbb1304fe5a3d907514023dc0f8e6"
+    },
+    {
+      "author": "Robert Booth, Dan Milmo and Aisha Down",
+      "content": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are weakening protections for sensitive information. “Do not ignore this,” said one leading cybersecurity figure. Here we answer some key questions about the latest AI advances and what they mean for the security of the digital systems that underpin much of society. Continue reading...",
+      "description": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are weakening protections for sensitive information. “Do not ignore this,” said one leading cybersecurity figure. Here we answer some key questions about the latest AI advances and what they mean for the security of the digital systems that underpin much of society. Continue reading...",
+      "publishedAt": "2026-12-03T16:05:57Z",
+      "source": {
+        "id": "the-guardian",
+        "name": "The Guardian"
+      },
+      "title": "What are the concerns about encryption and what secrets are at stake?",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+      "urlToImage": "https://i.guim.co.uk/img/media/2a6682c949a3c80adbbd33f86bab404e2efb6901/875_0_6250_5000/master/6250.jpg?width=140&quality=85&auto=format&fit=max&s=f1f5e7361a979413b86b7a4519339bc3"
     },
     {
       "author": "Presented by Pippa Crerar and Kiran Stacey, produced by Madelynne Flack, music by Axel Kacoutié, the executive producer is Maz Ebtehaj",
@@ -103,19 +129,6 @@
       "title": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
       "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
       "urlToImage": "https://i.guim.co.uk/img/media/9a59e6928f45c411f235c3cea7db130488cee0cf/729_0_4633_3706/master/4633.jpg?width=140&quality=85&auto=format&fit=max&s=b8eccb9af6bedd4c032729dca1ac80b6"
-    },
-    {
-      "author": null,
-      "content": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "description": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "publishedAt": "2026-12-03T12:48:28Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "What is the threat to online security and how worried should we be?",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg"
     },
     {
       "author": "Veronica Esposito",
@@ -1587,10 +1600,10 @@
       "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0pfw9y5.jpg"
     }
   ],
-  "articles_count": 122,
+  "articles_count": 123,
   "category": "technology",
   "country": "gb",
-  "fetched_at": "2026-12-03T17:18:49.050002Z",
+  "fetched_at": "2026-12-03T18:18:22.826673Z",
   "providers": [
     "rss"
   ],
