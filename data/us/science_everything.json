@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Gina Kolata",
+      "content": "The failure showcases why the blood-brain barrier continues to confound us. Doctors aren’t sure what to try next.",
+      "description": "The failure showcases why the blood-brain barrier continues to confound us. Doctors aren’t sure what to try next.",
+      "publishedAt": "2026-12-04T10:03:50Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "A Tragic Death Raises Questions About Gene Therapy for Brain Diseases",
+      "url": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/04/science/04SCI-gene-therapy/04SCI-gene-therapy-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "David Gelles",
+      "content": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+      "description": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+      "publishedAt": "2026-12-04T10:02:55Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Franz Lidz and Lexi Parra",
+      "content": "The fiery-hued material will be on display at the Corning Museum of Glass.",
+      "description": "The fiery-hued material will be on display at the Corning Museum of Glass.",
+      "publishedAt": "2026-12-04T10:00:17Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Scientists Revive ‘Lost’ Glass Recipe From China’s Forbidden City",
+      "url": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/10/23/multimedia/03SCI-GLASS-stillpromo/03SCI-GLASS-stillpromo-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Brad Plumer and Evan Halper",
       "content": "The legislation was designed to speed construction of all sorts of big energy projects. But a big question is whether the president will still try to thwart renewable energy.",
       "description": "The legislation was designed to speed construction of all sorts of big energy projects. But a big question is whether the president will still try to thwart renewable energy.",
@@ -430,10 +469,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 33,
+  "articles_count": 36,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-04T09:18:35.809155Z",
+  "fetched_at": "2026-12-04T10:18:35.470302Z",
   "providers": [
     "rss"
   ],
