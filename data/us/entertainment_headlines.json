@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Ali Watkins",
+      "content": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+      "description": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+      "publishedAt": "2026-12-05T13:49:59Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png"
+    },
+    {
+      "author": "Ronda Kaysen",
+      "content": "Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.",
+      "description": "Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.",
+      "publishedAt": "2026-12-05T13:47:50Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.",
+      "url": "https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html",
+      "urlToImage": null
+    },
+    {
       "author": "Brooks Barnes",
       "content": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
       "description": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
@@ -90,19 +116,6 @@
       "title": "Maira Kalman Brings High Art to the Gift Shop",
       "url": "https://www.nytimes.com/2026/12/05/arts/maira-kalman-brings-high-art-to-the-general-store.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/04cul-kalman-profile-fjkp/04cul-kalman-profile-fjkp-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Ronda Kaysen",
-      "content": "Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.",
-      "description": "Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.",
-      "publishedAt": "2026-12-05T10:00:55Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.",
-      "url": "https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html",
-      "urlToImage": null
     },
     {
       "author": "Shivani Gonzalez",
@@ -454,19 +467,6 @@
       "title": "Who is Chester Drawers? NPR staff confess and sound off over misused words and phrases",
       "url": "https://www.npr.org/2026/12/03/nx-s1-6063928/who-is-chester-drawers-npr-staff-confess-and-sound-off-over-misused-words-and-phrases",
       "urlToImage": null
-    },
-    {
-      "author": "Ali Watkins",
-      "content": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-      "description": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-      "publishedAt": "2026-12-03T21:46:45Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png"
     },
     {
       "author": "Clay Risen",
@@ -2266,7 +2266,7 @@
   "articles_count": 174,
   "category": "entertainment",
   "country": "us",
-  "fetched_at": "2026-12-05T13:18:46.286320Z",
+  "fetched_at": "2026-12-05T14:18:28.915966Z",
   "providers": [
     "rss"
   ],
