@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Robin George Andrews",
+      "content": "In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for Proxima c, the contested world next door.",
+      "description": "In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for Proxima c, the contested world next door.",
+      "publishedAt": "2026-12-05T00:29:40Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Gaia Telescope May Have Found the Debated Planet Proxima c",
+      "url": "https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/04/science/04SCI-PROXIMA-C/04SCI-PROXIMA-C-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Clay Risen",
       "content": "He used elements of fantasy and magical realism to explore the very real human experiences of death, pain and loss.",
       "description": "He used elements of fantasy and magical realism to explore the very real human experiences of death, pain and loss.",
@@ -25,19 +38,6 @@
       "title": "Scientists Revive ‘Lost’ Glass Recipe From China’s Forbidden City",
       "url": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html",
       "urlToImage": "https://static01.nyt.com/images/2026/10/23/multimedia/03SCI-GLASS-stillpromo/03SCI-GLASS-stillpromo-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Robin George Andrews",
-      "content": "In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for the contested world next door Proxima c.",
-      "description": "In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for the contested world next door Proxima c.",
-      "publishedAt": "2026-12-04T18:51:33Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Gaia Telescope May Have Found the Debated Planet Proxima c",
-      "url": "https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/04/science/04SCI-PROXIMA-C/04SCI-PROXIMA-C-mediumSquareAt3X.jpg"
     },
     {
       "author": "Christina Jewett",
@@ -498,7 +498,7 @@
   "articles_count": 38,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-05T00:18:16.078013Z",
+  "fetched_at": "2026-12-05T01:18:12.177228Z",
   "providers": [
     "rss"
   ],
