@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "John Ruwitch",
+      "content": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+      "description": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+      "publishedAt": "2026-12-05T03:49:54Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+      "urlToImage": null
+    },
+    {
+      "author": "Ana Swanson, Kalley Huang, Maggie Haberman, Tripp Mickle and Tony Romm",
+      "content": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+      "description": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+      "publishedAt": "2026-12-05T03:37:41Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Kalley Huang",
       "content": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
       "description": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
@@ -373,35 +399,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
-      "url": "https://www.wired.com/story/vistaprint-coupon-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
-    },
-    {
-      "author": "Molly Higgins",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-04T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
       "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
       "url": "https://www.wired.com/story/verizon-promo-code/",
       "urlToImage": "https://media.wired.com/photos/66ea076e97780c31bf362cf9/master/pass/WIRED-Coupons-14.jpg"
-    },
-    {
-      "author": "Boutayna Chokrane",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-04T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Alo Discount Code: 20% Off December 2026",
-      "url": "https://www.wired.com/story/alo-yoga-discount-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png"
     },
     {
       "author": "Molly Higgins",
@@ -415,6 +415,32 @@
       "title": "Adidas Promo Code | 60% Off | December 2026",
       "url": "https://www.wired.com/story/adidas-promo-code/",
       "urlToImage": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg"
+    },
+    {
+      "author": "Molly Higgins",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-04T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/vistaprint-coupon-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
+    },
+    {
+      "author": "Boutayna Chokrane",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-04T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Alo Discount Code: 20% Off December 2026",
+      "url": "https://www.wired.com/story/alo-yoga-discount-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png"
     },
     {
       "author": "Theodore Schleifer",
@@ -3212,10 +3238,10 @@
       "urlToImage": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
     }
   ],
-  "articles_count": 247,
+  "articles_count": 249,
   "category": "technology",
   "country": "us",
-  "fetched_at": "2026-12-05T03:18:28.020696Z",
+  "fetched_at": "2026-12-05T04:18:31.788499Z",
   "providers": [
     "rss"
   ],
