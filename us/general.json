@@ -1,6 +1,58 @@
 {
   "articles": [
     {
+      "author": "The Associated Press",
+      "content": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "publishedAt": "2026-12-05T10:43:08Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "urlToImage": null
+    },
+    {
+      "author": "David Marchese",
+      "content": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.",
+      "description": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.",
+      "publishedAt": "2026-12-05T10:15:07Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way",
+      "url": "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-interview-eisenberg-04/13mag-interview-eisenberg-04-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "John Ismay",
+      "content": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.",
+      "description": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.",
+      "publishedAt": "2026-12-05T10:02:35Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Nicholas Bogel-Burroughs",
+      "content": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
+      "description": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
+      "publishedAt": "2026-12-05T10:02:27Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
+      "url": "https://www.nytimes.com/2026/12/05/us/militarys-firing-squad-follows-a-contentious-period-of-executions-in-us.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-executions-america-vftw/05nat-executions-america-vftw-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Marielle Segarra",
       "content": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
       "description": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
@@ -14,17 +66,17 @@
       "urlToImage": null
     },
     {
-      "author": "Will Stone",
-      "content": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
-      "description": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
-      "publishedAt": "2026-12-05T10:00:00Z",
+      "author": "Bayliss Wagner and Patricia Mazzei",
+      "content": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
+      "description": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
+      "publishedAt": "2026-12-05T10:01:59Z",
       "source": {
-        "id": "npr-news",
-        "name": "NPR News"
+        "id": "the-new-york-times",
+        "name": "The New York Times"
       },
-      "title": "For some patients, psychedelic treatment brings new troubles",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-      "urlToImage": null
+      "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/05/us/05pol-gop-clash/05pol-gop-clash-mediumSquareAt3X.jpg"
     },
     {
       "author": "Selena Simmons-Duffin",
@@ -50,6 +102,19 @@
       },
       "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
       "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+      "urlToImage": null
+    },
+    {
+      "author": "Will Stone",
+      "content": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+      "description": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+      "publishedAt": "2026-12-05T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "For some patients, psychedelic treatment brings new troubles",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
       "urlToImage": null
     },
     {
@@ -103,6 +168,19 @@
       "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
       "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
       "urlToImage": null
+    },
+    {
+      "author": "Jeanna Smialek",
+      "content": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "description": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "publishedAt": "2026-12-05T05:01:08Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg"
     },
     {
       "author": "Helene Cooper, Jonathan Swan and Eric Schmitt",
@@ -5540,5 +5618,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 426
+  "totalResults": 432
 }
