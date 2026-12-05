@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "publishedAt": "2026-12-05T20:56:26Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg"
+    },
+    {
       "author": "Reuters",
       "content": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
       "description": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
@@ -1718,5 +1731,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 132
+  "totalResults": 133
 }
