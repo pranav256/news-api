@@ -1,17 +1,43 @@
 {
   "articles": [
     {
-      "author": "Robert Siegel, E.J. Dionne Jr., Carlos Lozada and Derek Arthur",
-      "content": "This week in politics: the unlikely scandal giving Republicans and Democrats common ground.",
-      "description": "This week in politics: the unlikely scandal giving Republicans and Democrats common ground.",
-      "publishedAt": "2026-12-05T12:00:21Z",
+      "author": "Brooks Barnes",
+      "content": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
+      "description": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
+      "publishedAt": "2026-12-05T13:13:49Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
       },
-      "title": "Did Jensen Huang Help Washington Find Its Backbone?",
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/BIZ-SKYDANCE-1-01-gpkm/BIZ-SKYDANCE-1-01-gpkm-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Robert Siegel, E.J. Dionne Jr., Carlos Lozada and Derek Arthur",
+      "content": "This week in politics: the unlikely scandal giving Republicans and Democrats common ground.",
+      "description": "This week in politics: the unlikely scandal giving Republicans and Democrats common ground.",
+      "publishedAt": "2026-12-05T13:08:33Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card",
       "url": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/05/opinion/05opinions-roundtable-image/05opinions-roundtable-image-mediumSquareAt3X.png"
+    },
+    {
+      "author": "Ana Swanson, Kalley Huang, Maggie Haberman, Tripp Mickle and Tony Romm",
+      "content": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+      "description": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+      "publishedAt": "2026-12-05T13:08:27Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg"
     },
     {
       "author": "Maureen Dowd",
@@ -131,19 +157,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/05/us/05pol-gop-clash/05pol-gop-clash-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Selena Simmons-Duffin",
-      "content": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
-      "description": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
-      "publishedAt": "2026-12-05T10:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-      "urlToImage": null
-    },
-    {
       "author": "Will Stone",
       "content": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
       "description": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
@@ -167,6 +180,19 @@
       },
       "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
       "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+      "urlToImage": null
+    },
+    {
+      "author": "Selena Simmons-Duffin",
+      "content": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+      "description": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+      "publishedAt": "2026-12-05T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
       "urlToImage": null
     },
     {
@@ -272,19 +298,6 @@
       "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
       "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
       "urlToImage": null
-    },
-    {
-      "author": "Ana Swanson, Kalley Huang, Maggie Haberman, Tripp Mickle and Tony Romm",
-      "content": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
-      "description": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
-      "publishedAt": "2026-12-05T03:37:41Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg"
     },
     {
       "author": "Pooja Salhotra and Madaleine Rubin",
@@ -5563,47 +5576,8 @@
       "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
       "urlToImage": null
-    },
-    {
-      "author": "Scott Simon",
-      "content": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins.",
-      "description": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins.",
-      "publishedAt": "2026-11-28T13:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "Perspective: A hero's name lives on",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-      "urlToImage": null
-    },
-    {
-      "author": "Min Jin Lee",
-      "content": "My father, like any ordinary parent, had to figure out how to live.",
-      "description": "My father, like any ordinary parent, had to figure out how to live.",
-      "publishedAt": "2026-11-28T12:24:06Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Min Jin Lee: My Origin Story as an American",
-      "url": "https://www.nytimes.com/2026/11/28/opinion/min-jin-lee-nyt-175.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/28/opinion/28lee-175/28lee-175-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Nicholas Kristof",
-      "content": "In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.",
-      "description": "In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.",
-      "publishedAt": "2026-11-28T12:20:07Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "What the World’s Richest Man Did to the World’s Poorest Children",
-      "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/29/multimedia/00kristof-aid-13-kqpg/00kristof-aid-13-kqpg-mediumSquareAt3X-v2.jpg"
     }
   ],
   "status": "ok",
-  "totalResults": 431
+  "totalResults": 429
 }
