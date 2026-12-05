@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Zia ur-Rehman",
+      "content": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
+      "description": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
+      "publishedAt": "2026-12-05T08:29:03Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Francesca Regalado",
+      "content": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
+      "description": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
+      "publishedAt": "2026-12-05T08:22:37Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+      "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-nvidia-takeaways-ghwp/05xp-nvidia-takeaways-ghwp-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Lily Kuo",
       "content": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
       "description": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
@@ -12,19 +38,6 @@
       "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
       "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Zia ur-Rehman",
-      "content": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
-      "description": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
-      "publishedAt": "2026-12-05T00:28:51Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg"
     },
     {
       "author": "Lydia DePillis",
@@ -1236,19 +1249,6 @@
       "urlToImage": null
     },
     {
-      "author": "Maham Javaid",
-      "content": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
-      "description": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
-      "publishedAt": "2026-12-01T10:00:00Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-      "urlToImage": null
-    },
-    {
       "author": "Jasmine Garsd",
       "content": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
       "description": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
@@ -1259,6 +1259,19 @@
       },
       "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
       "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "urlToImage": null
+    },
+    {
+      "author": "Maham Javaid",
+      "content": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+      "description": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
       "urlToImage": null
     },
     {
@@ -1549,5 +1562,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 119
+  "totalResults": 120
 }
