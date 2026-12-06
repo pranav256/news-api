@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Helen Shaw",
+      "content": "Theaters are trying something novel in Baltimore (“Charmz”), Washington (“Hanukkah Spectacular”) and across the U.S. (Thornton Wilder’s “The Long Christmas Dinner”).",
+      "description": "Theaters are trying something novel in Baltimore (“Charmz”), Washington (“Hanukkah Spectacular”) and across the U.S. (Thornton Wilder’s “The Long Christmas Dinner”).",
+      "publishedAt": "2026-12-06T22:11:15Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Can a Tradition Be New? Three Holiday Plays Take on the Season.",
+      "url": "https://www.nytimes.com/2026/12/03/theater/hanukkah-spectacular-charmz-reindeer-thornton-wilder.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Veronica Chambers",
+      "content": "The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”",
+      "description": "The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”",
+      "publishedAt": "2026-12-06T21:46:13Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’",
+      "url": "https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-imitation-of-life-01-pkhc/06cul-imitation-of-life-01-pkhc-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Walker Mimms",
       "content": "The artist’s pop-up shop at the Shaker Outpost in upstate New York gels with the lived-in whimsy of her new paintings, books and films.",
       "description": "The artist’s pop-up shop at the Shaker Outpost in upstate New York gels with the lived-in whimsy of her new paintings, books and films.",
@@ -103,19 +129,6 @@
       "title": "Michael Giles Is Dead. He Provided The Beat For Prog Rock",
       "url": "https://www.nytimes.com/2026/12/06/arts/music/michael-giles-dead.html",
       "urlToImage": null
-    },
-    {
-      "author": "Veronica Chambers",
-      "content": "The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”",
-      "description": "The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”",
-      "publishedAt": "2026-12-06T10:00:34Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’",
-      "url": "https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-imitation-of-life-01-pkhc/06cul-imitation-of-life-01-pkhc-mediumSquareAt3X.jpg"
     },
     {
       "author": "Jesse Green and Sam Hellmann",
@@ -1052,19 +1065,6 @@
       "title": "Raúl Esparza Thinks ‘Galileo’ Is Worth the Risk",
       "url": "https://www.nytimes.com/2026/12/03/theater/raul-esparza-galileo-broadway.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/05/multimedia/03cul-raul-esparza-whct/03cul-raul-esparza-whct-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Helen Shaw",
-      "content": "Theaters are trying something novel in Baltimore (“Charmz”), Washington (“Hanukkah Spectacular”) and across the U.S. (Thornton Wilder’s “The Long Christmas Dinner”).",
-      "description": "Theaters are trying something novel in Baltimore (“Charmz”), Washington (“Hanukkah Spectacular”) and across the U.S. (Thornton Wilder’s “The Long Christmas Dinner”).",
-      "publishedAt": "2026-12-03T10:02:58Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Can a Tradition Be New? Three Holiday Plays Take on the Season.",
-      "url": "https://www.nytimes.com/2026/12/03/theater/hanukkah-spectacular-charmz-reindeer-thornton-wilder.html",
-      "urlToImage": null
     },
     {
       "author": "Terry Gross",
@@ -2227,7 +2227,7 @@
   "articles_count": 171,
   "category": "entertainment",
   "country": "us",
-  "fetched_at": "2026-12-06T21:18:31.911777Z",
+  "fetched_at": "2026-12-06T22:18:32.038244Z",
   "providers": [
     "rss"
   ],
