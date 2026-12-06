@@ -1,10 +1,23 @@
 {
   "articles": [
     {
+      "author": "Rebecca Chao",
+      "content": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
+      "description": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
+      "publishedAt": "2026-12-06T14:47:28Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+      "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-ai-toy-debacle-1/03xp-ai-toy-debacle-1-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Martha C. White",
       "content": "Medical advances have allowed people with some chronic illnesses, like cystic fibrosis, to extend their lives and consider retiring. Paying for it is a challenge.",
       "description": "Medical advances have allowed people with some chronic illnesses, like cystic fibrosis, to extend their lives and consider retiring. Paying for it is a challenge.",
-      "publishedAt": "2026-12-06T12:12:29Z",
+      "publishedAt": "2026-12-06T12:12:30Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -160,7 +173,7 @@
       "author": "Brooks Barnes",
       "content": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
       "description": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
-      "publishedAt": "2026-12-05T19:59:07Z",
+      "publishedAt": "2026-12-05T19:59:08Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -1431,19 +1444,6 @@
       "urlToImage": null
     },
     {
-      "author": "Jasmine Garsd",
-      "content": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
-      "description": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
-      "publishedAt": "2026-12-01T10:00:00Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
-      "urlToImage": null
-    },
-    {
       "author": "Maham Javaid",
       "content": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
       "description": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
@@ -1454,6 +1454,19 @@
       },
       "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
       "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "urlToImage": null
+    },
+    {
+      "author": "Jasmine Garsd",
+      "content": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+      "description": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
       "urlToImage": null
     },
     {
@@ -1640,5 +1653,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 126
+  "totalResults": 127
 }
