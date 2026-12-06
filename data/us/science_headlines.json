@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Raymond Zhong",
+      "content": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "description": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "publishedAt": "2026-12-06T10:02:14Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Kate Golembiewski",
+      "content": "Paper wasps have specialized brains cells that help them know each one of their frenemies’ faces.",
+      "description": "Paper wasps have specialized brains cells that help them know each one of their frenemies’ faces.",
+      "publishedAt": "2026-12-06T10:01:55Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Like Humans, These Wasps Can Recognize Faces",
+      "url": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
+      "urlToImage": null
+    },
+    {
       "author": "Mark Colley",
       "content": "A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.",
       "description": "A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.",
@@ -378,19 +404,6 @@
       "urlToImage": null
     },
     {
-      "author": "Alexander Nazaryan",
-      "content": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.",
-      "description": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.",
-      "publishedAt": "2026-11-29T10:01:04Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Can Exposure to Black Mold Really Induce Murderous Rage?",
-      "url": "https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/28/science/28sci-mold-rage/28sci-mold-rage-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "April Dembosky",
       "content": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research group funded by the same billionaire.",
       "description": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research group funded by the same billionaire.",
@@ -495,10 +508,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 38,
+  "articles_count": 39,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-06T09:18:13.177450Z",
+  "fetched_at": "2026-12-06T10:18:37.992813Z",
   "providers": [
     "rss"
   ],
