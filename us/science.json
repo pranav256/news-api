@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Raymond Zhong",
+      "content": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "description": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "publishedAt": "2026-12-06T16:46:39Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Clay Risen",
+      "content": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
+      "description": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
+      "publishedAt": "2026-12-06T16:24:50Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+      "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+      "urlToImage": null
+    },
+    {
       "author": "Jonathan Lambert",
       "content": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
       "description": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
@@ -12,19 +38,6 @@
       "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
       "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
       "urlToImage": null
-    },
-    {
-      "author": "Raymond Zhong",
-      "content": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
-      "description": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
-      "publishedAt": "2026-12-06T10:02:14Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-      "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg"
     },
     {
       "author": "Kate Golembiewski",
@@ -509,5 +522,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 39
+  "totalResults": 40
 }
