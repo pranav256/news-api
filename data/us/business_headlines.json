@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Humza Jilani",
+      "content": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+      "description": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+      "publishedAt": "2026-12-07T02:07:12Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Kim Bhasin",
       "content": "Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.",
       "description": "Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.",
@@ -82,7 +95,7 @@
       "author": "Aruni Soni and Joe Rennison",
       "content": "The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
       "description": "The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
-      "publishedAt": "2026-12-06T10:00:55Z",
+      "publishedAt": "2026-12-06T10:00:56Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -168,19 +181,6 @@
       "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
       "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Humza Jilani",
-      "content": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
-      "description": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
-      "publishedAt": "2026-12-05T20:35:27Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg"
     },
     {
       "author": "Brooks Barnes",
@@ -420,14 +420,14 @@
       "author": "Ann Carrns",
       "content": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
       "description": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
-      "publishedAt": "2026-12-04T14:00:04Z",
+      "publishedAt": "2026-12-04T14:00:05Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
       },
       "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
       "url": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/04/multimedia/04adviser/04adviser-mediumSquareAt3X.jpg"
+      "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/04adviser/04adviser-mediumSquareAt3X.jpg"
     },
     {
       "author": "Colby Smith",
@@ -1444,19 +1444,6 @@
       "urlToImage": null
     },
     {
-      "author": "Jasmine Garsd",
-      "content": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
-      "description": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
-      "publishedAt": "2026-12-01T10:00:00Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
-      "urlToImage": null
-    },
-    {
       "author": "Maham Javaid",
       "content": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
       "description": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
@@ -1467,6 +1454,19 @@
       },
       "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
       "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "urlToImage": null
+    },
+    {
+      "author": "Jasmine Garsd",
+      "content": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+      "description": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
       "urlToImage": null
     },
     {
@@ -1637,25 +1637,12 @@
       "title": "What Taiwan Can Teach America About Building a Chip Industry",
       "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
       "urlToImage": "https://static01.nyt.com/images/2026/11/02/multimedia/02biz-taiwan-chips-01-fhzl/02biz-taiwan-chips-01-fhzl-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Anita Jain and Saumya Khandelwal",
-      "content": "The view of the Himalayan country as ancient and immutable is being challenged by young Bhutanese who are opening restaurants and shops, and getting beyond “gross national happiness.” A traveler explores.",
-      "description": "The view of the Himalayan country as ancient and immutable is being challenged by young Bhutanese who are opening restaurants and shops, and getting beyond “gross national happiness.” A traveler explores.",
-      "publishedAt": "2026-11-30T01:56:36Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones",
-      "url": "https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/20/multimedia/25Trav-Bhutan-changed-mqtk/25Trav-Bhutan-changed-mqtk-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 127,
+  "articles_count": 126,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-07T01:18:35.030116Z",
+  "fetched_at": "2026-12-07T02:18:36.168977Z",
   "providers": [
     "rss"
   ],

@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Julia Jacobs",
+      "content": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.",
+      "description": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.",
+      "publishedAt": "2026-12-07T02:05:50Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+      "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Felix Contreras",
       "content": "NPR's Felix Contreras speaks with comedian Gianmarco Soresi about his new Netflix special, God Forbid!",
       "description": "NPR's Felix Contreras speaks with comedian Gianmarco Soresi about his new Netflix special, God Forbid!",
@@ -51,19 +64,6 @@
       "title": "Maira Kalman Brings High Art to the Gift Shop",
       "url": "https://www.nytimes.com/2026/12/05/arts/maira-kalman-brings-high-art-to-the-general-store.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/04cul-kalman-profile-fjkp/04cul-kalman-profile-fjkp-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Julia Jacobs",
-      "content": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.",
-      "description": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.",
-      "publishedAt": "2026-12-06T20:18:18Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
-      "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg"
     },
     {
       "author": "Emmett Lindner",
@@ -2240,7 +2240,7 @@
   "articles_count": 172,
   "category": "entertainment",
   "country": "us",
-  "fetched_at": "2026-12-07T01:18:35.030116Z",
+  "fetched_at": "2026-12-07T02:18:36.168977Z",
   "providers": [
     "rss"
   ],
