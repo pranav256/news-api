@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Rachel Cernansky",
+      "content": "How to buy greener without breaking your budget.",
+      "description": "How to buy greener without breaking your budget.",
+      "publishedAt": "2026-12-08T19:54:36Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Sustainable Shopping Tips",
+      "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/01/07/multimedia/07cli-newsletter-shopping-01-kbzg/07cli-newsletter-shopping-01-kbzg-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Natalie Wolchover",
+      "content": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
+      "description": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
+      "publishedAt": "2026-12-08T19:25:43Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "If This Planet Has Life, It May Be Close Enough to Visit",
+      "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
+      "urlToImage": null
+    },
+    {
       "author": "Barbara Moran",
       "content": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
       "description": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
@@ -63,19 +89,6 @@
       },
       "title": "New Musical ‘The Heart’ Will Transplant to Broadway",
       "url": "https://www.nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html",
-      "urlToImage": null
-    },
-    {
-      "author": "Natalie Wolchover",
-      "content": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
-      "description": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
-      "publishedAt": "2026-12-08T14:52:51Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "If This Planet Has Life, It May Be Close Enough to Visit",
-      "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
       "urlToImage": null
     },
     {
@@ -573,10 +586,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 44,
+  "articles_count": 45,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-08T19:18:32.305799Z",
+  "fetched_at": "2026-12-08T20:18:34.956729Z",
   "providers": [
     "rss"
   ],
