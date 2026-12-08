@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Dana Rubinstein, Joseph Goldstein and Luis Ferré-Sadurní",
+      "content": "St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.",
+      "description": "St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.",
+      "publishedAt": "2026-12-08T03:53:35Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.",
+      "url": "https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/00met-obstetrician-hvlj/00met-obstetrician-hvlj-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Luke Broadwater and Tyler Pager",
+      "content": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
+      "description": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
+      "publishedAt": "2026-12-08T03:45:42Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-trump-qkjc/07dc-trump-qkjc-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Matina Stevis-Gridneff and Jane Bradley",
       "content": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
       "description": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
@@ -38,19 +64,6 @@
       "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
       "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Luke Broadwater and Tyler Pager",
-      "content": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
-      "description": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
-      "publishedAt": "2026-12-08T01:23:59Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
-      "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-trump-qkjc/07dc-trump-qkjc-mediumSquareAt3X.jpg"
     },
     {
       "author": "Jacey Fortin and Lauryn Higgins",
@@ -729,6 +742,19 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/07/opinion/07wessel/07wessel-mediumSquareAt3X.jpg"
     },
     {
+      "author": "Katie McQue",
+      "content": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+      "description": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+      "publishedAt": "2026-12-07T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "urlToImage": null
+    },
+    {
       "author": "Rachel Carlson",
       "content": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
       "description": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
@@ -752,19 +778,6 @@
       },
       "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
       "url": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
-      "urlToImage": null
-    },
-    {
-      "author": "Katie McQue",
-      "content": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
-      "description": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
-      "publishedAt": "2026-12-07T10:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
       "urlToImage": null
     },
     {
@@ -5890,10 +5903,10 @@
       "urlToImage": "https://static01.nyt.com/images/2025/06/10/well/BACK-PAIN-YOGA_ART-01/BACK-PAIN-YOGA_ART-01-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 453,
+  "articles_count": 454,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-08T03:18:35.722099Z",
+  "fetched_at": "2026-12-08T04:18:36.322504Z",
   "providers": [
     "rss"
   ],
