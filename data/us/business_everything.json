@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Ana Swanson",
+      "content": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
+      "description": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
+      "publishedAt": "2026-12-08T14:35:43Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+      "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+      "urlToImage": null
+    },
+    {
       "author": "Rachel Abrams, David A. Fahrenthold, Clare Toeniskoetter, Eric Krupke, Michael Benoist, Liz O. Baylen, Rowan Niemisto, Dan Powell, Marion Lozano, Alyssa Moxley and Patricia Sulbarán",
       "content": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.",
       "description": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.",
@@ -12,19 +25,6 @@
       "title": "The Secret Money Behind Trump’s D.C. Makeover",
       "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/08daily-dc-tiktok-funds-c-photo-kfhw/08daily-dc-tiktok-funds-c-photo-kfhw-mediumSquareAt3X-v2.jpg"
-    },
-    {
-      "author": "Ana Swanson",
-      "content": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
-      "description": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
-      "publishedAt": "2026-12-08T14:14:31Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
-      "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
-      "urlToImage": null
     },
     {
       "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Lauren Hirsch",
@@ -1785,7 +1785,7 @@
   "articles_count": 137,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-08T14:18:48.236228Z",
+  "fetched_at": "2026-12-08T15:18:28.364199Z",
   "providers": [
     "rss"
   ],

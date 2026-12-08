@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Natalie Wolchover",
+      "content": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
+      "description": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
+      "publishedAt": "2026-12-08T14:52:51Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "If This Planet Has Life, It May Be Close Enough to Visit",
+      "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Michael Paulson",
+      "content": "“The Heart,” a new musical that wraps up a well-received Off Broadway run this week, will transfer to Broadway in March.",
+      "description": "“The Heart,” a new musical that wraps up a well-received Off Broadway run this week, will transfer to Broadway in March.",
+      "publishedAt": "2026-12-08T14:45:05Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "New Musical ‘The Heart’ Will Transplant to Broadway",
+      "url": "https://www.nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Apoorva Mandavilli",
+      "content": "The influential group of epidemiologists called on the C.D.C. to adopt the definition and adjust its tally of fatalities from the disease.",
+      "description": "The influential group of epidemiologists called on the C.D.C. to adopt the definition and adjust its tally of fatalities from the disease.",
+      "publishedAt": "2026-12-08T14:27:50Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Disease Experts Approve National Criteria for Measles Deaths",
+      "url": "https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-measles-death-fqck/08DC-measles-death-fqck-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Cade Metz",
       "content": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
       "description": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
@@ -25,19 +64,6 @@
       "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
       "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/00cli-solar-kzvm/00cli-solar-kzvm-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Natalie Wolchover",
-      "content": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
-      "description": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
-      "publishedAt": "2026-12-08T10:01:02Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "If This Planet Has Life, It May Be Close Enough to Visit",
-      "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
-      "urlToImage": null
     },
     {
       "author": "Geoff Brumfiel",
@@ -574,5 +600,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 44
+  "totalResults": 46
 }
