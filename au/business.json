@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Alexander Darling, Nick Bonyhady",
+      "content": "The ongoing cybersecurity incident at Woolworths has forced stores to cut prices on some perishables by half, avoid store phones and limited roster availability.",
+      "description": "The ongoing cybersecurity incident at Woolworths has forced stores to cut prices on some perishables by half, avoid store phones and limited roster availability.",
+      "publishedAt": "2026-12-08T21:37:21Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Spiralling Woolworths hack fallout hits stores: Phones down, systems offline",
+      "url": "https://www.smh.com.au/business/consumer-affairs/spiralling-woolworths-hack-fallout-hits-stores-phones-down-systems-offline-20261209-p61kvf.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.2626%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_86/t_crop_custom/q_86%2Cf_auto/7586c15508fc7d74d01d30897d7f44f71ba58ac26f09c7151a54120378f681ba"
+    },
+    {
       "author": null,
       "content": "Frank Miller was the prolific and influential comic book artist and filmmaker behind 300, Sin City and Batman: The Dark Knight Returns.",
       "description": "Frank Miller was the prolific and influential comic book artist and filmmaker behind 300, Sin City and Batman: The Dark Knight Returns.",
@@ -35,7 +48,7 @@
         "id": "abc-news-australia",
         "name": "ABC News Australia"
       },
-      "title": "Shoppers in limbo as Woolworths hack disrupts online purchases",
+      "title": "Shoppers 'feel very vulnerable' online after Woolworths hack",
       "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
       "urlToImage": null
     },
@@ -92,19 +105,6 @@
       "urlToImage": "https://static.ffx.io/images/$zoom_0.8964729166666666%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_350%2C$y_148/t_crop_custom/q_86%2Cf_auto/f24091982e2162f1e7b49ee22b80ef228c6434e1"
     },
     {
-      "author": "Nassim Khadem",
-      "content": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
-      "description": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
-      "publishedAt": "2026-12-08T18:00:00Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Mortgage stress rising as research reveals huge daily cost of rate rises",
-      "url": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
-      "urlToImage": null
-    },
-    {
       "author": "Paige Cockburn",
       "content": "With sales already down, citrus growers and the beverage industry push back on new dietary guidelines grouping juice with soft drinks.",
       "description": "With sales already down, citrus growers and the beverage industry push back on new dietary guidelines grouping juice with soft drinks.",
@@ -115,6 +115,19 @@
       },
       "title": "Time to strip juice of 'health halo', experts say amid new dietary guidelines",
       "url": "https://www.abc.net.au/news/2026-12-09/fruit-juice-industry-to-fight-new-diet-advice/107460850",
+      "urlToImage": null
+    },
+    {
+      "author": "Nassim Khadem",
+      "content": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
+      "description": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Mortgage stress rising as research reveals huge daily cost of rate rises",
+      "url": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
       "urlToImage": null
     },
     {
@@ -131,9 +144,9 @@
       "urlToImage": "https://static.ffx.io/images/$zoom_0.8716049382716049%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_105/t_crop_custom/q_86%2Cf_auto/d25485418586efbccd3e6e19377ed74b895fbf63"
     },
     {
-      "author": "Thomas Morgan, Eden Regan, and Cam Wilson",
-      "content": "The website and rewards program of Australia's largest supermarket remain offline for the second day running after the data of 14 million customers was accessed by cyber criminals last week.",
-      "description": "The website and rewards program of Australia's largest supermarket remain offline for the second day running after the data of 14 million customers was accessed by cyber criminals last week.",
+      "author": "Thomas Morgan, Eden Regan, Cam Wilson, and Ange Lavoipierre",
+      "content": "The website and rewards program of the supermarket giant remain offline for the second day running after the data of 14 million customers was accessed by cyber criminals last week.",
+      "description": "The website and rewards program of the supermarket giant remain offline for the second day running after the data of 14 million customers was accessed by cyber criminals last week.",
       "publishedAt": "2026-12-08T17:11:23Z",
       "source": {
         "id": "abc-news-australia",
@@ -3369,5 +3382,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 259
+  "totalResults": 260
 }

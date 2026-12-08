@@ -1,10 +1,36 @@
 {
   "articles": [
     {
+      "author": "Natalie Wolchover",
+      "content": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
+      "description": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
+      "publishedAt": "2026-12-08T21:40:53Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "If This Planet Has Life, It May Be Close Enough to Visit",
+      "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Evan Halper",
+      "content": "A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.",
+      "description": "A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.",
+      "publishedAt": "2026-12-08T21:37:53Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
+      "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/00cli-solar-kzvm/00cli-solar-kzvm-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Stella Raine Chu",
       "content": "The astronaut Jessica U. Meir commemorated Hanukkah aboard the International Space Station. In the vacuum of space, the top could spin forever.",
       "description": "The astronaut Jessica U. Meir commemorated Hanukkah aboard the International Space Station. In the vacuum of space, the top could spin forever.",
-      "publishedAt": "2026-12-08T20:48:44Z",
+      "publishedAt": "2026-12-08T20:48:45Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -25,19 +51,6 @@
       "title": "Sustainable Shopping Tips",
       "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
       "urlToImage": "https://static01.nyt.com/images/2026/01/07/multimedia/07cli-newsletter-shopping-01-kbzg/07cli-newsletter-shopping-01-kbzg-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Natalie Wolchover",
-      "content": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
-      "description": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
-      "publishedAt": "2026-12-08T19:25:43Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "If This Planet Has Life, It May Be Close Enough to Visit",
-      "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
-      "urlToImage": null
     },
     {
       "author": "Barbara Moran",
@@ -103,19 +116,6 @@
       "title": "New Musical ‘The Heart’ Will Transplant to Broadway",
       "url": "https://www.nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html",
       "urlToImage": null
-    },
-    {
-      "author": "Evan Halper",
-      "content": "A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.",
-      "description": "A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.",
-      "publishedAt": "2026-12-08T10:01:52Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
-      "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/00cli-solar-kzvm/00cli-solar-kzvm-mediumSquareAt3X.jpg"
     },
     {
       "author": "Geoff Brumfiel",
@@ -550,7 +550,7 @@
   "articles_count": 42,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-08T21:18:29.666706Z",
+  "fetched_at": "2026-12-08T22:18:07.289243Z",
   "providers": [
     "rss"
   ],
