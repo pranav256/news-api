@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "Frank Miller was the prolific and influential comic book artist and filmmaker behind 300, Sin City and Batman: The Dark Knight Returns.",
+      "description": "Frank Miller was the prolific and influential comic book artist and filmmaker behind 300, Sin City and Batman: The Dark Knight Returns.",
+      "publishedAt": "2026-12-08T20:19:17Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Frank Miller, comic writer of Batman and Daredevil, dies aged 69",
+      "url": "https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778",
+      "urlToImage": null
+    },
+    {
       "author": "Jean Bell",
       "content": "Victoria faces a gas shortfall by 2030, and environmental groups say gas is not the answer to the state's energy woes.",
       "description": "Victoria faces a gas shortfall by 2030, and environmental groups say gas is not the answer to the state's energy woes.",
@@ -22,7 +35,7 @@
         "id": "abc-news-australia",
         "name": "ABC News Australia"
       },
-      "title": "Online shoppers in limbo as Woolworths hack disrupts purchases",
+      "title": "Shoppers in limbo as Woolworths hack disrupts online purchases",
       "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
       "urlToImage": null
     },
@@ -116,6 +129,19 @@
       "title": "How data centres power AI – and higher interest rates",
       "url": "https://www.smh.com.au/business/the-economy/how-data-centres-power-ai-and-higher-interest-rates-20261209-p61kpv.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.8716049382716049%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_105/t_crop_custom/q_86%2Cf_auto/d25485418586efbccd3e6e19377ed74b895fbf63"
+    },
+    {
+      "author": "Thomas Morgan, Eden Regan, and Cam Wilson",
+      "content": "The website and rewards program of Australia's largest supermarket remain offline for the second day running after the data of 14 million customers was accessed by cyber criminals last week.",
+      "description": "The website and rewards program of Australia's largest supermarket remain offline for the second day running after the data of 14 million customers was accessed by cyber criminals last week.",
+      "publishedAt": "2026-12-08T17:11:23Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Woolworths to refund online orders as company scrambles to respond to hack",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
+      "urlToImage": null
     },
     {
       "author": "Thomas Morgan and Eden Regan",
@@ -3238,32 +3264,6 @@
       "urlToImage": null
     },
     {
-      "author": "Emilie Gramenz",
-      "content": "Australia's ambassador says any restriction on imports would push up prices for lamb meat in the US and risk damaging the growing popularity of the protein amongst local consumers.",
-      "description": "Australia's ambassador says any restriction on imports would push up prices for lamb meat in the US and risk damaging the growing popularity of the protein amongst local consumers.",
-      "publishedAt": "2026-12-01T20:55:25Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Australia urges US to avoid tariffs on lamb imports",
-      "url": "https://www.abc.net.au/news/2026-12-02/us-government-urged-drop-lamb-import-tariff-australia/107449956",
-      "urlToImage": null
-    },
-    {
-      "author": "Roxanne Fitzgerald",
-      "content": "From escaping courtroom security to climbing into roofs and triggering multi-day manhunts, a string of daring escapes this year has raised questions about prison security in the Northern Territory.",
-      "description": "From escaping courtroom security to climbing into roofs and triggering multi-day manhunts, a string of daring escapes this year has raised questions about prison security in the Northern Territory.",
-      "publishedAt": "2026-12-01T20:46:21Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Daring prison escapes spotlight the NT, but are fugitives really on the rise?",
-      "url": "https://www.abc.net.au/news/2026-12-02/darwin-prison-escapes-puts-spotlight-on-nt-prison-security/107418216",
-      "urlToImage": null
-    },
-    {
       "author": "Presented by Reged Ahmad with Greg Jericho. Produced by Taylah Strano. Sound design by Lu Hill. Video production by Camille Allen. Executive producer Joe Koning",
       "content": "With unemployment surging faster than forecast and major retailers collapsing, economists are warning aggressive interest rate rises have tipped the economy into a danger zone. But could the government use a little-known legal power to overrule the Reserve Bank before it’s too late? Or will it course correct as the next rate decision looms? Reged Ahmad speaks with Guardian columnist and Australia Institute chief economist Greg Jericho about whether Australia is heading for a recession, and which levers could be pulled next Australia is inching closer to a recession after one RBA rate rise too many In rare good news, wages have risen strongly. But Australian workers are still falling behind The RBA says there is ‘excess demand’ in the economy. Households doing it tough might disagree Continue reading...",
       "description": "With unemployment surging faster than forecast and major retailers collapsing, economists are warning aggressive interest rate rises have tipped the economy into a danger zone. But could the government use a little-known legal power to overrule the Reserve Bank before it’s too late? Or will it course correct as the next rate decision looms? Reged Ahmad speaks with Guardian columnist and Australia Institute chief economist Greg Jericho about whether Australia is heading for a recession, and which levers could be pulled next Australia is inching closer to a recession after one RBA rate rise too many In rare good news, wages have risen strongly. But Australian workers are still falling behind The RBA says there is ‘excess demand’ in the economy. Households doing it tough might disagree Continue reading...",
@@ -3371,7 +3371,7 @@
   "articles_count": 259,
   "category": "business",
   "country": "au",
-  "fetched_at": "2026-12-08T20:18:34.956729Z",
+  "fetched_at": "2026-12-08T21:18:29.666706Z",
   "providers": [
     "rss"
   ],
