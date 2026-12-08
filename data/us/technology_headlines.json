@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Eli Tan",
+      "content": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
+      "description": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
+      "publishedAt": "2026-12-08T01:06:58Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "David McCabe, Tripp Mickle, Emmy Martin and Kalley Huang",
+      "content": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
+      "description": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
+      "publishedAt": "2026-12-08T00:51:50Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+      "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Aaron Krolik, Daniel Wood, Adam Satariano, Ana Swanson and Paul Mozur",
+      "content": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+      "description": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+      "publishedAt": "2026-12-08T00:29:11Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png"
+    },
+    {
       "author": "Paresh Dave",
       "content": null,
       "description": null,
@@ -131,19 +170,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/04/multimedia/04daily-nvidia-hearing-gjvz/04daily-nvidia-hearing-gjvz-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Aaron Krolik, Daniel Wood, Adam Satariano, Ana Swanson and Paul Mozur",
-      "content": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
-      "description": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
-      "publishedAt": "2026-12-07T18:07:03Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
-      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png"
-    },
-    {
       "author": "Willa Rubin",
       "content": "A merger between the two companies would have consolidated Elon Musk's power over both.",
       "description": "A merger between the two companies would have consolidated Elon Musk's power over both.",
@@ -183,19 +209,6 @@
       "urlToImage": "https://media.wired.com/photos/6b12d2e516e27269a0832e62/master/pass/112726-Bhutan%20Bitcoin%20City.jpg"
     },
     {
-      "author": "Fernanda González",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-07T11:30:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
-      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
-      "urlToImage": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg"
-    },
-    {
       "author": "Emily Mullin",
       "content": null,
       "description": null,
@@ -207,6 +220,19 @@
       "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
       "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
       "urlToImage": "https://media.wired.com/photos/6b16747b5a299417ef192526/master/pass/GettyImages-2243677133%20(1).jpg"
+    },
+    {
+      "author": "Fernanda González",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-07T11:30:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "urlToImage": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg"
     },
     {
       "author": "Garrett M. Graff",
@@ -872,19 +898,6 @@
       "urlToImage": null
     },
     {
-      "author": "Molly Higgins",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-04T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Disney Plus Discount Codes: 52% Off December 2026",
-      "url": "https://www.wired.com/story/disney-plus-discounts/",
-      "urlToImage": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
-    },
-    {
       "author": "Gear Team",
       "content": null,
       "description": null,
@@ -906,12 +919,12 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "30% Off Canon Promo Codes | December 2026",
-      "url": "https://www.wired.com/story/canon-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg"
+      "title": "Disney Plus Discount Codes: 52% Off December 2026",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "urlToImage": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
     },
     {
-      "author": "Boutayna Chokrane",
+      "author": "Molly Higgins",
       "content": null,
       "description": null,
       "publishedAt": "2026-12-04T06:00:00Z",
@@ -919,9 +932,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "Hoka Coupon Codes: 30% Off in December 2026",
-      "url": "https://www.wired.com/story/hoka-coupon-code/",
-      "urlToImage": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg"
+      "title": "30% Off Canon Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg"
     },
     {
       "author": "Luke Larsen",
@@ -935,6 +948,19 @@
       "title": "Lenovo Coupon Codes: 15% Off in December 2026",
       "url": "https://www.wired.com/story/lenovo-coupon-code/",
       "urlToImage": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png"
+    },
+    {
+      "author": "Boutayna Chokrane",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-04T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Hoka Coupon Codes: 30% Off in December 2026",
+      "url": "https://www.wired.com/story/hoka-coupon-code/",
+      "urlToImage": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg"
     },
     {
       "author": "Molly Higgins",
@@ -2326,25 +2352,12 @@
       "title": "Coleman Promo Codes and Deals: Up to 75% Off in December 2026",
       "url": "https://www.wired.com/story/coleman-promo-code/",
       "urlToImage": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
-    },
-    {
-      "author": "Molly Taft",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-01T00:35:13Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm",
-      "url": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/",
-      "urlToImage": "https://media.wired.com/photos/6b0dc8e190321b60e773bbb8/master/pass/Heavy-Rain-LA-Fire-Burn-Scars-Are-Recipe-for-Mudslide-Disaster-Science-2305531739.jpg"
     }
   ],
-  "articles_count": 180,
+  "articles_count": 181,
   "category": "technology",
   "country": "us",
-  "fetched_at": "2026-12-08T00:18:40.875498Z",
+  "fetched_at": "2026-12-08T01:18:14.349429Z",
   "providers": [
     "rss"
   ],
