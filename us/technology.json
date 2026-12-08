@@ -1,6 +1,71 @@
 {
   "articles": [
     {
+      "author": "Cade Metz",
+      "content": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
+      "description": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
+      "publishedAt": "2026-12-08T17:08:22Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Eli Tan, Christina Shaman, Chris Whitworth, David Jouppi and Rylan Scherer",
+      "content": "Eli Tan, a technology reporter for The New York Times, visited a farm in Washington State to see how artificial intelligence is being used to lower costs and increase efficiency.",
+      "description": "Eli Tan, a technology reporter for The New York Times, visited a farm in Washington State to see how artificial intelligence is being used to lower costs and increase efficiency.",
+      "publishedAt": "2026-12-08T17:00:44Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Are A.I. Cameras the Future of Farming?",
+      "url": "https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Eli Tan",
+      "content": "As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
+      "description": "As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
+      "publishedAt": "2026-12-08T17:00:14Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Could A.I. Help Struggling American Farmers?",
+      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/25/multimedia/FARM-AGENTS-1-04-tqmj/FARM-AGENTS-1-04-tqmj-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Julian Chokkattu",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "urlToImage": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4"
+    },
+    {
+      "author": "Kalley Huang and Tripp Mickle",
+      "content": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
+      "description": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
+      "publishedAt": "2026-12-08T16:49:49Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Jonathan Swan, Julian E. Barnes and Maggie Haberman",
       "content": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.",
       "description": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.",
@@ -131,19 +196,6 @@
       "urlToImage": "https://media.wired.com/photos/6b16f75852995c4e19779136/master/pass/First-Prediction-Market-Insider-Trading-Trial-Business-2308159837.jpg"
     },
     {
-      "author": "Cade Metz",
-      "content": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
-      "description": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
-      "publishedAt": "2026-12-08T10:01:57Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Geoff Brumfiel",
       "content": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
       "description": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
@@ -181,58 +233,6 @@
       "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
       "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Molly Higgins",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-08T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Home Depot Promo Codes: 30% Off in December 2026",
-      "url": "https://www.wired.com/story/home-depot-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
-    },
-    {
-      "author": "Boutayna Chokrane",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-08T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-      "url": "https://www.wired.com/story/ulta-coupon/",
-      "urlToImage": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
-    },
-    {
-      "author": "Harry Rabinowitz",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-08T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "LG Promo Code: 20% Off for December 2026",
-      "url": "https://www.wired.com/story/lg-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
-    },
-    {
-      "author": "Molly Higgins",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-08T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Chewy Promo Codes: 50% Off December 2026",
-      "url": "https://www.wired.com/story/chewy-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg"
     },
     {
       "author": "Luke Larsen",
@@ -287,6 +287,58 @@
       "urlToImage": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg"
     },
     {
+      "author": "Harry Rabinowitz",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "LG Promo Code: 20% Off for December 2026",
+      "url": "https://www.wired.com/story/lg-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
+    },
+    {
+      "author": "Boutayna Chokrane",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+      "url": "https://www.wired.com/story/ulta-coupon/",
+      "urlToImage": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
+    },
+    {
+      "author": "Molly Higgins",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Chewy Promo Codes: 50% Off December 2026",
+      "url": "https://www.wired.com/story/chewy-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg"
+    },
+    {
+      "author": "Molly Higgins",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Home Depot Promo Codes: 30% Off in December 2026",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
+    },
+    {
       "author": "Molly Higgins",
       "content": null,
       "description": null,
@@ -326,19 +378,6 @@
       "urlToImage": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
     },
     {
-      "author": "Nena Farrell",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-08T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Dyson Promo Codes: 25% Off in December 2026",
-      "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
-    },
-    {
       "author": "Kat Merck",
       "content": null,
       "description": null,
@@ -376,6 +415,19 @@
       "title": "Squarespace Promo Codes: 50% Off in December 2026",
       "url": "https://www.wired.com/story/squarespace-promo-code/",
       "urlToImage": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg"
+    },
+    {
+      "author": "Nena Farrell",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Dyson Promo Codes: 25% Off in December 2026",
+      "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
     },
     {
       "author": "David McCabe, Tripp Mickle, Emmy Martin and Kalley Huang",
@@ -586,6 +638,19 @@
       "urlToImage": "https://media.wired.com/photos/6b12d2e516e27269a0832e62/master/pass/112726-Bhutan%20Bitcoin%20City.jpg"
     },
     {
+      "author": "Emily Mullin",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-07T11:30:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+      "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+      "urlToImage": "https://media.wired.com/photos/6b16747b5a299417ef192526/master/pass/GettyImages-2243677133%20(1).jpg"
+    },
+    {
       "author": "Fernanda González",
       "content": null,
       "description": null,
@@ -599,17 +664,17 @@
       "urlToImage": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg"
     },
     {
-      "author": "Emily Mullin",
+      "author": "Chris Haslam",
       "content": null,
       "description": null,
-      "publishedAt": "2026-12-07T11:30:00Z",
+      "publishedAt": "2026-12-07T11:00:00Z",
       "source": {
         "id": "wired",
         "name": "Wired"
       },
-      "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
-      "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
-      "urlToImage": "https://media.wired.com/photos/6b16747b5a299417ef192526/master/pass/GettyImages-2243677133%20(1).jpg"
+      "title": "The Best Portable CD Players (2026)",
+      "url": "https://www.wired.com/story/best-portable-cd-player/",
+      "urlToImage": "https://media.wired.com/photos/6b134ffd556b0d91ff1b8718/master/pass/The-Best-Portable-CD-Players.jpg"
     },
     {
       "author": "Garrett M. Graff",
@@ -636,19 +701,6 @@
       "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
       "url": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
       "urlToImage": "https://media.wired.com/photos/6b13267780b8f5bc425d675a/master/pass/GettyImages-2243659898.jpg"
-    },
-    {
-      "author": "Chris Haslam",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-07T11:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "The Best Portable CD Players (2026)",
-      "url": "https://www.wired.com/story/best-portable-cd-player/",
-      "urlToImage": "https://media.wired.com/photos/6b134ffd556b0d91ff1b8718/master/pass/The-Best-Portable-CD-Players.jpg"
     },
     {
       "author": "Scott Gilbertson",
@@ -1000,19 +1052,6 @@
       "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
       "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/05/multimedia/00biz-nvidia-future-1-tcgb/00biz-nvidia-future-1-tcgb-mediumSquareAt3X-v2.jpg"
-    },
-    {
-      "author": "Kalley Huang and Tripp Mickle",
-      "content": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
-      "description": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
-      "publishedAt": "2026-12-04T23:56:41Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
-      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-missed-results1-gjpk/04jensen-huang-nvidia-live-missed-results1-gjpk-mediumSquareAt3X.jpg"
     },
     {
       "author": "Don Clark",
@@ -2404,34 +2443,8 @@
       "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
       "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
       "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png"
-    },
-    {
-      "author": "Cade Metz",
-      "content": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
-      "description": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
-      "publishedAt": "2026-12-01T16:47:02Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
-      "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01SCI-ENCRYPTION-QA-01-tfqw/01SCI-ENCRYPTION-QA-01-tfqw-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Cade Metz",
-      "content": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
-      "description": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
-      "publishedAt": "2026-12-01T16:47:02Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
-      "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/01/multimedia/01SCI-ENCRYPTION-QA-01-tfqw/01SCI-ENCRYPTION-QA-01-tfqw-mediumSquareAt3X.jpg"
     }
   ],
   "status": "ok",
-  "totalResults": 187
+  "totalResults": 188
 }
