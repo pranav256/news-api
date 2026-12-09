@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Jan Hoffman",
+      "content": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
+      "description": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
+      "publishedAt": "2026-12-09T16:55:01Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
+      "url": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-TeenCannabis-01-jtmk/00dc-TeenCannabis-01-jtmk-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Franz Lidz",
       "content": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
       "description": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
@@ -12,19 +25,6 @@
       "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
       "url": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
       "urlToImage": null
-    },
-    {
-      "author": "Jan Hoffman",
-      "content": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
-      "description": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
-      "publishedAt": "2026-12-09T15:48:16Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
-      "url": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-TeenCannabis-01-jtmk/00dc-TeenCannabis-01-jtmk-mediumSquareAt3X.jpg"
     },
     {
       "author": "Jack Tamisiea",
@@ -563,7 +563,7 @@
   "articles_count": 43,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-09T16:18:32.524357Z",
+  "fetched_at": "2026-12-09T17:18:08.168591Z",
   "providers": [
     "rss"
   ],
