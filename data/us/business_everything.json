@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Michael Barbaro, Dustin Volz, Shannon M. Lin, Chris Benderev, Marc Georges, Patricia Willens, Elisheba Ittoop, Marion Lozano and Alyssa Moxley",
+      "content": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.",
+      "description": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.",
+      "publishedAt": "2026-12-09T11:00:10Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Inside the Freakout Over Encryption",
+      "url": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09daily-AI-encryption-tfqb/09daily-AI-encryption-tfqb-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Alex Travelli and Hari Kumar",
+      "content": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
+      "description": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
+      "publishedAt": "2026-12-09T10:36:45Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+      "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Colby Smith",
       "content": "The central bank is widely expected to raise interest rates again at its final gathering of the year.",
       "description": "The central bank is widely expected to raise interest rates again at its final gathering of the year.",
@@ -38,19 +64,6 @@
       "title": "Are You Thinking About Retiring? We Want to Hear From You.",
       "url": "https://www.nytimes.com/2026/12/09/business/retirement-submission.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/07/multimedia/07-exit-strategy-call-out-topart-01-mqvf/07-exit-strategy-call-out-topart-01-mqvf-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Alex Travelli and Hari Kumar",
-      "content": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
-      "description": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
-      "publishedAt": "2026-12-09T10:01:40Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-      "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg"
     },
     {
       "author": "Sarah Kramer and Shuran Huang",
@@ -1743,10 +1756,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 134,
+  "articles_count": 135,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-09T10:18:51.366509Z",
+  "fetched_at": "2026-12-09T11:18:34.125105Z",
   "providers": [
     "rss"
   ],
