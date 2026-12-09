@@ -1,10 +1,23 @@
 {
   "articles": [
     {
+      "author": "Teddy Rosenbluth",
+      "content": "The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.",
+      "description": "The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.",
+      "publishedAt": "2026-12-09T22:40:03Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
+      "url": "https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/08/well/WELL-MEASLES-EARLY-DOSE1/WELL-MEASLES-EARLY-DOSE1-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Michael S. Rosenwald",
       "content": "She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.",
       "description": "She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.",
-      "publishedAt": "2026-12-09T22:12:07Z",
+      "publishedAt": "2026-12-09T22:31:01Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -38,19 +51,6 @@
       "title": "Study finds retraining the brain could help those with chronic pain",
       "url": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
       "urlToImage": null
-    },
-    {
-      "author": "Teddy Rosenbluth",
-      "content": "The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.",
-      "description": "The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.",
-      "publishedAt": "2026-12-09T20:09:47Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
-      "url": "https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/08/well/WELL-MEASLES-EARLY-DOSE1/WELL-MEASLES-EARLY-DOSE1-mediumSquareAt3X.jpg"
     },
     {
       "author": "Sarah Kramer and Shuran Huang",
@@ -576,7 +576,7 @@
   "articles_count": 44,
   "category": "health",
   "country": "us",
-  "fetched_at": "2026-12-09T22:18:11.798259Z",
+  "fetched_at": "2026-12-09T23:18:04.303177Z",
   "providers": [
     "rss"
   ],

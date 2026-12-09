@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Kenneth Chang",
+      "content": "The space company has been hustling to rebuild ahead of planned launches meant to play a crucial role in NASA’s Artemis program.",
+      "description": "The space company has been hustling to rebuild ahead of planned launches meant to play a crucial role in NASA’s Artemis program.",
+      "publishedAt": "2026-12-09T22:59:23Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "An Explosion Rocked Its Launchpad. Blue Origin Still Expects a Busy Year Ahead.",
+      "url": "https://www.nytimes.com/2026/12/09/science/blue-origin-launchpad-rebuild.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Michael S. Rosenwald",
+      "content": "She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.",
+      "description": "She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.",
+      "publishedAt": "2026-12-09T22:31:01Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.",
+      "url": "https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html",
+      "urlToImage": null
+    },
+    {
       "author": "Kate Golembiewski",
       "content": "Paper wasps have specialized brain cells that help them know each one of their frenemies’ faces.",
       "description": "Paper wasps have specialized brain cells that help them know each one of their frenemies’ faces.",
@@ -11,19 +37,6 @@
       },
       "title": "Like Humans, These Wasps Can Recognize Faces",
       "url": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
-      "urlToImage": null
-    },
-    {
-      "author": "Michael S. Rosenwald",
-      "content": "She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.",
-      "description": "She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.",
-      "publishedAt": "2026-12-09T22:12:07Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.",
-      "url": "https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html",
       "urlToImage": null
     },
     {
@@ -560,10 +573,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 43,
+  "articles_count": 44,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-09T22:18:11.798259Z",
+  "fetched_at": "2026-12-09T23:18:04.303177Z",
   "providers": [
     "rss"
   ],
