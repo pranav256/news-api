@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Alex Travelli and Hari Kumar",
+      "content": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
+      "description": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
+      "publishedAt": "2026-12-09T14:59:41Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+      "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Steve Eder, David Enrich, Andrew Chavez and Matthew Goldstein",
+      "content": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
+      "description": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
+      "publishedAt": "2026-12-09T14:26:36Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "These Documents Are Missing From the Epstein Files",
+      "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09inv-epstein-illo/09inv-epstein-illo-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Jennifer Sinco Kelleher",
+      "content": "A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.",
+      "description": "A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.",
+      "publishedAt": "2026-12-09T14:25:49Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
+      "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+      "urlToImage": null
+    },
+    {
       "author": "Devlin Barrett",
       "content": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
       "description": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
@@ -40,19 +79,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09db-lockheed-jet-phct/09db-lockheed-jet-phct-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Alex Travelli and Hari Kumar",
-      "content": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
-      "description": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
-      "publishedAt": "2026-12-09T11:21:13Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-      "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Michael Barbaro, Dustin Volz, Shannon M. Lin, Chris Benderev, Marc Georges, Patricia Willens, Elisheba Ittoop, Marion Lozano and Alyssa Moxley",
       "content": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.",
       "description": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.",
@@ -77,19 +103,6 @@
       "title": "What to Watch at the Federal Reserve’s December Meeting",
       "url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-preview-cpvm/09dc-fed-preview-cpvm-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Steve Eder, David Enrich, Andrew Chavez and Matthew Goldstein",
-      "content": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
-      "description": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
-      "publishedAt": "2026-12-09T10:03:50Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "These Documents Are Missing From the Epstein Files",
-      "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09inv-epstein-illo/09inv-epstein-illo-mediumSquareAt3X.jpg"
     },
     {
       "author": "Sarah Kramer",
@@ -153,21 +166,21 @@
         "name": "The New York Times"
       },
       "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-      "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+      "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Jennifer Sinco Kelleher",
-      "content": "A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.",
-      "description": "A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.",
-      "publishedAt": "2026-12-09T01:29:23Z",
+      "author": "Colby Smith and Maggie Haberman",
+      "content": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
+      "description": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
+      "publishedAt": "2026-12-09T03:57:22Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
       },
-      "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
-      "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
-      "urlToImage": null
+      "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+      "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg"
     },
     {
       "author": "Tara Siegel Bernard",
@@ -1744,5 +1757,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 134
+  "totalResults": 135
 }
