@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Zane Irwin and Vivian Nereim",
+      "content": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+      "description": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+      "publishedAt": "2026-12-09T09:04:33Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "The Associated Press",
+      "content": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+      "description": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+      "publishedAt": "2026-12-09T08:40:12Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+      "urlToImage": null
+    },
+    {
       "author": "The Associated Press",
       "content": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
       "description": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
@@ -38,19 +64,6 @@
       "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
       "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Zane Irwin",
-      "content": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
-      "description": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
-      "publishedAt": "2026-12-09T02:32:45Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-kqgw/08int-saudi-tower-kqgw-mediumSquareAt3X.jpg"
     },
     {
       "author": "Shane Goldmacher and Kellen Browning",
@@ -5669,10 +5682,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 436,
+  "articles_count": 437,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-09T08:18:09.525412Z",
+  "fetched_at": "2026-12-09T09:18:31.018185Z",
   "providers": [
     "rss"
   ],
