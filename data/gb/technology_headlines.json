@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "description": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "publishedAt": "2026-12-09T17:57:17Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg"
+    },
+    {
+      "author": null,
+      "content": "Other personal information including names and dates of birth have been compromised in the incident.",
+      "description": "Other personal information including names and dates of birth have been compromised in the incident.",
+      "publishedAt": "2026-12-09T17:56:54Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"
+    },
+    {
+      "author": "Robert Booth UK technology editor",
+      "content": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...",
+      "description": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...",
+      "publishedAt": "2026-12-09T17:11:36Z",
+      "source": {
+        "id": "the-guardian",
+        "name": "The Guardian"
+      },
+      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "urlToImage": "https://i.guim.co.uk/img/media/81fcb075f5eb538d8327f56e2ea009632c7e7e2d/567_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=85d09134efd10a8d299801df79c8da5f"
+    },
+    {
       "author": "Guardian Staff",
       "content": "Dorfman was best known for playing Naomi Watts’s creepy son in The Ring. How did he end up grilling Jensen Huang about national security? Name: David Dorfman. Age: 33. Continue reading...",
       "description": "Dorfman was best known for playing Naomi Watts’s creepy son in The Ring. How did he end up grilling Jensen Huang about national security? Name: David Dorfman. Age: 33. Continue reading...",
@@ -12,32 +51,6 @@
       "title": "David Dorfman’s amazing journey from horror movies to the Nvidia spy scandal",
       "url": "https://www.theguardian.com/technology/2026/dec/09/david-dorfman-hollywood-horror-ring-jensen-huang-nvidia-hearing",
       "urlToImage": "https://i.guim.co.uk/img/media/f02d7b3981ccddc67540e0fff8e93193d47b2e8b/321_0_2265_1812/master/2265.jpg?width=140&quality=85&auto=format&fit=max&s=a1e70647323f4ba1cefb0672f60c3fae"
-    },
-    {
-      "author": null,
-      "content": "Other personal information including names and dates of birth have been compromised in the incident.",
-      "description": "Other personal information including names and dates of birth have been compromised in the incident.",
-      "publishedAt": "2026-12-09T16:59:42Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"
-    },
-    {
-      "author": "Robert Booth UK technology editor",
-      "content": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...",
-      "description": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests. Continue reading...",
-      "publishedAt": "2026-12-09T16:42:25Z",
-      "source": {
-        "id": "the-guardian",
-        "name": "The Guardian"
-      },
-      "title": "Chinese open-weights AI found to be as good at cyber-attacks as restricted US models",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "urlToImage": "https://i.guim.co.uk/img/media/81fcb075f5eb538d8327f56e2ea009632c7e7e2d/567_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=85d09134efd10a8d299801df79c8da5f"
     },
     {
       "author": "Keith Stuart",
@@ -77,6 +90,19 @@
       "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
       "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
       "urlToImage": "https://i.guim.co.uk/img/media/5e4995a896e3c857e647f342a61e99386d8893db/45_0_3078_2461/master/3078.jpg?width=140&quality=85&auto=format&fit=max&s=18addd14b5c70bd7649a045906ba5131"
+    },
+    {
+      "author": "Josh Taylor Technology reporter",
+      "content": "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registered Addison Grant hasn’t thought about Australia’s under-16s social media ban in the past few months. “These days I don’t really think about it that much because it hasn’t really affected me,” the 14-year-old from Perth said. Continue reading...",
+      "description": "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registered Addison Grant hasn’t thought about Australia’s under-16s social media ban in the past few months. “These days I don’t really think about it that much because it hasn’t really affected me,” the 14-year-old from Perth said. Continue reading...",
+      "publishedAt": "2026-12-09T14:00:42Z",
+      "source": {
+        "id": "the-guardian",
+        "name": "The Guardian"
+      },
+      "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+      "urlToImage": "https://i.guim.co.uk/img/media/ba4f4efc378ff6fd7354bd8d295fd49c598e41b2/916_0_4698_3761/master/4698.jpg?width=140&quality=85&auto=format&fit=max&s=a246a58034935513a88398d19125e571"
     },
     {
       "author": "Natalie Parletta",
@@ -1496,32 +1522,6 @@
       "urlToImage": "https://i.guim.co.uk/img/media/6d4bb22d83481e325aa37ab0909635e3cf785a82/0_229_3872_3097/master/3872.jpg?width=140&quality=85&auto=format&fit=max&s=7d71606bf8a7f063794fc11716a89d17"
     },
     {
-      "author": "Alexandra Topping Political correspondent",
-      "content": "Restrictions will apply to any wearable devices capable of recording and will come into effect next week Smart glasses and other wearable devices capable of recording will be banned at the UK parliament from next week amid security concerns over covert filming. The restrictions, which will come into effect on Monday, will also apply to camera-equipped pin badges and some headphones, although exceptions may be granted for certain medical, accessibility or disability needs. Continue reading...",
-      "description": "Restrictions will apply to any wearable devices capable of recording and will come into effect next week Smart glasses and other wearable devices capable of recording will be banned at the UK parliament from next week amid security concerns over covert filming. The restrictions, which will come into effect on Monday, will also apply to camera-equipped pin badges and some headphones, although exceptions may be granted for certain medical, accessibility or disability needs. Continue reading...",
-      "publishedAt": "2026-12-02T18:03:55Z",
-      "source": {
-        "id": "the-guardian",
-        "name": "The Guardian"
-      },
-      "title": "Smart glasses to be banned from UK parliament amid security concerns",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
-      "urlToImage": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/249_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=9eddbc2a24ee8323684788bbfa727517"
-    },
-    {
-      "author": null,
-      "content": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
-      "description": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
-      "publishedAt": "2026-12-02T17:43:28Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg"
-    },
-    {
       "author": "Robert Booth UK technology editor",
       "content": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime minister and he was talking with urgency about preventing “potentially significant consequences for harm”. Continue reading...",
       "description": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime minister and he was talking with urgency about preventing “potentially significant consequences for harm”. Continue reading...",
@@ -1720,7 +1720,7 @@
   "articles_count": 132,
   "category": "technology",
   "country": "gb",
-  "fetched_at": "2026-12-09T17:18:08.168591Z",
+  "fetched_at": "2026-12-09T18:18:07.079625Z",
   "providers": [
     "rss"
   ],
