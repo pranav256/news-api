@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Kenneth Chang",
+      "content": "The discoveries include an asteroid considered “potentially hazardous” to Earth and an object that could be a comet.",
+      "description": "The discoveries include an asteroid considered “potentially hazardous” to Earth and an object that could be a comet.",
+      "publishedAt": "2026-12-10T10:05:05Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "More Than 6,000 Newfound Objects Are Cruising Through the Solar System",
+      "url": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/10/multimedia/10sci-rubin-asteroids-01-zwch/10sci-rubin-asteroids-01-zwch-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Franz Lidz",
+      "content": "Stone tips dated to 125,000 years ago seem to have been dipped in poison, pushing back the earliest known use of such tools by millenniums.",
+      "description": "Stone tips dated to 125,000 years ago seem to have been dipped in poison, pushing back the earliest known use of such tools by millenniums.",
+      "publishedAt": "2026-12-10T10:01:58Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons",
+      "url": "https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Gina Kolata",
+      "content": "The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.",
+      "description": "The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.",
+      "publishedAt": "2026-12-10T10:01:07Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Can Parkinson’s Be Stopped When It First Starts?",
+      "url": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clincial-trial.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/00SCI-EARLY-PARKINSONS-04-qgbz/00SCI-EARLY-PARKINSONS-04-qgbz-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Stephen Castle",
       "content": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
       "description": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
@@ -508,32 +547,6 @@
       "urlToImage": null
     },
     {
-      "author": "Emily Anthes",
-      "content": "In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.",
-      "description": "In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.",
-      "publishedAt": "2026-12-03T10:03:35Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "The Filmmakers Training Their Lens on Polar Bears and People",
-      "url": "https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html",
-      "urlToImage": null
-    },
-    {
-      "author": "Erik Piepenburg",
-      "content": "The actor’s last Broadway show flopped 14 years ago. Now he is returning in a new musical that he hopes will “inject some energy back into the art form.”",
-      "description": "The actor’s last Broadway show flopped 14 years ago. Now he is returning in a new musical that he hopes will “inject some energy back into the art form.”",
-      "publishedAt": "2026-12-03T10:03:07Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Raúl Esparza Thinks ‘Galileo’ Is Worth the Risk",
-      "url": "https://www.nytimes.com/2026/12/03/theater/raul-esparza-galileo-broadway.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/05/multimedia/03cul-raul-esparza-whct/03cul-raul-esparza-whct-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Ari Daniel",
       "content": "Fishing vessels attract a lot of attention from seabirds looking for a meal. Such encounters can be fatal for the birds. researchers have revealed the level of risk by enlisting birds to eavesdrop.",
       "description": "Fishing vessels attract a lot of attention from seabirds looking for a meal. Such encounters can be fatal for the birds. researchers have revealed the level of risk by enlisting birds to eavesdrop.",
@@ -586,10 +599,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 45,
+  "articles_count": 46,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-10T09:18:45.608196Z",
+  "fetched_at": "2026-12-10T10:18:30.888878Z",
   "providers": [
     "rss"
   ],
