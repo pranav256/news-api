@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Lauren Goode, Louise Matsakis",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-10T20:31:32Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "urlToImage": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg"
+    },
+    {
+      "author": "Shannon Bond",
+      "content": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
+      "description": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
+      "publishedAt": "2026-12-10T20:19:00Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+      "urlToImage": null
+    },
+    {
       "author": "David McCabe and Tripp Mickle",
       "content": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
       "description": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
@@ -612,19 +638,6 @@
       "urlToImage": "https://media.wired.com/photos/6b182e704bf8d97f31430e27/master/pass/GettyImages-2203086214.jpg"
     },
     {
-      "author": "Jason Parham",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-09T11:45:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "urlToImage": "https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg"
-    },
-    {
       "author": "Harry Rabinowitz",
       "content": null,
       "description": null,
@@ -636,6 +649,19 @@
       "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
       "url": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
       "urlToImage": "https://media.wired.com/photos/6b18a4814b932b9ffef44955/master/pass/12-Days-of-Deals--AirPods-Pro-3.jpg"
+    },
+    {
+      "author": "Jason Parham",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-09T11:45:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "urlToImage": "https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg"
     },
     {
       "author": "Jennifer Swann",
@@ -2339,38 +2365,12 @@
       "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
       "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/05/multimedia/1205-dc-chips-print1/03dc-chips-top-glvm-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "David McCabe and Kalley Huang",
-      "content": "Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.",
-      "description": "Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.",
-      "publishedAt": "2026-12-03T20:49:07Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
-      "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-jensen-scene-1-zwhp/03biz-jensen-scene-1-zwhp-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Dustin Volz, Isabella Kwai and Ryan Mac",
-      "content": "Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.",
-      "description": "Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.",
-      "publishedAt": "2026-12-03T20:29:08Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-      "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg"
     }
   ],
   "articles_count": 182,
   "category": "technology",
   "country": "us",
-  "fetched_at": "2026-12-10T20:18:30.421506Z",
+  "fetched_at": "2026-12-10T21:18:29.845157Z",
   "providers": [
     "rss"
   ],

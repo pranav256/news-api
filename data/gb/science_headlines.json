@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
+      "description": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
+      "publishedAt": "2026-12-10T21:00:00Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "BBC Inside Science",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
+    },
+    {
       "author": "Nicola Davis Science correspondent",
       "content": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists have found that people who reported drinking more beer or sharing their bed with others at such events were more attractive to mosquitoes. Continue reading...",
       "description": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists have found that people who reported drinking more beer or sharing their bed with others at such events were more attractive to mosquitoes. Continue reading...",
@@ -12,19 +25,6 @@
       "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
       "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
       "urlToImage": "https://i.guim.co.uk/img/media/71a6d2a59f129d0b86859033c8ddff1645983574/318_0_3796_3037/master/3796.jpg?width=140&quality=85&auto=format&fit=max&s=8fdcdb7de2dcff35fea625ff16827f7a"
-    },
-    {
-      "author": null,
-      "content": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
-      "description": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
-      "publishedAt": "2026-12-10T17:00:00Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "BBC Inside Science",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
     },
     {
       "author": null,
@@ -834,19 +834,6 @@
     },
     {
       "author": null,
-      "content": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
-      "description": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
-      "publishedAt": "2026-12-03T21:00:00Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "BBC Inside Science",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
-    },
-    {
-      "author": null,
       "content": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
       "description": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
       "publishedAt": "2026-12-03T12:07:15Z",
@@ -1158,10 +1145,10 @@
       "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/555e/live/7e207690-8b4f-11f1-b8ee-9b3c26ad07bb.jpg"
     }
   ],
-  "articles_count": 89,
+  "articles_count": 88,
   "category": "science",
   "country": "gb",
-  "fetched_at": "2026-12-10T20:18:30.421506Z",
+  "fetched_at": "2026-12-10T21:18:29.845157Z",
   "providers": [
     "rss"
   ],
