@@ -1,10 +1,36 @@
 {
   "articles": [
     {
+      "author": "Lydia DePillis",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-10T10:43:46Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november/heres-the-latest",
+      "urlToImage": null
+    },
+    {
+      "author": "Lydia DePillis",
+      "content": "The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.",
+      "description": "The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.",
+      "publishedAt": "2026-12-10T10:43:20Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Do High Interest Rates Actually Bring Down Prices?",
+      "url": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-inflation-sub-wcmg/10biz-inflation-sub-wcmg-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Ben Casselman",
       "content": "Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.",
       "description": "Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.",
-      "publishedAt": "2026-12-10T10:04:23Z",
+      "publishedAt": "2026-12-10T10:04:24Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -1845,25 +1871,12 @@
       "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
       "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Natalie Kitroeff, Paul Mozur, Michael Simon Johnson, Rikki Novetsky, Shannon M. Lin, Annie Minoff, Paige Cowett, Chelsea Daniel, Rowan Niemisto, Dan Powell, Marion Lozano and Chris Wood",
-      "content": "Our reporter explains what we know about Alice Huang, who U.S. officials believe spied on Jensen Huang during their affair.",
-      "description": "Our reporter explains what we know about Alice Huang, who U.S. officials believe spied on Jensen Huang during their affair.",
-      "publishedAt": "2026-12-03T11:00:10Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "The Woman at the Center of the Nvidia Spy Saga",
-      "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03thedaily-alice-huang3-czmw/03thedaily-alice-huang3-czmw-mediumSquareAt3X-v2.jpg"
     }
   ],
-  "articles_count": 143,
+  "articles_count": 144,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-10T10:18:30.888878Z",
+  "fetched_at": "2026-12-10T11:18:21.234548Z",
   "providers": [
     "rss"
   ],
