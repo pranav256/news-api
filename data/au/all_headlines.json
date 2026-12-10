@@ -1,10 +1,49 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The Conversation , CC BY-SA The National Australia Bank has joined the unenviable and growing list of companies that have experienced a cyber attack in a matter of days. Yesterday, the bank announced it had faced a denial-of-service attack which flooded its online services with traffic, disrupting internet banking and the mobile app for several hours. Meanwhile, Woolworths’ website and app remain offline after a cyber attack prompted the company to secure its systems on Tuesday. The sheer number of cyber incidents is staggering. Data breach monitoring service CyberSecurity Hunter recorded 17 disclosed cybersecurity incidents in Australia in the first nine days of December alone. Earlier today, Tony Burke, the federal home affairs minister, warned we’re in a “new era” of cyber attacks. The Australian Signals Directorate, Australia’s national intelligence agency, will also host an emergency briefing for major corporations to address the growing cyber risk. Artificial intelligence (AI) systems are contributing to this growing risk. But how exactly are cyber criminals able to use this technology to their advantage? How AI helps both sides AI is designed to make people more productive. But in the wrong hands it can just as easily make attackers more productive. The technology comes in many forms, each of which presents a different risk. Predictive AI learns patterns from examples and uses them to judge something new. A bank can use it to flag a payment that looks out of character. A security team can use it to spot unusual activity on a network, as they’ve been doing for years . But hackers can also use predictive AI to analyse past corporate breaches and publicly available software patch logs to forecast which systems are more vulnerable and could be their next target. Generative AI, such as ChatGPT, creates content, including text, code, videos and images. For criminals, that can mean polishing a scam email in a language they don’t speak well, impersonating someone, or getting help writing malicious software. A person still directs the attack. The AI makes parts of the work faster or more convincing. The United Kingdom’s National Cyber Security Centre has assessed that attackers are already using AI this way. An AI agent goes a step further. It uses a generative AI model, plus tools such as a web browser, to work towards a goal. Imagine asking it to find a train that gets you to Sydney by noon. It can look up the timetable, see that one service arrives too late and check another, without waiting for you to tell it what to do next. That ability to act, look at the result and choose the next step is what makes agents relevant to cyber attacks. A person can set the goal – for example, identifying a vulnerability in a company’s computer system – and delegate much of the work. AI agents can stay undetected by mimicking normal behaviour and still pursue denial of service attacks, analyse the response from the target and revise their tactics. The technology is already being used The role of AI in the recent Australian incidents remains unconfirmed. But the technology has been used in other cyber attacks. For example, the delivery company DoorDash recently disclosed that attackers used automated AI tools to gain access to its systems in November, exposing users’ contact details. In September 2025, AI firm Anthropic detected a cyber spying campaign in which human operators chose the targets and used AI agents to carry out much of the work. The breach of Australia’s Medicare system in September illustrates a different risk. An internal OpenAI agent, asked to research public spending on medicines, gained unauthorised access to non-public statistics on a Medicare website. Together, these cases show how a criminal can delegate parts of an attack, and even an ordinary research task can lead to unauthorised activity if an agent goes beyond what its operator intended. Criminals now package these capabilities into what practitioners call agentic intrusion frameworks . Generative AI still drives phishing and impersonation. But agents help explain the speed and volume of attacks Australia and other countries are now seeing . Can anything be done? AI helps defenders, as well as attackers, find weaknesses that are already there: an unpatched server, or a login page that never needed to be public. The race is over who finds and fixes a weakness first. Familiar defences still work, but they need to be applied consistently and quickly. These six steps can help organisations and their IT staff get the upper hand. 1. Shrink what attackers can see. AI agents scan the internet constantly, so anything online is found quickly. Take management interfaces for routers, firewalls and VPNs off the internet, and patch whatever must stay online. 2. Make stolen credentials worthless. Agents spread around the web by reusing passwords and access keys. Use strong passphrases and multi-factor authentication on every internet facing account. Monitor non-human accounts such as API keys, and remove standing administrator rights. 3. Limit what an intruder can reach. A contractor maintaining freezers needs access to the freezers and nothing else, and that access should end when the job does. Keep sensitive data apart, too. An ordering system may need delivery addresses, but payroll records can sit separately with their own controls. 4. Collect less, keep less. Delete personal information, or remove identifying details, once it’s no longer needed. The Woolworths database held about 14 million records and the Australia Post breach exposed about five million. Unnecessary data should be deleted or archived rather than taking risk of exposure. 5. Secure the supply chain. In one case, the Australians Signal Directorate described an attacker who used an AI tool to break into a target’s suppliers, forcing three organisations to take services offline. Give suppliers only the access they need, and watch their accounts as closely as your own administrators. 6. Build a human firewall. Our research argues for treating staff as active defenders rather than the weakest link . Train people to pause and verify. If an email asks you to change a supplier’s bank details, call the supplier on a number already on file. Make it easy to report a suspicious message, even after clicking, because a quick report can stop the damage spreading. As AI accelerates cyber attacks, organisations can build the cyber resilience by making security part of the design from day one. A secure-by-design approach helps teams prevent weaknesses, spot issues earlier and respond faster. Abu Barkat ullah (Barkat) is a member of the Australian Computer Society, Australian Information Security Association and the Institute of Electrical and Electronics Engineers. Mohiuddin Ahmed does not work for, consult, own shares in or receive funding from any company or organisation that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.",
+      "description": "The Conversation , CC BY-SA The National Australia Bank has joined the unenviable and growing list of companies that have experienced a cyber attack in a matter of days. Yesterday, the bank announced it had faced a denial-of-service attack which flooded its online services with traffic, disrupting internet banking and the mobile app for several hours. Meanwhile, Woolworths’ website and app remain offline after a cyber attack prompted the company to secure its systems on Tuesday. The sheer number of cyber incidents is staggering. Data breach monitoring service CyberSecurity Hunter recorded 17 disclosed cybersecurity incidents in Australia in the first nine days of December alone. Earlier today, Tony Burke, the federal home affairs minister, warned we’re in a “new era” of cyber attacks. The Australian Signals Directorate, Australia’s national intelligence agency, will also host an emergency briefing for major corporations to address the growing cyber risk. Artificial intelligence (AI) systems are contributing to this growing risk. But how exactly are cyber criminals able to use this technology to their advantage? How AI helps both sides AI is designed to make people more productive. But in the wrong hands it can just as easily make attackers more productive. The technology comes in many forms, each of which presents a different risk. Predictive AI learns patterns from examples and uses them to judge something new. A bank can use it to flag a payment that looks out of character. A security team can use it to spot unusual activity on a network, as they’ve been doing for years . But hackers can also use predictive AI to analyse past corporate breaches and publicly available software patch logs to forecast which systems are more vulnerable and could be their next target. Generative AI, such as ChatGPT, creates content, including text, code, videos and images. For criminals, that can mean polishing a scam email in a language they don’t speak well, impersonating someone, or getting help writing malicious software. A person still directs the attack. The AI makes parts of the work faster or more convincing. The United Kingdom’s National Cyber Security Centre has assessed that attackers are already using AI this way. An AI agent goes a step further. It uses a generative AI model, plus tools such as a web browser, to work towards a goal. Imagine asking it to find a train that gets you to Sydney by noon. It can look up the timetable, see that one service arrives too late and check another, without waiting for you to tell it what to do next. That ability to act, look at the result and choose the next step is what makes agents relevant to cyber attacks. A person can set the goal – for example, identifying a vulnerability in a company’s computer system – and delegate much of the work. AI agents can stay undetected by mimicking normal behaviour and still pursue denial of service attacks, analyse the response from the target and revise their tactics. The technology is already being used The role of AI in the recent Australian incidents remains unconfirmed. But the technology has been used in other cyber attacks. For example, the delivery company DoorDash recently disclosed that attackers used automated AI tools to gain access to its systems in November, exposing users’ contact details. In September 2025, AI firm Anthropic detected a cyber spying campaign in which human operators chose the targets and used AI agents to carry out much of the work. The breach of Australia’s Medicare system in September illustrates a different risk. An internal OpenAI agent, asked to research public spending on medicines, gained unauthorised access to non-public statistics on a Medicare website. Together, these cases show how a criminal can delegate parts of an attack, and even an ordinary research task can lead to unauthorised activity if an agent goes beyond what its operator intended. Criminals now package these capabilities into what practitioners call agentic intrusion frameworks . Generative AI still drives phishing and impersonation. But agents help explain the speed and volume of attacks Australia and other countries are now seeing . Can anything be done? AI helps defenders, as well as attackers, find weaknesses that are already there: an unpatched server, or a login page that never needed to be public. The race is over who finds and fixes a weakness first. Familiar defences still work, but they need to be applied consistently and quickly. These six steps can help organisations and their IT staff get the upper hand. 1. Shrink what attackers can see. AI agents scan the internet constantly, so anything online is found quickly. Take management interfaces for routers, firewalls and VPNs off the internet, and patch whatever must stay online. 2. Make stolen credentials worthless. Agents spread around the web by reusing passwords and access keys. Use strong passphrases and multi-factor authentication on every internet facing account. Monitor non-human accounts such as API keys, and remove standing administrator rights. 3. Limit what an intruder can reach. A contractor maintaining freezers needs access to the freezers and nothing else, and that access should end when the job does. Keep sensitive data apart, too. An ordering system may need delivery addresses, but payroll records can sit separately with their own controls. 4. Collect less, keep less. Delete personal information, or remove identifying details, once it’s no longer needed. The Woolworths database held about 14 million records and the Australia Post breach exposed about five million. Unnecessary data should be deleted or archived rather than taking risk of exposure. 5. Secure the supply chain. In one case, the Australians Signal Directorate described an attacker who used an AI tool to break into a target’s suppliers, forcing three organisations to take services offline. Give suppliers only the access they need, and watch their accounts as closely as your own administrators. 6. Build a human firewall. Our research argues for treating staff as active defenders rather than the weakest link . Train people to pause and verify. If an email asks you to change a supplier’s bank details, call the supplier on a number already on file. Make it easy to report a suspicious message, even after clicking, because a quick report can stop the damage spreading. As AI accelerates cyber attacks, organisations can build the cyber resilience by making security part of the design from day one. A secure-by-design approach helps teams prevent weaknesses, spot issues earlier and respond faster. Abu Barkat ullah (Barkat) is a member of the Australian Computer Society, Australian Information Security Association and the Institute of Electrical and Electronics Engineers. Mohiuddin Ahmed does not work for, consult, own shares in or receive funding from any company or organisation that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.",
+      "publishedAt": "2026-12-10T02:18:32Z",
+      "source": {
+        "id": "the-conversation-australia",
+        "name": "The Conversation Australia"
+      },
+      "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+      "url": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
+      "urlToImage": "https://images.theconversation.com/files/777511/original/file-20261210-76-zjx0z4.png?ixlib=rb-4.1.1&amp;rect=100%2C0%2C1798%2C1199&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop"
+    },
+    {
+      "author": "Roy Ward, Dan Walsh, Daniel Brettig",
+      "content": "Jack Clayton and Australia resume on day two chasing a big score in the first Test in Perth against New Zealand. Follow along live.",
+      "description": "Jack Clayton and Australia resume on day two chasing a big score in the first Test in Perth against New Zealand. Follow along live.",
+      "publishedAt": "2026-12-10T02:17:40Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Australia vs NZ LIVE: Clayton bats on after ton as day two begins; Star Kiwi bowler sent for back scans",
+      "url": "https://www.smh.com.au/sport/cricket/australia-vs-nz-live-jack-clayton-bats-on-after-century-as-black-caps-chase-wickets-on-day-two-20261210-p61l9w.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.27279752704791344%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_35/t_crop_custom/q_86%2Cf_auto/3ff2cfd95d745dd0b1eb5cc717c0cd7ed996d682"
+    },
+    {
+      "author": "Roy Ward, Dan Walsh, Daniel Brettig",
+      "content": "Jack Clayton and Australia resume on day two chasing a big score in the first Test in Perth against New Zealand. Follow along live.",
+      "description": "Jack Clayton and Australia resume on day two chasing a big score in the first Test in Perth against New Zealand. Follow along live.",
+      "publishedAt": "2026-12-10T02:17:40Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Australia vs NZ LIVE: Clayton bats on after ton as day two begins; Star Kiwi bowler sent for back scans",
+      "url": "https://www.smh.com.au/sport/cricket/australia-vs-nz-live-jack-clayton-bats-on-after-century-as-black-caps-chase-wickets-on-day-two-20261210-p61l9w.html?ref=rss&utm_medium=rss&utm_source=rss_sport",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.27279752704791344%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_35/t_crop_custom/q_86%2Cf_auto/3ff2cfd95d745dd0b1eb5cc717c0cd7ed996d682"
+    },
+    {
       "author": "Caroline Schelle",
       "content": "Follow our live coverage of the VCE and ATAR results.",
       "description": "Follow our live coverage of the VCE and ATAR results.",
-      "publishedAt": "2026-12-10T01:16:11Z",
+      "publishedAt": "2026-12-10T02:14:29Z",
       "source": {
         "id": "the-sydney-morning-herald",
         "name": "The Sydney Morning Herald"
@@ -12,6 +51,474 @@
       "title": "VCE results 2026 LIVE updates: Victorian year 12 students receive ATAR scores",
       "url": "https://www.smh.com.au/national/victoria/vce-results-2026-live-updates-victorian-year-12-students-receive-atar-scores-20261210-p61l1g.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.1282703488372093%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/b5634574f76d9985f609f746749014515fe27701"
+    },
+    {
+      "author": "Martin Pegan (now) and Jonathan Howcroft (later)",
+      "content": "Updates from the opening match of the series at Optus Stadium Play starts at 10.20am in Perth/1.20pm AEDT/3.20pm NZDT Any thoughts? Get in touch with an email New Zealand got 25 overs out of spinners Glenn Phillips and Rachin Ravindra on day one, alongside the four-pronged pace attack of Matt Henry, Kyle Jamieson, Nathan Smith and Will O’Rourke. The part-time tweakers tied down Australia just as they threatened to pull away and Ravindra even claimed the scalps of Cameron Green and Josh Inglis with the help of some outstanding catching. Black Caps skipper Tom Latham might have to call on the spin twins even more once the new ball tires on day two – and perhaps for the remainder of this Test – with Henry’s return to play in doubt after he was sidelined with a lower back issue . “We feel for him. It’s obviously sore but we’ll see how he pulls up tonight and make an assessment tomorrow,” Ravindra said after stumps on Wednesday. Continue reading...",
+      "description": "Updates from the opening match of the series at Optus Stadium Play starts at 10.20am in Perth/1.20pm AEDT/3.20pm NZDT Any thoughts? Get in touch with an email New Zealand got 25 overs out of spinners Glenn Phillips and Rachin Ravindra on day one, alongside the four-pronged pace attack of Matt Henry, Kyle Jamieson, Nathan Smith and Will O’Rourke. The part-time tweakers tied down Australia just as they threatened to pull away and Ravindra even claimed the scalps of Cameron Green and Josh Inglis with the help of some outstanding catching. Black Caps skipper Tom Latham might have to call on the spin twins even more once the new ball tires on day two – and perhaps for the remainder of this Test – with Henry’s return to play in doubt after he was sidelined with a lower back issue . “We feel for him. It’s obviously sore but we’ll see how he pulls up tonight and make an assessment tomorrow,” Ravindra said after stumps on Wednesday. Continue reading...",
+      "publishedAt": "2026-12-10T02:11:32Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "Australia v New Zealand: first men’s Test, day two – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates",
+      "urlToImage": "https://i.guim.co.uk/img/media/75a6783c3077fd16406d5b4491d2390f09275f05/776_0_4706_3765/master/4706.jpg?width=140&quality=85&auto=format&fit=max&s=0eb6779058c38655fc1802ab350c1b77"
+    },
+    {
+      "author": "Andrew Todd",
+      "content": "Kaiser Reef has struck bonanza-grade gold in maiden underground drilling at its Maldon project in Victoria, hitting 11.7m at 9.11g/t gold from 119.2m, including 1.1m at 61.34g/t.",
+      "description": "Kaiser Reef has struck bonanza-grade gold in maiden underground drilling at its Maldon project in Victoria, hitting 11.7m at 9.11g/t gold from 119.2m, including 1.1m at 61.34g/t.",
+      "publishedAt": "2026-12-10T02:08:38Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Kaiser strikes bonanza gold at historic Victorian mine",
+      "url": "https://www.smh.com.au/business/companies/kaiser-strikes-bonanza-gold-at-historic-victorian-mine-20261210-p61lfc.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.7354%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/e85d031df1fed2fb53431006b5a3f389b5af05f3c926c3b39976fdd6f413b9b4"
+    },
+    {
+      "author": "Andrew Todd",
+      "content": "Kaiser Reef has struck bonanza-grade gold in maiden underground drilling at its Maldon project in Victoria, hitting 11.7m at 9.11g/t gold from 119.2m, including 1.1m at 61.34g/t.",
+      "description": "Kaiser Reef has struck bonanza-grade gold in maiden underground drilling at its Maldon project in Victoria, hitting 11.7m at 9.11g/t gold from 119.2m, including 1.1m at 61.34g/t.",
+      "publishedAt": "2026-12-10T02:08:38Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Kaiser strikes bonanza gold at historic Victorian mine",
+      "url": "https://www.smh.com.au/business/companies/kaiser-strikes-bonanza-gold-at-historic-victorian-mine-20261210-p61lfc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.7354%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/e85d031df1fed2fb53431006b5a3f389b5af05f3c926c3b39976fdd6f413b9b4"
+    },
+    {
+      "author": "Nick Dent",
+      "content": "Queensland Ballet’s new production is one of those shows that have you reaching for the superlatives.",
+      "description": "Queensland Ballet’s new production is one of those shows that have you reaching for the superlatives.",
+      "publishedAt": "2026-12-10T02:08:37Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Don’t have tickets for The Nutcracker? You might have to cancel Christmas, and here’s why",
+      "url": "https://www.smh.com.au/national/queensland/don-t-have-tickets-for-the-nutcracker-you-might-have-to-cancel-christmas-and-here-s-why-20261210-p61bu6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.22344984266493054%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_377%2C$y_595/t_crop_custom/q_86%2Cf_auto/f2fc0de7748771ce70bd09f8e893d6addc6a8f1d"
+    },
+    {
+      "author": null,
+      "content": "Moaning noises interrupt a boxing press conference with Tyson Fury and Anthony Joshua on either side.",
+      "description": "Moaning noises interrupt a boxing press conference with Tyson Fury and Anthony Joshua on either side.",
+      "publishedAt": "2026-12-10T02:04:39Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Sex noises interrupt boxing press conference",
+      "url": "https://www.smh.com.au/sport/sex-noises-interrupt-boxing-press-conference-20261210-p61lfa.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/2ed5ff7cf4bd46e1413cf14dba57ea32949632a7"
+    },
+    {
+      "author": null,
+      "content": "Moaning noises interrupt a boxing press conference with Tyson Fury and Anthony Joshua on either side.",
+      "description": "Moaning noises interrupt a boxing press conference with Tyson Fury and Anthony Joshua on either side.",
+      "publishedAt": "2026-12-10T02:04:39Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Sex noises interrupt boxing press conference",
+      "url": "https://www.smh.com.au/sport/sex-noises-interrupt-boxing-press-conference-20261210-p61lfa.html?ref=rss&utm_medium=rss&utm_source=rss_sport",
+      "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/2ed5ff7cf4bd46e1413cf14dba57ea32949632a7"
+    },
+    {
+      "author": "Nick Visser",
+      "content": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
+      "description": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents. Continue reading...",
+      "publishedAt": "2026-12-10T02:03:19Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "Australia cyber-attack live news: Woolworths, Australia Post hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
+      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+      "urlToImage": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
+    },
+    {
+      "author": "Amber Schultz, Daniel Lo Surdo",
+      "content": "Ten aircraft have been deployed to battle the uncontained blaze which encroached on homes on Thursday.",
+      "description": "Ten aircraft have been deployed to battle the uncontained blaze which encroached on homes on Thursday.",
+      "publishedAt": "2026-12-10T02:02:34Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Exploding bullets as Sydney bushfire threatens homes ahead of new heatwave",
+      "url": "https://www.smh.com.au/national/nsw/exploding-bullets-as-sydney-bushfire-threatens-homes-ahead-of-new-heatwave-20261210-p61l9r.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.1902%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/aab8a8bfdef5f798bd98bf4c4e5c58ca378c85ac"
+    },
+    {
+      "author": "Elsie Lange and Jason Walls",
+      "content": "Northern Territory Police is calling for the community not to take the law into their own hands following a spate of alleged bashings on teenagers that they believe are related.",
+      "description": "Northern Territory Police is calling for the community not to take the law into their own hands following a spate of alleged bashings on teenagers that they believe are related.",
+      "publishedAt": "2026-12-10T02:01:40Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Police investigating third Alice Springs machete attack this week",
+      "url": "https://www.abc.net.au/news/2026-12-10/arrests-alice-springs-teenage-girl-machete-baseball-bat-attacks/107480936",
+      "urlToImage": null
+    },
+    {
+      "author": "Andrew Messenger with Australian Associated Press",
+      "content": "Christopher Sherring targeted building that had two women and children known to him inside, police say Get our breaking news email , free app or daily news podcast A firefighter has died after driving a car full of accelerants into an apartment complex in what police say was an act of domestic violence. Christopher Sherring, 37, was taken to hospital with serious injuries after the crash at 4am on Wednesday in the Gold Coast suburb of Tugun. He died later that day. In Australia, the crisis support service Lifeline is on 13 11 14 and the national family violence counselling service is on 1800 737 732 Continue reading...",
+      "description": "Christopher Sherring targeted building that had two women and children known to him inside, police say Get our breaking news email , free app or daily news podcast A firefighter has died after driving a car full of accelerants into an apartment complex in what police say was an act of domestic violence. Christopher Sherring, 37, was taken to hospital with serious injuries after the crash at 4am on Wednesday in the Gold Coast suburb of Tugun. He died later that day. In Australia, the crisis support service Lifeline is on 13 11 14 and the national family violence counselling service is on 1800 737 732 Continue reading...",
+      "publishedAt": "2026-12-10T02:01:36Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack",
+      "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
+      "urlToImage": "https://i.guim.co.uk/img/media/b8b988017597e55d62df278f88c1ff3bd08af512/0_0_2362_1890/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=741c501c3f9818c474b9433c1af1decf"
+    },
+    {
+      "author": "Graham Readfearn Environment and climate correspondent",
+      "content": "Temperatures above 40C expected across NSW by Sunday, as well as much of Victoria, South Australia and southern Queensland Five ways to beat the heatwave as temperatures hit 40C in many Australian states Get our breaking news email , free app or daily news podcast A second major heatwave of a summer that is barely weeks old is heading for eastern states this weekend with “exceptional and dangerous heat” pushing temperatures above 40C in many places. The Bureau of Meteorology is warning that severe and, in some places, extreme heatwave conditions will cover the entire state of New South Wales by Sunday, as well as large parts of Victoria, South Australia and southern Queensland. Continue reading...",
+      "description": "Temperatures above 40C expected across NSW by Sunday, as well as much of Victoria, South Australia and southern Queensland Five ways to beat the heatwave as temperatures hit 40C in many Australian states Get our breaking news email , free app or daily news podcast A second major heatwave of a summer that is barely weeks old is heading for eastern states this weekend with “exceptional and dangerous heat” pushing temperatures above 40C in many places. The Bureau of Meteorology is warning that severe and, in some places, extreme heatwave conditions will cover the entire state of New South Wales by Sunday, as well as large parts of Victoria, South Australia and southern Queensland. Continue reading...",
+      "publishedAt": "2026-12-10T02:00:14Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+      "urlToImage": "https://i.guim.co.uk/img/media/f4ec33ee9f3837d8267f095b7ab3c9143e9b8ea4/62_0_740_592/master/740.jpg?width=140&quality=85&auto=format&fit=max&s=865e66333ebf3802243cfe6521bf30ee"
+    },
+    {
+      "author": "Christine Flatley",
+      "content": "Joe Furlonger was \"in the doldrums\" when he took his kids to a circus, and it inspired him to spend years creating art about the theatrics. Here are five works to see at his exhibition.",
+      "description": "Joe Furlonger was \"in the doldrums\" when he took his kids to a circus, and it inspired him to spend years creating art about the theatrics. Here are five works to see at his exhibition.",
+      "publishedAt": "2026-12-10T02:00:00Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Five works to see at Circus exhibition",
+      "url": "https://www.abc.net.au/news/2026-12-10/five-circus-artworks-to-see-pine-rivers-joe-furlonger/107428462",
+      "urlToImage": null
+    },
+    {
+      "author": "Erin Pearson",
+      "content": "The media mogul had 13 charges against him over the incident that left wife Stefanie with a broken tailbone withdrawn after pleading guilty to falsely imprisoning her in their St Kilda penthouse.",
+      "description": "The media mogul had 13 charges against him over the incident that left wife Stefanie with a broken tailbone withdrawn after pleading guilty to falsely imprisoning her in their St Kilda penthouse.",
+      "publishedAt": "2026-12-10T01:59:37Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Antony Catalano pleads guilty to falsely imprisoning his wife, but escapes assault charges",
+      "url": "https://www.smh.com.au/national/victoria/antony-catalano-pleads-guilty-to-falsely-imprisoning-his-wife-but-escapes-assault-charges-20261210-p61lea.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.2648%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/9b158d469449e0eff39e58e3aa8b659c1654de62"
+    },
+    {
+      "author": "Jon Pierik",
+      "content": "The AFL and its players are headed for a showdown over pay and conditions next year, and over suggestions to toughen the tribunal process.",
+      "description": "The AFL and its players are headed for a showdown over pay and conditions next year, and over suggestions to toughen the tribunal process.",
+      "publishedAt": "2026-12-10T01:49:14Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "‘Almost a criminal’: Players set battle lines over AFL tribunal, and pay",
+      "url": "https://www.smh.com.au/sport/afl/almost-a-criminal-players-set-battle-lines-over-afl-tribunal-and-pay-20261210-p61l6k.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.2626%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/d9deef1a2729f41b9bd2744d7c088d6d439dcc9d"
+    },
+    {
+      "author": "Jon Pierik",
+      "content": "The AFL and its players are headed for a showdown over pay and conditions next year, and over suggestions to toughen the tribunal process.",
+      "description": "The AFL and its players are headed for a showdown over pay and conditions next year, and over suggestions to toughen the tribunal process.",
+      "publishedAt": "2026-12-10T01:49:14Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "‘Almost a criminal’: Players set battle lines over AFL tribunal, and pay",
+      "url": "https://www.smh.com.au/sport/afl/almost-a-criminal-players-set-battle-lines-over-afl-tribunal-and-pay-20261210-p61l6k.html?ref=rss&utm_medium=rss&utm_source=rss_sport",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.2626%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/d9deef1a2729f41b9bd2744d7c088d6d439dcc9d"
+    },
+    {
+      "author": "Harriet Cunningham, John Shand",
+      "content": "Ensemble Theatre had a huge hit with the 2023 comedy Midnight Murder at Hamlington Hall. Now its creators are back with a seriously funny sequel.",
+      "description": "Ensemble Theatre had a huge hit with the 2023 comedy Midnight Murder at Hamlington Hall. Now its creators are back with a seriously funny sequel.",
+      "publishedAt": "2026-12-10T01:47:54Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Laughs come thick and fast in familiar story of amateur theatre in chaos",
+      "url": "https://www.smh.com.au/culture/live-reviews/laughs-come-thick-and-fast-in-familiar-story-of-amateur-theatre-in-chaos-20261210-p61lc8.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_59/t_crop_custom/q_86%2Cf_auto/5771a371c9133f74eb3727d8a14fdba94b652ea5"
+    },
+    {
+      "author": "Harriet Cunningham, John Shand",
+      "content": "Ensemble Theatre had a huge hit with the 2023 comedy Midnight Murder at Hamlington Hall. Now its creators are back with a seriously funny sequel.",
+      "description": "Ensemble Theatre had a huge hit with the 2023 comedy Midnight Murder at Hamlington Hall. Now its creators are back with a seriously funny sequel.",
+      "publishedAt": "2026-12-10T01:47:54Z",
+      "source": {
+        "id": "the-age",
+        "name": "The Age"
+      },
+      "title": "Laughs come thick and fast in familiar story of amateur theatre in chaos",
+      "url": "https://www.theage.com.au/culture/live-reviews/laughs-come-thick-and-fast-in-familiar-story-of-amateur-theatre-in-chaos-20261210-p61lc8.html?ref=rss&utm_medium=rss&utm_source=rss_culture",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_59/t_crop_custom/q_86%2Cf_auto/5771a371c9133f74eb3727d8a14fdba94b652ea5"
+    },
+    {
+      "author": "Craig Kerry",
+      "content": "Hawkesbury horseman Brad Widdup said the loss of Savvy Hallie was a reality check for him during a challenging time for many trainers.",
+      "description": "Hawkesbury horseman Brad Widdup said the loss of Savvy Hallie was a reality check for him during a challenging time for many trainers.",
+      "publishedAt": "2026-12-10T01:47:53Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Widdup chasing feature wins to soften blow of losing star mare",
+      "url": "https://www.smh.com.au/sport/racing/widdup-chasing-feature-wins-to-soften-blow-of-losing-star-mare-20261210-p61lai.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.3531%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_9/t_crop_custom/q_86%2Cf_auto/e160df92c666aea1645ec99d8461c92fd33d9974"
+    },
+    {
+      "author": "Craig Kerry",
+      "content": "Hawkesbury horseman Brad Widdup said the loss of Savvy Hallie was a reality check for him during a challenging time for many trainers.",
+      "description": "Hawkesbury horseman Brad Widdup said the loss of Savvy Hallie was a reality check for him during a challenging time for many trainers.",
+      "publishedAt": "2026-12-10T01:47:53Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Widdup chasing feature wins to soften blow of losing star mare",
+      "url": "https://www.smh.com.au/sport/racing/widdup-chasing-feature-wins-to-soften-blow-of-losing-star-mare-20261210-p61lai.html?ref=rss&utm_medium=rss&utm_source=rss_sport",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.3531%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_9/t_crop_custom/q_86%2Cf_auto/e160df92c666aea1645ec99d8461c92fd33d9974"
+    },
+    {
+      "author": "Adam Liaw",
+      "content": "This is like corn fritters with bacon for breakfast or brunch, but much easier.",
+      "description": "This is like corn fritters with bacon for breakfast or brunch, but much easier.",
+      "publishedAt": "2026-12-10T01:47:12Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Adam Liaw’s bacon and corn zucchini slice with smashed avocado",
+      "url": "https://www.smh.com.au/goodfood/recipes/bacon-and-corn-zucchini-slice-20261210-p61lel.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.182%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_71/t_crop_custom/q_86%2Cf_auto/d3f455b86c90c7abce02f8e7bd5d163690edb60e"
+    },
+    {
+      "author": "Simon Smale, Chris De Silva, and Henry Hanson",
+      "content": "Australia is pushing for lower-order runs as debutant centurion Jack Clayton resumes his innings on day two at Perth Stadium. Follow live.",
+      "description": "Australia is pushing for lower-order runs as debutant centurion Jack Clayton resumes his innings on day two at Perth Stadium. Follow live.",
+      "publishedAt": "2026-12-10T01:47:11Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Live: Clayton resumes as Australia looks to push on",
+      "url": "https://www.abc.net.au/news/2026-12-10/live-updates-australia-vs-new-zealand-first-test-day-two-perth/107483884",
+      "urlToImage": null
+    },
+    {
+      "author": "Marcus Teague",
+      "content": "The homespun R&B auteur brings beauty in the noise at his debut Australian show.",
+      "description": "The homespun R&B auteur brings beauty in the noise at his debut Australian show.",
+      "publishedAt": "2026-12-10T01:46:18Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "This arena show was a modest affair – and that’s all it needed to be",
+      "url": "https://www.smh.com.au/culture/live-reviews/this-arena-show-was-a-modest-affair-and-that-s-all-it-needed-to-be-20261210-p61ld5.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5918d84ea74ef5fb7a589c7583d30d079d8b508a"
+    },
+    {
+      "author": "Marcus Teague",
+      "content": "The homespun R&B auteur brings beauty in the noise at his debut Australian show.",
+      "description": "The homespun R&B auteur brings beauty in the noise at his debut Australian show.",
+      "publishedAt": "2026-12-10T01:46:18Z",
+      "source": {
+        "id": "the-age",
+        "name": "The Age"
+      },
+      "title": "This arena show was a modest affair – and that’s all it needed to be",
+      "url": "https://www.theage.com.au/culture/live-reviews/this-arena-show-was-a-modest-affair-and-that-s-all-it-needed-to-be-20261210-p61ld5.html?ref=rss&utm_medium=rss&utm_source=rss_culture",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5918d84ea74ef5fb7a589c7583d30d079d8b508a"
+    },
+    {
+      "author": "Jonathan Barrett Business editor",
+      "content": "Anthony Albanese says he hopes Matt Latimore’s resource firm can help the South Australian plant, and ‘nothing is more important than making steel’ Anthony Albanese has named coal billionaire Matt Latimore as the preferred buyer for the troubled Whyalla steelworks, declaring the deal vital to Australia’s manufacturing future. The prime minister said on Thursday he was pleased to make the announcement before Christmas to give comfort to workers. Continue reading...",
+      "description": "Anthony Albanese says he hopes Matt Latimore’s resource firm can help the South Australian plant, and ‘nothing is more important than making steel’ Anthony Albanese has named coal billionaire Matt Latimore as the preferred buyer for the troubled Whyalla steelworks, declaring the deal vital to Australia’s manufacturing future. The prime minister said on Thursday he was pleased to make the announcement before Christmas to give comfort to workers. Continue reading...",
+      "publishedAt": "2026-12-10T01:43:39Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "Coal billionaire announced as preferred buyer of embattled Whyalla steelworks",
+      "url": "https://www.theguardian.com/business/2026/dec/10/whyalla-steelworks-south-australia-buyer-matt-latimore",
+      "urlToImage": "https://i.guim.co.uk/img/media/58b25b789e3f47c95da162e83cfe9da9c8418df2/1548_0_5255_4210/master/5255.jpg?width=140&quality=85&auto=format&fit=max&s=5426b1e68a111b23c0ace26d45fd5826"
+    },
+    {
+      "author": "Matt Shea",
+      "content": "Detour has found its community in a striking warehouse space. And yes, the KFD, Hawaiian curry and charcoal roasted broccoli are all present and correct.",
+      "description": "Detour has found its community in a striking warehouse space. And yes, the KFD, Hawaiian curry and charcoal roasted broccoli are all present and correct.",
+      "publishedAt": "2026-12-10T01:42:45Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Two long years later, a Gabba classic is reborn in Fish Lane",
+      "url": "https://www.smh.com.au/goodfood/brisbane-eating-out/two-long-years-later-a-gabba-classic-is-reborn-in-fish-lane-20261210-p61kfk.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.212%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_90/t_crop_custom/q_86%2Cf_auto/75684933cf11792a44ef1cf60bc8befe82ff993a"
+    },
+    {
+      "author": "Nick Bonyhady",
+      "content": "The supermarket giant is making uneven progress receiving goods as it looks to keep its stores stocked leading up to Christmas following the cyberattack.",
+      "description": "The supermarket giant is making uneven progress receiving goods as it looks to keep its stores stocked leading up to Christmas following the cyberattack.",
+      "publishedAt": "2026-12-10T01:36:25Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "The Woolies hack has had a huge impact on food supply chains. Here’s where it’s at in your state",
+      "url": "https://www.smh.com.au/business/companies/revealed-the-cybersecurity-crisis-pros-guiding-woolworths-20261210-p61la1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.3519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_147%2C$y_0/t_crop_custom/q_86%2Cf_auto/8481f019b13dc718a286ad6cb5905f655b5b51d2"
+    },
+    {
+      "author": "Nick Bonyhady",
+      "content": "The supermarket giant is making uneven progress receiving goods as it looks to keep its stores stocked leading up to Christmas following the cyberattack.",
+      "description": "The supermarket giant is making uneven progress receiving goods as it looks to keep its stores stocked leading up to Christmas following the cyberattack.",
+      "publishedAt": "2026-12-10T01:36:25Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "The Woolies hack has had a huge impact on food supply chains. Here’s where it’s at in your state",
+      "url": "https://www.smh.com.au/business/companies/revealed-the-cybersecurity-crisis-pros-guiding-woolworths-20261210-p61la1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.3519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_147%2C$y_0/t_crop_custom/q_86%2Cf_auto/8481f019b13dc718a286ad6cb5905f655b5b51d2"
+    },
+    {
+      "author": "Michaela Whitbourn, Clare Sibthorpe",
+      "content": "The head of an organisation said Jones was not invited to further functions after he allegedly touched one of its executives on the bottom, a court has heard.",
+      "description": "The head of an organisation said Jones was not invited to further functions after he allegedly touched one of its executives on the bottom, a court has heard.",
+      "publishedAt": "2026-12-10T01:34:15Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Alan Jones banned after alleged incident at Sydney event, text says",
+      "url": "https://www.smh.com.au/national/nsw/alan-jones-banned-after-alleged-incident-at-sydney-event-text-says-20261210-p61ld6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.9806%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_22/t_crop_custom/q_86%2Cf_auto/c656b2ce7ce53455bf037d91b5e1f4b2df7095f169506163c98dc1fbdc23057a"
+    },
+    {
+      "author": "Monty Jacka",
+      "content": "There would be \"significant\" financial consequences if Tasmania scrapped a contract with the company building the Hobart stadium, Treasurer Eric Abetz says.",
+      "description": "There would be \"significant\" financial consequences if Tasmania scrapped a contract with the company building the Hobart stadium, Treasurer Eric Abetz says.",
+      "publishedAt": "2026-12-10T01:33:47Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Hobart stadium contract's break cost to be 'significant', Abetz says",
+      "url": "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588",
+      "urlToImage": null
+    },
+    {
+      "author": null,
+      "content": "Housing Trust tenants living among fire-ravaged buildings facing demolition have been left fretting over their belongings as the state's housing minister admits authorities could have \"communicated better\".",
+      "description": "Housing Trust tenants living among fire-ravaged buildings facing demolition have been left fretting over their belongings as the state's housing minister admits authorities could have \"communicated better\".",
+      "publishedAt": "2026-12-10T01:32:36Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "SA Housing Trust under fire as tenants receive emergency accommodation",
+      "url": "https://www.abc.net.au/news/2026-12-10/housing-trust-fire-uninhabitable-dwellings-housing-minister/107480512",
+      "urlToImage": null
+    },
+    {
+      "author": null,
+      "content": "4WD Supacentre's website was taken offline after hackers gained access, exposing customers' payment data between November 30 and December 9.",
+      "description": "4WD Supacentre's website was taken offline after hackers gained access, exposing customers' payment data between November 30 and December 9.",
+      "publishedAt": "2026-12-10T01:28:07Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Outdoor supplies website hacked exposing customer data",
+      "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570",
+      "urlToImage": null
+    },
+    {
+      "author": "Krishani Dhanji",
+      "content": "Social services minister launches campaign against practice, which is being ‘fed to young people through violent pornography’ Get our breaking news email , free app or daily news podcast The government has launched a multimillion-dollar campaign to raise awareness and protect young people against sexual strangulation, which the social services minister warns is being “fed to young people” through violent pornography. Tanya Plibersek announced $5.8m to help young people understand the risks of strangulation, including permanent brain damage or death, and fund frontline workers to identify and respond to “early signs of serious harm of sexual strangulation”. Continue reading...",
+      "description": "Social services minister launches campaign against practice, which is being ‘fed to young people through violent pornography’ Get our breaking news email , free app or daily news podcast The government has launched a multimillion-dollar campaign to raise awareness and protect young people against sexual strangulation, which the social services minister warns is being “fed to young people” through violent pornography. Tanya Plibersek announced $5.8m to help young people understand the risks of strangulation, including permanent brain damage or death, and fund frontline workers to identify and respond to “early signs of serious harm of sexual strangulation”. Continue reading...",
+      "publishedAt": "2026-12-10T01:27:58Z",
+      "source": {
+        "id": "the-guardian-australia",
+        "name": "The Guardian Australia"
+      },
+      "title": "Sexual strangulation targeted in $5.8m plan as Plibersek says people ‘don’t know how dangerous this is’",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb",
+      "urlToImage": "https://i.guim.co.uk/img/media/702655d81f50ffc82cd1a885e8a1a28c7b98b695/1207_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3dcd81ea040b770ebbfeb661f5a1baed"
+    },
+    {
+      "author": "Elias Visontay",
+      "content": "The retailer has given a gloomy assessment, saying tough trading conditions will hurt its bottom line even with less competition following the collapse of David Jones.",
+      "description": "The retailer has given a gloomy assessment, saying tough trading conditions will hurt its bottom line even with less competition following the collapse of David Jones.",
+      "publishedAt": "2026-12-10T01:23:09Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Cost-of-living squeeze hits Myer sales as shoppers hold back on spending",
+      "url": "https://www.smh.com.au/business/companies/cost-of-living-squeeze-hits-myer-sales-as-shoppers-hold-back-on-spending-20261210-p61ldp.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.3804121455439815%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_940%2C$y_256/t_crop_custom/q_86%2Cf_auto/569c46cade2580b93deb4ed914f5af35af2e55ae"
+    },
+    {
+      "author": "Elias Visontay",
+      "content": "The retailer has given a gloomy assessment, saying tough trading conditions will hurt its bottom line even with less competition following the collapse of David Jones.",
+      "description": "The retailer has given a gloomy assessment, saying tough trading conditions will hurt its bottom line even with less competition following the collapse of David Jones.",
+      "publishedAt": "2026-12-10T01:23:09Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Cost-of-living squeeze hits Myer sales as shoppers hold back on spending",
+      "url": "https://www.smh.com.au/business/companies/cost-of-living-squeeze-hits-myer-sales-as-shoppers-hold-back-on-spending-20261210-p61ldp.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.3804121455439815%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_940%2C$y_256/t_crop_custom/q_86%2Cf_auto/569c46cade2580b93deb4ed914f5af35af2e55ae"
+    },
+    {
+      "author": null,
+      "content": "See the images that made amateur and professional wildlife photographers around the world giggle.",
+      "description": "See the images that made amateur and professional wildlife photographers around the world giggle.",
+      "publishedAt": "2026-12-10T01:22:10Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Daring squirrel leap wins funniest wildlife photo of the year",
+      "url": "https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818",
+      "urlToImage": null
+    },
+    {
+      "author": "Brittany Busch",
+      "content": "The cyberattacks are coming “thick and fast”, Tony Burke has warned, but no single bad actor is to blame.",
+      "description": "The cyberattacks are coming “thick and fast”, Tony Burke has warned, but no single bad actor is to blame.",
+      "publishedAt": "2026-12-10T01:19:03Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Canberra holds cyber threat crisis talks as Burke urges Australians not to panic buy",
+      "url": "https://www.smh.com.au/politics/federal/canberra-holds-cyber-threat-crisis-talks-as-burke-urges-australians-not-to-panic-buy-20261210-p61l9s.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.2523%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_79%2C$y_0/t_crop_custom/q_86%2Cf_auto/75bf411a4275eb11b4da600fcd2ed00194cdb113"
     },
     {
       "author": "Murray Ward",
@@ -41,8 +548,8 @@
     },
     {
       "author": "Stephen Bartholomeusz",
-      "content": "Donald Trump emailed US Federal Reserve Board governors urging them to cut interest rates. They raised them.",
-      "description": "Donald Trump emailed US Federal Reserve Board governors urging them to cut interest rates. They raised them.",
+      "content": "Donald Trump emailed US Federal Reserve Board governors, urging them to cut interest rates. They raised them.",
+      "description": "Donald Trump emailed US Federal Reserve Board governors, urging them to cut interest rates. They raised them.",
       "publishedAt": "2026-12-10T01:04:51Z",
       "source": {
         "id": "the-sydney-morning-herald",
@@ -54,8 +561,8 @@
     },
     {
       "author": "Stephen Bartholomeusz",
-      "content": "Donald Trump emailed US Federal Reserve Board governors urging them to cut interest rates. They raised them.",
-      "description": "Donald Trump emailed US Federal Reserve Board governors urging them to cut interest rates. They raised them.",
+      "content": "Donald Trump emailed US Federal Reserve Board governors, urging them to cut interest rates. They raised them.",
+      "description": "Donald Trump emailed US Federal Reserve Board governors, urging them to cut interest rates. They raised them.",
       "publishedAt": "2026-12-10T01:04:51Z",
       "source": {
         "id": "the-sydney-morning-herald",
@@ -131,19 +638,6 @@
       "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/46d4bab08683223cd15aca2baed34201588f7b11"
     },
     {
-      "author": "Nick Visser",
-      "content": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast It’s not just Woolworths Australia Post said on Tuesday that 5 million customers’ personal details had been hacked in a separate data breach, as well as the details of 335,000 current and former employees. Customers’ names, addresses and email addresses were affected. ASIC and APRA have moved quickly to bring together hundreds of entities across the financial system for a roundtable supported by the ASD. We have used our regulatory network to connect these entities directly with ASD, to ensure they have access to consistent and timely information and guidance. Developments in frontier AI and quantum computing are increasing the risk to traditional cryptography and cyber security systems. Organisations should follow the ASD’s guidance and act now to ensure they have strong cyber fundamentals and a refined post-quantum transition plan. Continue reading...",
-      "description": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast It’s not just Woolworths Australia Post said on Tuesday that 5 million customers’ personal details had been hacked in a separate data breach, as well as the details of 335,000 current and former employees. Customers’ names, addresses and email addresses were affected. ASIC and APRA have moved quickly to bring together hundreds of entities across the financial system for a roundtable supported by the ASD. We have used our regulatory network to connect these entities directly with ASD, to ensure they have access to consistent and timely information and guidance. Developments in frontier AI and quantum computing are increasing the risk to traditional cryptography and cyber security systems. Organisations should follow the ASD’s guidance and act now to ensure they have strong cyber fundamentals and a refined post-quantum transition plan. Continue reading...",
-      "publishedAt": "2026-12-10T00:58:24Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Woolworths outage live updates: Albanese says no indication foreign actor behind hacks as Burke says Australians in ‘new era’ of cyber-attacks",
-      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-      "urlToImage": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
-    },
-    {
       "author": "Paul Sakkal",
       "content": "Anthony Albanese’s top ministers recently discussed how to reboot Labor’s strategy amid a primary vote slump and a third backbencher breaking ranks.",
       "description": "Anthony Albanese’s top ministers recently discussed how to reboot Labor’s strategy amid a primary vote slump and a third backbencher breaking ranks.",
@@ -155,32 +649,6 @@
       "title": "Whack Trump: The tactic gaining momentum inside Albanese’s cabinet",
       "url": "https://www.smh.com.au/politics/federal/whack-trump-the-tactic-gaining-momentum-inside-albanese-s-cabinet-20261210-p61lbi.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5b872a7e8b0f4c5df694c80904ea616fa25da6ad"
-    },
-    {
-      "author": "Nick Bonyhady",
-      "content": "The supermarket giant is making uneven progress receiving goods as it looks to keep its stores stocked leading up to Christmas following the cyberattack.",
-      "description": "The supermarket giant is making uneven progress receiving goods as it looks to keep its stores stocked leading up to Christmas following the cyberattack.",
-      "publishedAt": "2026-12-10T00:54:59Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "The Woolies hack has had a huge impact on food supply chains. Here’s where it’s at in your state",
-      "url": "https://www.smh.com.au/business/companies/revealed-the-cybersecurity-crisis-pros-guiding-woolworths-20261210-p61la1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.3519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_147%2C$y_0/t_crop_custom/q_86%2Cf_auto/8481f019b13dc718a286ad6cb5905f655b5b51d2"
-    },
-    {
-      "author": "Nick Bonyhady",
-      "content": "The supermarket giant is making uneven progress receiving goods as it looks to keep its stores stocked leading up to Christmas following the cyberattack.",
-      "description": "The supermarket giant is making uneven progress receiving goods as it looks to keep its stores stocked leading up to Christmas following the cyberattack.",
-      "publishedAt": "2026-12-10T00:54:59Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "The Woolies hack has had a huge impact on food supply chains. Here’s where it’s at in your state",
-      "url": "https://www.smh.com.au/business/companies/revealed-the-cybersecurity-crisis-pros-guiding-woolworths-20261210-p61la1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.3519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_147%2C$y_0/t_crop_custom/q_86%2Cf_auto/8481f019b13dc718a286ad6cb5905f655b5b51d2"
     },
     {
       "author": "Adrian Proszenko, Christy Doran",
@@ -209,7 +677,7 @@
       "urlToImage": "https://static.ffx.io/images/$zoom_0.6294%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_94%2C$y_0/t_crop_custom/q_86%2Cf_auto/c39bb15d5e02f4333f08e82d8c7c6ecce7c338e243afe25f2b811b505e6c446a"
     },
     {
-      "author": null,
+      "author": "Daniel Keane",
       "content": "M Resources has been confirmed as the preferred bidder for the Whyalla steelworks, with the company's boss telling local workers that he was not interested in empty promises or being a \"knight in shining armour\".",
       "description": "M Resources has been confirmed as the preferred bidder for the Whyalla steelworks, with the company's boss telling local workers that he was not interested in empty promises or being a \"knight in shining armour\".",
       "publishedAt": "2026-12-10T00:49:45Z",
@@ -217,7 +685,7 @@
         "id": "abc-news-australia",
         "name": "ABC News Australia"
       },
-      "title": "Breaking: Whyalla preferred bidder 'not here to be a knight in shining armour'",
+      "title": "Whyalla preferred bidder 'not here to be a knight in shining armour'",
       "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214",
       "urlToImage": null
     },
@@ -230,7 +698,7 @@
         "id": "the-guardian-australia",
         "name": "The Guardian Australia"
       },
-      "title": "First gas exploration license in more than a decade approved by NSW government",
+      "title": "First gas exploration licence in more than a decade approved by NSW government",
       "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
       "urlToImage": "https://i.guim.co.uk/img/media/227dcc4be932d831c026650a4f387a0123b9c5be/168_0_3165_2532/master/3165.jpg?width=140&quality=85&auto=format&fit=max&s=a22105613e8f5d37b2f824625cd6e91f"
     },
@@ -313,19 +781,6 @@
       "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/7c03c618d22ffed1e712ac13c317dcd92b66a5f1"
     },
     {
-      "author": "Andrew Messenger with Australian-Associated Press",
-      "content": "Christopher Sherring, a NSW firefighter, drove the car into a Gold Coast unit block that had two women and children inside, police say A firefighter has died after driving a car full of accelerants into an apartment complex in what police say was an act of domestic violence. Christopher Sherring, 37, was taken to hospital with serious injuries after the crash at 4am on Wednesday in the Gold Coast suburb of Tugun. He died later that day. In Australia, the crisis support service Lifeline is on 13 11 14 and the national family violence counselling service is on 1800 737 732 Continue reading...",
-      "description": "Christopher Sherring, a NSW firefighter, drove the car into a Gold Coast unit block that had two women and children inside, police say A firefighter has died after driving a car full of accelerants into an apartment complex in what police say was an act of domestic violence. Christopher Sherring, 37, was taken to hospital with serious injuries after the crash at 4am on Wednesday in the Gold Coast suburb of Tugun. He died later that day. In Australia, the crisis support service Lifeline is on 13 11 14 and the national family violence counselling service is on 1800 737 732 Continue reading...",
-      "publishedAt": "2026-12-10T00:39:58Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Firefighter dies after ‘driving car full of accelerants’ into a unit block in domestic violence incident",
-      "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
-      "urlToImage": "https://i.guim.co.uk/img/media/b8b988017597e55d62df278f88c1ff3bd08af512/0_0_2362_1890/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=741c501c3f9818c474b9433c1af1decf"
-    },
-    {
       "author": "Megan Gorrey",
       "content": "Waverley’s mayor has cut building heights proposed for the eastern suburbs in response to local backlash. Liberal councillors say the new plan maintains the status quo.",
       "description": "Waverley’s mayor has cut building heights proposed for the eastern suburbs in response to local backlash. Liberal councillors say the new plan maintains the status quo.",
@@ -337,45 +792,6 @@
       "title": "The Sydney council split over 3000 homes and a ‘weird little forest’ in the eastern suburbs",
       "url": "https://www.smh.com.au/politics/nsw/the-sydney-council-split-over-3000-homes-and-a-weird-little-forest-in-the-eastern-suburbs-20261210-p61kvj.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.5181017612524461%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_53/t_crop_custom/q_86%2Cf_auto/57a1ac2663127e88af9815262c2e59c8f589e34cb723469cc2776846f6d45598"
-    },
-    {
-      "author": "Marcus Teague",
-      "content": "The homespun R&B auteur brings beauty in the noise at his debut Australian show.",
-      "description": "The homespun R&B auteur brings beauty in the noise at his debut Australian show.",
-      "publishedAt": "2026-12-10T00:35:13Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "This arena show was a modest affair – and that’s all it needed to be",
-      "url": "https://www.smh.com.au/culture/live-reviews/this-arena-show-was-a-modest-affair-and-that-s-all-it-needed-to-be-20261210-p61ld5.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5918d84ea74ef5fb7a589c7583d30d079d8b508a"
-    },
-    {
-      "author": "Marcus Teague",
-      "content": "The homespun R&B auteur brings beauty in the noise at his debut Australian show.",
-      "description": "The homespun R&B auteur brings beauty in the noise at his debut Australian show.",
-      "publishedAt": "2026-12-10T00:35:13Z",
-      "source": {
-        "id": "the-age",
-        "name": "The Age"
-      },
-      "title": "This arena show was a modest affair – and that’s all it needed to be",
-      "url": "https://www.theage.com.au/culture/live-reviews/this-arena-show-was-a-modest-affair-and-that-s-all-it-needed-to-be-20261210-p61ld5.html?ref=rss&utm_medium=rss&utm_source=rss_culture",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5918d84ea74ef5fb7a589c7583d30d079d8b508a"
-    },
-    {
-      "author": "Amber Schultz, Daniel Lo Surdo",
-      "content": "The Rural Fire Service has warned people to remain on high alert given the forecast of extreme conditions.",
-      "description": "The Rural Fire Service has warned people to remain on high alert given the forecast of extreme conditions.",
-      "publishedAt": "2026-12-10T00:32:30Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Exploding bullets as Sydney bushfire threatens homes ahead of new heatwave",
-      "url": "https://www.smh.com.au/national/nsw/exploding-bullets-as-sydney-bushfire-threatens-homes-ahead-of-new-heatwave-20261210-p61l9r.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_40/t_crop_custom/q_86%2Cf_auto/5f879508910392be59681ae179d72e38fca5e714"
     },
     {
       "author": "Michael Koziol",
@@ -703,19 +1119,6 @@
       "urlToImage": "https://i.guim.co.uk/img/media/082b1161d4d54c7af8395054e7d9167c57924fcb/368_0_3683_2946/master/3683.jpg?width=140&quality=85&auto=format&fit=max&s=b83ff566b3c110b18082d847bfea3aa5"
     },
     {
-      "author": "Brittany Busch",
-      "content": "The cyberattacks are coming “thick and fast”, Tony Burke has warned, but no single bad actor is to blame.",
-      "description": "The cyberattacks are coming “thick and fast”, Tony Burke has warned, but no single bad actor is to blame.",
-      "publishedAt": "2026-12-09T23:50:44Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Canberra holds cyber threat crisis talks as Burke urges Australians not to panic buy",
-      "url": "https://www.smh.com.au/politics/federal/canberra-holds-cyber-threat-crisis-talks-as-burke-urges-australians-not-to-panic-buy-20261210-p61l9s.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.2523%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_79%2C$y_0/t_crop_custom/q_86%2Cf_auto/75bf411a4275eb11b4da600fcd2ed00194cdb113"
-    },
-    {
       "author": "Nick Toscano",
       "content": "Prime Minister Anthony Albanese is set to announce coal baron Matt Latimore as the winning bidder for the collapsed Whyalla steelworks.",
       "description": "Prime Minister Anthony Albanese is set to announce coal baron Matt Latimore as the winning bidder for the collapsed Whyalla steelworks.",
@@ -896,19 +1299,6 @@
       "title": "Three centuries in three debuts shows Clayton's cricketing calibre",
       "url": "https://www.abc.net.au/news/2026-12-10/australia-vs-newzealand-first-test-jack-clayton-explainer/107482528",
       "urlToImage": null
-    },
-    {
-      "author": "Krishani Dhanji",
-      "content": "Social services minister launches campaign against practice, which is being ‘fed to young people through violent pornography’ Get our breaking news email , free app or daily news podcast The government has launched a multimillion-dollar campaign to raise awareness and protect young people against sexual strangulation, which the social services minister warns is being “fed to young people” through violent pornography. Tanya Plibersek announced $5.8m to help young people understand the risks of strangulation, including permanent brain damage or death, and fund frontline workers to identify and respond to “early signs of signs of serious harm of sexual strangulation”. Continue reading...",
-      "description": "Social services minister launches campaign against practice, which is being ‘fed to young people through violent pornography’ Get our breaking news email , free app or daily news podcast The government has launched a multimillion-dollar campaign to raise awareness and protect young people against sexual strangulation, which the social services minister warns is being “fed to young people” through violent pornography. Tanya Plibersek announced $5.8m to help young people understand the risks of strangulation, including permanent brain damage or death, and fund frontline workers to identify and respond to “early signs of signs of serious harm of sexual strangulation”. Continue reading...",
-      "publishedAt": "2026-12-09T22:55:49Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Sexual strangulation targeted in $5.8m plan as Plibersek says people ‘don’t know how dangerous this is’",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb",
-      "urlToImage": "https://i.guim.co.uk/img/media/702655d81f50ffc82cd1a885e8a1a28c7b98b695/1207_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=3dcd81ea040b770ebbfeb661f5a1baed"
     },
     {
       "author": null,
@@ -1250,8 +1640,8 @@
     },
     {
       "author": "Justin Warren",
-      "content": "Australian companies continue to hoard more personal data than ever before. We need bigger consequences for corporate failure – now Tony Burke warns of ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day Another day, another data breach. Australians are rightfully sick and tired of hearing companies we entrust with our personal information trot out tired cliches about “taking security seriously” immediately after proving they did not. The time for words is over. It is time for action. As I wrote over four years ago , after the Optus data breach, you can’t lose what you don’t have. Australian companies continue to hoard more personal data than they should. Privacy protections are still too weak. The consequences for corporate failure are too minor and too few. It is time for the federal government to get serious about protecting our privacy. Today. Now. Continue reading...",
-      "description": "Australian companies continue to hoard more personal data than ever before. We need bigger consequences for corporate failure – now Tony Burke warns of ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day Another day, another data breach. Australians are rightfully sick and tired of hearing companies we entrust with our personal information trot out tired cliches about “taking security seriously” immediately after proving they did not. The time for words is over. It is time for action. As I wrote over four years ago , after the Optus data breach, you can’t lose what you don’t have. Australian companies continue to hoard more personal data than they should. Privacy protections are still too weak. The consequences for corporate failure are too minor and too few. It is time for the federal government to get serious about protecting our privacy. Today. Now. Continue reading...",
+      "content": "Australian companies continue to hoard more personal data than ever before. We need bigger consequences for corporate failure – now LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Tony Burke warns of ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day Another day, another data breach. Australians are rightfully sick and tired of hearing companies we entrust with our personal information trot out tired cliches about “taking security seriously” immediately after proving they did not. The time for words is over. It is time for action. As I wrote over four years ago , after the Optus data breach, you can’t lose what you don’t have. Australian companies continue to hoard more personal data than they should. Privacy protections are still too weak. The consequences for corporate failure are too minor and too few. It is time for the federal government to get serious about protecting our privacy. Today. Now. Continue reading...",
+      "description": "Australian companies continue to hoard more personal data than ever before. We need bigger consequences for corporate failure – now LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Tony Burke warns of ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day Another day, another data breach. Australians are rightfully sick and tired of hearing companies we entrust with our personal information trot out tired cliches about “taking security seriously” immediately after proving they did not. The time for words is over. It is time for action. As I wrote over four years ago , after the Optus data breach, you can’t lose what you don’t have. Australian companies continue to hoard more personal data than they should. Privacy protections are still too weak. The consequences for corporate failure are too minor and too few. It is time for the federal government to get serious about protecting our privacy. Today. Now. Continue reading...",
       "publishedAt": "2026-12-09T21:38:12Z",
       "source": {
         "id": "the-guardian-australia",
@@ -6109,402 +6499,12 @@
       "title": "Heywire winners tell 'honest and courageous' stories of regional life",
       "url": "https://www.abc.net.au/news/2026-12-09/abc-2027-heywire-winners-young-share-stories-of-remote-australia/107450676",
       "urlToImage": null
-    },
-    {
-      "author": null,
-      "content": "Rich “Dylan” Choup disappeared after he was captured being reprimanded by a superior on a Sydney street in July 2024.",
-      "description": "Rich “Dylan” Choup disappeared after he was captured being reprimanded by a superior on a Sydney street in July 2024.",
-      "publishedAt": "2026-12-08T22:54:49Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "New footage released in search for crew behind father’s murder",
-      "url": "https://www.smh.com.au/national/new-footage-released-in-search-for-crew-behind-father-s-murder-20261209-p61kz1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/5eb3d2798e4be9560ba5f5c4388a266b62bc8dfe"
-    },
-    {
-      "author": null,
-      "content": "Getty Images In an age of increasingly sophisticated cyber attacks , two questions might cross our minds as we log into our bank accounts. Am I really on my bank’s website? And could a hacker steal my password or see my balance and transactions? The first concern is authentication, the second privacy. For decades, we’ve relied on cryptography – mathematical tools like digital signatures for authentication and encryption for privacy – to handle both. Much of this security depends on two specific mathematical problems – factoring and discrete logarithms – that are virtually impossible for conventional computers to solve quickly. But, as American mathematician Peter Shor demonstrated back in the mid-1990s , another type of computer – a quantum computer – could, in principle, crack each problem efficiently. While conventional computers process information as bits of either 0 or 1, quantum computers use quantum bits , or qubits, to harness the unusual properties of quantum physics. This enables them to perform certain calculations much more efficiently. It wasn’t all that long ago that such technology seemed more like science fiction than reality. But advances over recent decades have brought the world considerably closer to what experts call “ Q Day ”. At this point – and we’ve been hearing much about it lately – quantum computers would become powerful enough to break widely used forms of cryptography. Experts disagree on whether Q Day is five years away, 50 years away or somewhere in between. There’s no question, however, that the potential implications are enormous. The quantum challenge Today’s quantum computers are largely housed in specialised laboratories and data centres run by research institutions, government agencies and major technology companies. While researchers and engineers are their main users, ordinary people can already access some quantum computers (or emulators) over the internet. As with today’s major AI systems, there will probably be guardrails to prevent us from using future systems to break cryptography. One reason why people are worried about Q Day is that an attacker may be storing encrypted messages today , so they can be read in the future when a quantum computer is available. It’s likely government agencies are doing this already for national security and commercial advantage. One of the ironies of quantum computers is that they offer little advantage for most of the things we use computers for nowadays, such as writing documents or analysing spreadsheets. Yet, they pose a clear challenge to the mathematics underpinning our digital security. Luckily, the mathematical universe is rich and diverse. There are many other mathematical problems on which we can build secure cryptographic systems. This is the basis of a growing field known as post-quantum cryptography (PQC), which provides tools that run on existing computers and devices but are believed to be secure against attacks by quantum computers. One of the most successful areas of PQC is called lattice cryptography . These tools are already moving from theory into everyday use. Post-quantum digital signatures and public-key encryption methods have been incorporated into the software on our phones and laptops. We are already using some of them. Some of my own research was influential in the development of one such tool, a digital signature scheme known as ML-DSA , which has since been internationally standardised and implemented in practical applications. Could AI change the equation? Most large organisations are well aware of the risks posed by quantum computing and are preparing accordingly. The US National Security Agency just issued an urgent advisory calling on national security operators and vendors to accelerate their transition to post-quantum defences immediately. New Zealand government agencies have also issued guidance to help organisations make this shift. For most of us, however, the more immediate threats to our digital security come from conventional cyberattacks and data breaches . Compared with these threats, the risks posed by quantum computing remain relatively small for now, and we can take some reassurance from the fact that post-quantum cryptographic tools are being deployed. But how confident can we be that these will hold against future breakthroughs, at a time when artificial intelligence is opening new avenues for mathematical discovery? That question came into focus last week, when AI company Anthropic announced a “breakthrough” quantum algorithm for a mathematical problem involving lattices – the very area of mathematics underpinning some of our most promising post-quantum defences. Despite exaggerated rumours that circulated ahead of the announcement, the findings don’t appear to compromise any encryption systems in use today. The researchers themselves describe the result as “ galactic ” – mathematical shorthand for a theoretical breakthrough that requires far too much computing power to work in practice. Nevertheless, the ability of AI to make original mathematical discoveries underscores the importance of continually testing the foundations of our digital security. Research being done at the University of Auckland contributes to understanding the security and practicality of post-quantum cryptography. This work, which has been going on for 15 years already, has helped ensure we are better prepared for Q Day – whenever it comes. Steven Galbraith does not work for, consult, own shares in or receive funding from any company or organisation that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.",
-      "description": "Getty Images In an age of increasingly sophisticated cyber attacks , two questions might cross our minds as we log into our bank accounts. Am I really on my bank’s website? And could a hacker steal my password or see my balance and transactions? The first concern is authentication, the second privacy. For decades, we’ve relied on cryptography – mathematical tools like digital signatures for authentication and encryption for privacy – to handle both. Much of this security depends on two specific mathematical problems – factoring and discrete logarithms – that are virtually impossible for conventional computers to solve quickly. But, as American mathematician Peter Shor demonstrated back in the mid-1990s , another type of computer – a quantum computer – could, in principle, crack each problem efficiently. While conventional computers process information as bits of either 0 or 1, quantum computers use quantum bits , or qubits, to harness the unusual properties of quantum physics. This enables them to perform certain calculations much more efficiently. It wasn’t all that long ago that such technology seemed more like science fiction than reality. But advances over recent decades have brought the world considerably closer to what experts call “ Q Day ”. At this point – and we’ve been hearing much about it lately – quantum computers would become powerful enough to break widely used forms of cryptography. Experts disagree on whether Q Day is five years away, 50 years away or somewhere in between. There’s no question, however, that the potential implications are enormous. The quantum challenge Today’s quantum computers are largely housed in specialised laboratories and data centres run by research institutions, government agencies and major technology companies. While researchers and engineers are their main users, ordinary people can already access some quantum computers (or emulators) over the internet. As with today’s major AI systems, there will probably be guardrails to prevent us from using future systems to break cryptography. One reason why people are worried about Q Day is that an attacker may be storing encrypted messages today , so they can be read in the future when a quantum computer is available. It’s likely government agencies are doing this already for national security and commercial advantage. One of the ironies of quantum computers is that they offer little advantage for most of the things we use computers for nowadays, such as writing documents or analysing spreadsheets. Yet, they pose a clear challenge to the mathematics underpinning our digital security. Luckily, the mathematical universe is rich and diverse. There are many other mathematical problems on which we can build secure cryptographic systems. This is the basis of a growing field known as post-quantum cryptography (PQC), which provides tools that run on existing computers and devices but are believed to be secure against attacks by quantum computers. One of the most successful areas of PQC is called lattice cryptography . These tools are already moving from theory into everyday use. Post-quantum digital signatures and public-key encryption methods have been incorporated into the software on our phones and laptops. We are already using some of them. Some of my own research was influential in the development of one such tool, a digital signature scheme known as ML-DSA , which has since been internationally standardised and implemented in practical applications. Could AI change the equation? Most large organisations are well aware of the risks posed by quantum computing and are preparing accordingly. The US National Security Agency just issued an urgent advisory calling on national security operators and vendors to accelerate their transition to post-quantum defences immediately. New Zealand government agencies have also issued guidance to help organisations make this shift. For most of us, however, the more immediate threats to our digital security come from conventional cyberattacks and data breaches . Compared with these threats, the risks posed by quantum computing remain relatively small for now, and we can take some reassurance from the fact that post-quantum cryptographic tools are being deployed. But how confident can we be that these will hold against future breakthroughs, at a time when artificial intelligence is opening new avenues for mathematical discovery? That question came into focus last week, when AI company Anthropic announced a “breakthrough” quantum algorithm for a mathematical problem involving lattices – the very area of mathematics underpinning some of our most promising post-quantum defences. Despite exaggerated rumours that circulated ahead of the announcement, the findings don’t appear to compromise any encryption systems in use today. The researchers themselves describe the result as “ galactic ” – mathematical shorthand for a theoretical breakthrough that requires far too much computing power to work in practice. Nevertheless, the ability of AI to make original mathematical discoveries underscores the importance of continually testing the foundations of our digital security. Research being done at the University of Auckland contributes to understanding the security and practicality of post-quantum cryptography. This work, which has been going on for 15 years already, has helped ensure we are better prepared for Q Day – whenever it comes. Steven Galbraith does not work for, consult, own shares in or receive funding from any company or organisation that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.",
-      "publishedAt": "2026-12-08T22:47:54Z",
-      "source": {
-        "id": "the-conversation-australia",
-        "name": "The Conversation Australia"
-      },
-      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
-      "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
-      "urlToImage": "https://images.theconversation.com/files/776501/original/file-20261206-62-kx9qoa.jpg?ixlib=rb-4.1.1&amp;rect=625%2C0%2C6750%2C4500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop"
-    },
-    {
-      "author": "Johana Bhuiyan",
-      "content": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption systems. Continue reading...",
-      "description": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption systems. Continue reading...",
-      "publishedAt": "2026-12-08T22:37:46Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "urlToImage": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=140&quality=85&auto=format&fit=max&s=d537bd06300f7de7cbfae01002eae251"
-    },
-    {
-      "author": null,
-      "content": "Crows list boss Ash Naulty compares his AFLW trade period to a war zone as Ebony Marinoff is dealt to the Sydney Swans.",
-      "description": "Crows list boss Ash Naulty compares his AFLW trade period to a war zone as Ebony Marinoff is dealt to the Sydney Swans.",
-      "publishedAt": "2026-12-08T22:36:54Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Crows list manager compares trade period to Gallipoli as star departs",
-      "url": "https://www.abc.net.au/news/2026-12-09/aflw-trade-period-ebony-marinoff-joins-sydney-swans/107478178",
-      "urlToImage": null
-    },
-    {
-      "author": "Aaron Kelly",
-      "content": "Twelve-year-old RJ Pershouse achieves what many cricketers can only dream of, taking two hat-tricks, and his rare feat has the cricket world talking.",
-      "description": "Twelve-year-old RJ Pershouse achieves what many cricketers can only dream of, taking two hat-tricks, and his rare feat has the cricket world talking.",
-      "publishedAt": "2026-12-08T22:30:35Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Twelve-year-old bowls his way into the cricket record books",
-      "url": "https://www.abc.net.au/news/2026-12-09/cricket-two-hat-tricks-in-six-days-rj-pershouse-rockhampton/107467472",
-      "urlToImage": null
-    },
-    {
-      "author": "Jano Gibson",
-      "content": "The approval of an emergency permit to use florfenicol comes despite fierce opposition from other commercial fishers, doctors and community groups.",
-      "description": "The approval of an emergency permit to use florfenicol comes despite fierce opposition from other commercial fishers, doctors and community groups.",
-      "publishedAt": "2026-12-08T22:30:11Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Tasmania's salmon industry granted emergency antibiotic permit",
-      "url": "https://www.abc.net.au/news/2026-12-09/tas-florfenicol-approved-in-salmon-industry/107447618",
-      "urlToImage": null
-    },
-    {
-      "author": null,
-      "content": "Alexandria Ocasio-Cortez will run for the US Senate rather than seek the Democratic nomination for president.",
-      "description": "Alexandria Ocasio-Cortez will run for the US Senate rather than seek the Democratic nomination for president.",
-      "publishedAt": "2026-12-08T22:29:06Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "AOC announces plans for 2028",
-      "url": "https://www.smh.com.au/world/aoc-announces-plans-for-2028-20261209-p61kyd.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/e208d0cb731ac3a83d0cc2ea76196a4a73294d7a"
-    },
-    {
-      "author": "Scott Murray",
-      "content": "Raphinha’s 26th goal of the season was the difference at Camp Nou Manchester City get the ball rolling. Quite the atmosphere at Camp Nou. The teams are out! Barcelona in their blaugrana ; City meanwhile are dressed like 20 Regal . We’ll be off in a couple of minutes. Continue reading...",
-      "description": "Raphinha’s 26th goal of the season was the difference at Camp Nou Manchester City get the ball rolling. Quite the atmosphere at Camp Nou. The teams are out! Barcelona in their blaugrana ; City meanwhile are dressed like 20 Regal . We’ll be off in a couple of minutes. Continue reading...",
-      "publishedAt": "2026-12-08T22:25:12Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Barcelona 2-1 Manchester City: Champions League – as it happened",
-      "url": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
-      "urlToImage": "https://i.guim.co.uk/img/media/5e9f8c8e190c316b5cd962f2a2c133cfc3940fe2/64_127_2470_1976/master/2470.jpg?width=140&quality=85&auto=format&fit=max&s=6478288697da840941f24f6392bc7a62"
-    },
-    {
-      "author": "Daniel Harris",
-      "content": "Leipzig came back to draw against an improving Manchester United, while an impressive Aston Villa conceded late to draw with PSG “Your mention of Dortmund and Gladbach reminds me of an old joke,” says Peter Walker. Who is the most unpopular fan on the terraces at Borussia Monchengladbach? The fellow who shouts ‘Give us a B!’ An excellent performance from both fan and manager. Continue reading...",
-      "description": "Leipzig came back to draw against an improving Manchester United, while an impressive Aston Villa conceded late to draw with PSG “Your mention of Dortmund and Gladbach reminds me of an old joke,” says Peter Walker. Who is the most unpopular fan on the terraces at Borussia Monchengladbach? The fellow who shouts ‘Give us a B!’ An excellent performance from both fan and manager. Continue reading...",
-      "publishedAt": "2026-12-08T22:13:39Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – as it happened",
-      "url": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
-      "urlToImage": "https://i.guim.co.uk/img/media/9822daa4c47e8ceafbfb51a758b9010f5ef3c5fb/0_0_1841_1474/master/1841.jpg?width=140&quality=85&auto=format&fit=max&s=5c9571d58f2ff8b9d64cb5a963344c54"
-    },
-    {
-      "author": "Will Unwin at Old Trafford",
-      "content": "Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost. A draw at home to RB Leipzig may not suggest a rebirth, but the hard-fought nature of it will please the fans, who want a team that deserves their support. Mason Mount and Ridle Baku exchanged goals in an even and entertaining game. United had to ­battle through for long ­periods where they were overawed by ­Leipzig, but showed they are once again willing to put in the fight for the cause, although they have to improve defensively. Continue reading...",
-      "description": "Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost. A draw at home to RB Leipzig may not suggest a rebirth, but the hard-fought nature of it will please the fans, who want a team that deserves their support. Mason Mount and Ridle Baku exchanged goals in an even and entertaining game. United had to ­battle through for long ­periods where they were overawed by ­Leipzig, but showed they are once again willing to put in the fight for the cause, although they have to improve defensively. Continue reading...",
-      "publishedAt": "2026-12-08T22:11:21Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
-      "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
-      "urlToImage": "https://i.guim.co.uk/img/media/d4c35b16e55f762df194a2f88796d664a7d64a11/427_0_3782_3025/master/3782.jpg?width=140&quality=85&auto=format&fit=max&s=47444708e4b6f83dbe92d2b76a1d94c8"
-    },
-    {
-      "author": "Chris Barrett",
-      "content": "The NSW Independent Liquor and Gaming Authority intervened at Parramatta in 2016, appointing an administrator. Could the same thing happen to Tigers’ owner, the Holman Barnes Group?",
-      "description": "The NSW Independent Liquor and Gaming Authority intervened at Parramatta in 2016, appointing an administrator. Could the same thing happen to Tigers’ owner, the Holman Barnes Group?",
-      "publishedAt": "2026-12-08T22:06:52Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Ousted Tigers director calls on government authority to dismiss board",
-      "url": "https://www.smh.com.au/sport/nrl/ousted-tigers-director-calls-on-government-authority-to-dismiss-board-20261209-p61kwm.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_1.0342%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_25/t_crop_custom/q_86%2Cf_auto/1259a9be1934f0f0f6b05900fa592e2f31d5343f18ed32821bdb7abe60d910f7"
-    },
-    {
-      "author": "Chris Barrett",
-      "content": "The NSW Independent Liquor and Gaming Authority intervened at Parramatta in 2016, appointing an administrator. Could the same thing happen to Tigers’ owner, the Holman Barnes Group?",
-      "description": "The NSW Independent Liquor and Gaming Authority intervened at Parramatta in 2016, appointing an administrator. Could the same thing happen to Tigers’ owner, the Holman Barnes Group?",
-      "publishedAt": "2026-12-08T22:06:52Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Ousted Tigers director calls on government authority to dismiss board",
-      "url": "https://www.smh.com.au/sport/nrl/ousted-tigers-director-calls-on-government-authority-to-dismiss-board-20261209-p61kwm.html?ref=rss&utm_medium=rss&utm_source=rss_sport",
-      "urlToImage": "https://static.ffx.io/images/$zoom_1.0342%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_25/t_crop_custom/q_86%2Cf_auto/1259a9be1934f0f0f6b05900fa592e2f31d5343f18ed32821bdb7abe60d910f7"
-    },
-    {
-      "author": "Sid Lowe at the Camp Nou",
-      "content": "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did what he does everywhere, scoring his 63rd Champions League goal in 63 games, it was not enough for Manchester City to beat Barcelona for the first time. The Norwegian’s header gave them hope with 18 minutes left, ­confirmation of a second-half revival, but five minutes later Raphinha took it away again. It was his 26th goal this season and December has only just begun. Continue reading...",
-      "description": "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did what he does everywhere, scoring his 63rd Champions League goal in 63 games, it was not enough for Manchester City to beat Barcelona for the first time. The Norwegian’s header gave them hope with 18 minutes left, ­confirmation of a second-half revival, but five minutes later Raphinha took it away again. It was his 26th goal this season and December has only just begun. Continue reading...",
-      "publishedAt": "2026-12-08T22:05:59Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
-      "url": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
-      "urlToImage": "https://i.guim.co.uk/img/media/257e63895936f9d09de46e41955f49badf9a8a3f/105_0_2118_1694/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=a0fd742e53b09c8cc97637e3a3d7ae11"
-    },
-    {
-      "author": "Ben Fisher at Villa Park",
-      "content": "Prince William rose to his feet to applaud Leon Goretzka when the Aston Villa midfielder was withdrawn with 11 minutes left. At that point it seemed Villa would eke out a statement victory over Paris Saint-Germain, the reigning champions hunting a three-peat. In the end, an entertaining evening was tinged with disappointment, Willian Pacho’s late header ­preventing Villa from another famous supercharged nights here under the lights. For only the second time since 4 September, PSG had dropped points. Continue reading...",
-      "description": "Prince William rose to his feet to applaud Leon Goretzka when the Aston Villa midfielder was withdrawn with 11 minutes left. At that point it seemed Villa would eke out a statement victory over Paris Saint-Germain, the reigning champions hunting a three-peat. In the end, an entertaining evening was tinged with disappointment, Willian Pacho’s late header ­preventing Villa from another famous supercharged nights here under the lights. For only the second time since 4 September, PSG had dropped points. Continue reading...",
-      "publishedAt": "2026-12-08T22:02:13Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Willan Pacho rescues European champions PSG to force Aston Villa draw",
-      "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report",
-      "urlToImage": "https://i.guim.co.uk/img/media/e02976ce61262dd57740a5b983c7b1143c685807/364_0_2667_2133/master/2667.jpg?width=140&quality=85&auto=format&fit=max&s=1927889e826cf000bf40e10b68fae8d6"
-    },
-    {
-      "author": "Rachel Jennings",
-      "content": "When friends Hendrix and Ryder spotted a woman struggling to stay afloat off a WA tourist town, they sprung into action.",
-      "description": "When friends Hendrix and Ryder spotted a woman struggling to stay afloat off a WA tourist town, they sprung into action.",
-      "publishedAt": "2026-12-08T22:00:54Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Grommets hailed as 'legends' after saving drowning woman",
-      "url": "https://www.abc.net.au/news/2026-12-09/young-grommets-save-drowning-woman-in-ocean/107463132",
-      "urlToImage": null
-    },
-    {
-      "author": "Exclusive by Matt Hughes",
-      "content": "Mexico is lone holdout of 41 federations to endorse Canadian opted not to challenge Infantino for Fifa job Victor Montagliani will be re-elected unopposed as president of Concacaf next year. The Guardian has learned that the Canadian businessman has secured letters of endorsement from 40 of the 41 Concacaf federations, while no other candidates have put themselves forward for election before Wednesday’s nomination deadline. Continue reading...",
-      "description": "Mexico is lone holdout of 41 federations to endorse Canadian opted not to challenge Infantino for Fifa job Victor Montagliani will be re-elected unopposed as president of Concacaf next year. The Guardian has learned that the Canadian businessman has secured letters of endorsement from 40 of the 41 Concacaf federations, while no other candidates have put themselves forward for election before Wednesday’s nomination deadline. Continue reading...",
-      "publishedAt": "2026-12-08T22:00:49Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
-      "url": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
-      "urlToImage": "https://i.guim.co.uk/img/media/eabdc28e20b49c1ccb334f0c673a5ce80a965e2a/431_0_3553_2842/master/3553.jpg?width=140&quality=85&auto=format&fit=max&s=58128f872528314ceb2b6bff7773a91e"
-    },
-    {
-      "author": "Jacob Steinberg at the London Stadium",
-      "content": "Scott Parker’s problems are growing. West Ham are clueless in attack without Jarrod Bowen, who is not expected to return from a calf injury until the new year, and their hopes of automatic promotion are fading after their shortcomings were exposed by ruthless finishing from Middlesbrough’s forwards. Despondency set in at the London Stadium as Boro made light of their injury problems and moved into second place in the Championship, above West Brom on goal difference, thanks to Will Lankshear’s 17th league goal of the season and a stunning volley from Kyle Joseph. West Ham, who started the season as title favourites, were well beaten by Kim Hellberg’s neat and tidy side. They are 12th, a point off the playoff spots, and it is easy to see why many fans say they cannot remember a West Ham team this bad. Continue reading...",
-      "description": "Scott Parker’s problems are growing. West Ham are clueless in attack without Jarrod Bowen, who is not expected to return from a calf injury until the new year, and their hopes of automatic promotion are fading after their shortcomings were exposed by ruthless finishing from Middlesbrough’s forwards. Despondency set in at the London Stadium as Boro made light of their injury problems and moved into second place in the Championship, above West Brom on goal difference, thanks to Will Lankshear’s 17th league goal of the season and a stunning volley from Kyle Joseph. West Ham, who started the season as title favourites, were well beaten by Kim Hellberg’s neat and tidy side. They are 12th, a point off the playoff spots, and it is easy to see why many fans say they cannot remember a West Ham team this bad. Continue reading...",
-      "publishedAt": "2026-12-08T22:00:45Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "Lankshear and Joseph strike to reward slick Middlesbrough and deepen West Ham’s woes",
-      "url": "https://www.theguardian.com/football/2026/dec/08/west-ham-middlesbrough-championship-match-report",
-      "urlToImage": "https://i.guim.co.uk/img/media/e34938f643e7ff056dbccd652d0f9a8182a3350c/27_0_6644_5316/master/6644.jpg?width=140&quality=85&auto=format&fit=max&s=fe89b1bd8c39527a97dde9e7676bfb6b"
-    },
-    {
-      "author": "Timothy Sigsworth",
-      "content": "The prince tells a Washington event he does not believe his mother was killed deliberately, but that “lots of crazy things happened” on the night of her death in August 1997.",
-      "description": "The prince tells a Washington event he does not believe his mother was killed deliberately, but that “lots of crazy things happened” on the night of her death in August 1997.",
-      "publishedAt": "2026-12-08T21:53:00Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "‘Did something weird happen?’ Harry says he considered if royals played role in Diana’s death",
-      "url": "https://www.smh.com.au/world/europe/did-something-weird-happen-harry-says-he-considered-if-royals-played-role-in-diana-s-death-20261209-p61kwz.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_1.2677717936838855%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_163%2C$y_156/t_crop_custom/q_86%2Cf_auto/b49cdfcab65f756a77c2b4b75bf284574106886e"
-    },
-    {
-      "author": "Shona Ghosh, Jake Rudnitsky",
-      "content": "Brad Smith’s 5000-word blog post says the technology is “moving faster than our collective ability to keep the public safe”.",
-      "description": "Brad Smith’s 5000-word blog post says the technology is “moving faster than our collective ability to keep the public safe”.",
-      "publishedAt": "2026-12-08T21:47:21Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "‘Humanity at risk’: Microsoft president says AI is out of control",
-      "url": "https://www.smh.com.au/technology/evading-human-control-microsoft-president-says-ai-is-putting-the-world-at-risk-20261209-p61kwi.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.5317%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_4%2C$y_0/t_crop_custom/q_86%2Cf_auto/5f92f33ea3eb6323ed7f1b46bccf326a9695a9c0"
-    },
-    {
-      "author": null,
-      "content": "Ethiopian steeplechaser Frehiwot Gesese is found dead in her home, with police finding her husband's body in a forest nearby.",
-      "description": "Ethiopian steeplechaser Frehiwot Gesese is found dead in her home, with police finding her husband's body in a forest nearby.",
-      "publishedAt": "2026-12-08T21:31:14Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Athletics world mourns rising Ethiopian runner found dead her in home",
-      "url": "https://www.abc.net.au/news/2026-12-09/ethiopian-runner-frehiwot-gesese-dead-husband-main-suspect/107477954",
-      "urlToImage": null
-    },
-    {
-      "author": "Chris Hook",
-      "content": "The US pop star and her motocross riding husband announced the news via identical statements posted to their social media accounts.",
-      "description": "The US pop star and her motocross riding husband announced the news via identical statements posted to their social media accounts.",
-      "publishedAt": "2026-12-08T21:13:26Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Pink announces split from husband Carey Hart after more than 20 years of marriage",
-      "url": "https://www.smh.com.au/culture/celebrity/pink-announces-split-from-husband-carey-hart-after-more-than-20-years-of-marriage-20261209-p61kwo.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/86b3df58e87be5d6741a27909cf14b2f1ea811df"
-    },
-    {
-      "author": "Chris Hook",
-      "content": "The US pop star and her motocross riding husband announced the news via identical statements posted to their social media accounts.",
-      "description": "The US pop star and her motocross riding husband announced the news via identical statements posted to their social media accounts.",
-      "publishedAt": "2026-12-08T21:13:26Z",
-      "source": {
-        "id": "the-age",
-        "name": "The Age"
-      },
-      "title": "Pink announces split from husband Carey Hart after more than 20 years of marriage",
-      "url": "https://www.theage.com.au/culture/celebrity/pink-announces-split-from-husband-carey-hart-after-more-than-20-years-of-marriage-20261209-p61kwo.html?ref=rss&utm_medium=rss&utm_source=rss_culture",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/86b3df58e87be5d6741a27909cf14b2f1ea811df"
-    },
-    {
-      "author": "Meghan Dansie",
-      "content": "Home owners are being urged to check their smoke alarm compliance as a new year deadline approaches.",
-      "description": "Home owners are being urged to check their smoke alarm compliance as a new year deadline approaches.",
-      "publishedAt": "2026-12-08T21:06:04Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "House fire survivor urges home owners to check smoke alarms ahead of deadline",
-      "url": "https://www.abc.net.au/news/2026-12-09/queensland-smoke-alarm-compliance-january-1/107445964",
-      "urlToImage": null
-    },
-    {
-      "author": null,
-      "content": "A 25-year-old man has been arrested and charged over the alleged bashing of a 73-year-old priest in Sydney’s west last month.",
-      "description": "A 25-year-old man has been arrested and charged over the alleged bashing of a 73-year-old priest in Sydney’s west last month.",
-      "publishedAt": "2026-12-08T20:59:26Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Man arrested after priest attack",
-      "url": "https://www.smh.com.au/national/man-arrested-after-priest-attack-20261209-p61kx0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/66637a5a147b10adb157d453d6815b794af3f961"
-    },
-    {
-      "author": "David Hytner",
-      "content": "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game. The Real Madrid manager, who is preparing for Wednesday night’s Champions League tie against Arsenal at the Emirates Stadium, even joked that his midfielder Bernardo Silva – formerly of City – could simply hand over his medal to him in a dressing room ceremony. Continue reading...",
-      "description": "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game. The Real Madrid manager, who is preparing for Wednesday night’s Champions League tie against Arsenal at the Emirates Stadium, even joked that his midfielder Bernardo Silva – formerly of City – could simply hand over his medal to him in a dressing room ceremony. Continue reading...",
-      "publishedAt": "2026-12-08T20:56:34Z",
-      "source": {
-        "id": "the-guardian-australia",
-        "name": "The Guardian Australia"
-      },
-      "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
-      "url": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
-      "urlToImage": "https://i.guim.co.uk/img/media/04196ffad34f4450771bbac4da552e760c777b74/153_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9dbbf65865581067966cafd9e79f8ce4"
-    },
-    {
-      "author": "Chris Lewis",
-      "content": "The race to hear the whispers of the early universe before the roar of AI data centres drowns them out.",
-      "description": "The race to hear the whispers of the early universe before the roar of AI data centres drowns them out.",
-      "publishedAt": "2026-12-08T20:51:56Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Elon Musk's plan to launch a million orbital data centres has scientists worried",
-      "url": "https://www.abc.net.au/news/2026-12-09/fight-for-quiet-sky-square-kilometre-array-spacex/107469442",
-      "urlToImage": null
-    },
-    {
-      "author": "Annika Smethurst",
-      "content": "A battle remains for more than a handful of undecided seats in Victoria’s next parliament. Here’s everything you need to know about the seats still in doubt.",
-      "description": "A battle remains for more than a handful of undecided seats in Victoria’s next parliament. Here’s everything you need to know about the seats still in doubt.",
-      "publishedAt": "2026-12-08T20:49:26Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "The seats that are still too close to call",
-      "url": "https://www.smh.com.au/politics/victoria/the-seats-that-are-still-too-close-to-call-20261130-p61ieh.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.6537037037037037%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/e0c0d5e1843db06d9239e008d41ecab466f18c1612d79697948bb6b19eaa3c28"
-    },
-    {
-      "author": "Justine Longmore and Selina Green",
-      "content": "The first major review of the Murray-Darling Basin Plan has made 46 recommendations aimed at advancing water reform across the massive river system.",
-      "description": "The first major review of the Murray-Darling Basin Plan has made 46 recommendations aimed at advancing water reform across the massive river system.",
-      "publishedAt": "2026-12-08T20:43:42Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Recovering water 'never the end goal' says Murray-Darling plan boss",
-      "url": "https://www.abc.net.au/news/2026-12-09/murray-darling-basin-review-water-reform/107474208",
-      "urlToImage": null
-    },
-    {
-      "author": null,
-      "content": "A grieving father whose young son was killed in a car crash in the lower Blue Mountains has spent the day bedside by his other three children and their mother, who were all injured after the vehicle plunged down an embankment.",
-      "description": "A grieving father whose young son was killed in a car crash in the lower Blue Mountains has spent the day bedside by his other three children and their mother, who were all injured after the vehicle plunged down an embankment.",
-      "publishedAt": "2026-12-08T20:39:02Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Teen hailed a hero after horror Blue Mountains crash",
-      "url": "https://www.smh.com.au/national/teen-hailed-a-hero-after-horror-blue-mountains-crash-20261209-p61kws.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/7648c5a39778458382de1911471fff9cbc1fbfd9"
-    },
-    {
-      "author": null,
-      "content": "Herald photographer Audrey Richardson spoke to people who use guns daily – and the victims of gun violence whose lives have been changed forever.",
-      "description": "Herald photographer Audrey Richardson spoke to people who use guns daily – and the victims of gun violence whose lives have been changed forever.",
-      "publishedAt": "2026-12-08T20:34:40Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Inside the battle over gun control laws",
-      "url": "https://www.smh.com.au/national/inside-the-battle-over-gun-control-laws-20261209-p61kro.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/04482f493012fc8b8c103a13118a5e0122d66c76"
     }
   ],
   "articles_count": 500,
   "category": "all",
   "country": "au",
-  "fetched_at": "2026-12-10T01:18:11.603764Z",
+  "fetched_at": "2026-12-10T02:18:32.040702Z",
   "providers": [
     "combined"
   ],
