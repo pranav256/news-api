@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Raymond Zhong",
+      "content": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
+      "description": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
+      "publishedAt": "2026-12-10T03:00:29Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Global Warming Surpassed a Grim Marker in November",
+      "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-09-cli-monthly-air-anom-index/2026-12-09-cli-monthly-air-anom-index-mediumSquareAt3X-v4.png"
+    },
+    {
       "author": "Kenneth Chang",
       "content": "The space company has been hustling to rebuild ahead of planned launches meant to play a crucial role in NASA’s Artemis program.",
       "description": "The space company has been hustling to rebuild ahead of planned launches meant to play a crucial role in NASA’s Artemis program.",
@@ -561,5 +574,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 43
+  "totalResults": 44
 }
