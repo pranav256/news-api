@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Tony Romm, Rebecca Davis O’Brien and Dustin Volz",
+      "content": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
+      "description": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
+      "publishedAt": "2026-12-10T23:37:58Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-unemployment-outtage-pfhj/10dc-unemployment-outtage-pfhj-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Joe Rennison",
       "content": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
       "description": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
@@ -51,19 +64,6 @@
       "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
       "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-edison-ceo-01-pcfw/10biz-edison-ceo-01-pcfw-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Tony Romm and Rebecca Davis O’Brien",
-      "content": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
-      "description": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
-      "publishedAt": "2026-12-10T19:37:28Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-unemployment-outtage-pfhj/10dc-unemployment-outtage-pfhj-mediumSquareAt3X.jpg"
     },
     {
       "author": "Tara Siegel Bernard",
@@ -1850,7 +1850,7 @@
   "articles_count": 142,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-10T23:18:39.021631Z",
+  "fetched_at": "2026-12-11T00:18:38.369135Z",
   "providers": [
     "rss"
   ],
