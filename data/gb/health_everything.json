@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "Michael died aged 26 after a scan showing the tumour blocking his airway was not analysed quickly enough.",
+      "description": "Michael died aged 26 after a scan showing the tumour blocking his airway was not analysed quickly enough.",
+      "publishedAt": "2026-12-11T23:00:08Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change",
+      "url": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8567/live/2bc46d50-f578-11f1-bfbb-f7af3aca34ba.jpg"
+    },
+    {
       "author": "Associated Press",
       "content": "Public health officer calls it ‘the largest dengue outbreak in the continental United States in modern history’ Florida’s record-setting dengue outbreak appears to be winding down, but disease investigators see worrying signs that it may be transforming from an occasional imported threat to a native virus. More than 700 locally acquired cases of the mosquito-borne disease have been tallied in Florida so far this year, the most in a calendar year for any state since at least the 1940s. One person, an elderly woman in Tampa, died. Continue reading...",
       "description": "Public health officer calls it ‘the largest dengue outbreak in the continental United States in modern history’ Florida’s record-setting dengue outbreak appears to be winding down, but disease investigators see worrying signs that it may be transforming from an occasional imported threat to a native virus. More than 700 locally acquired cases of the mosquito-borne disease have been tallied in Florida so far this year, the most in a calendar year for any state since at least the 1940s. One person, an elderly woman in Tampa, died. Continue reading...",
@@ -1327,10 +1340,10 @@
       "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c68/live/efd847f0-7c76-11f1-917a-91e958a7e786.jpg"
     }
   ],
-  "articles_count": 102,
+  "articles_count": 103,
   "category": "health",
   "country": "gb",
-  "fetched_at": "2026-12-11T22:18:26.606989Z",
+  "fetched_at": "2026-12-11T23:18:06.599516Z",
   "providers": [
     "rss"
   ],

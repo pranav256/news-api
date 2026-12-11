@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Clay Risen",
+      "content": "One critic said he “might be the most influential architect in New York” because he was responsible for so many major developments. He was 90.",
+      "description": "One critic said he “might be the most influential architect in New York” because he was responsible for so many major developments. He was 90.",
+      "publishedAt": "2026-12-11T22:17:26Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Alexander Cooper Has Died. He Set the Template for Today’s Manhattan.",
+      "url": "https://www.nytimes.com/2026/12/11/arts/design/alex-cooper-dead.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-cooper-alex-qgtb/10obit-cooper-alex-qgtb-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Rachel Martin",
+      "content": "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
+      "description": "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
+      "publishedAt": "2026-12-11T22:15:07Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Chef José Andrés talks about the chaos of working dinner service early in his career",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6069864/chef-jose-andres-talks-about-the-chaos-of-working-dinner-service-early-in-his-career",
+      "urlToImage": null
+    },
+    {
       "author": "Humza Jilani and Anna Nielsen",
       "content": "Inside the new Guggenheim Abu Dhabi museum of modern and contemporary art designed by Frank Gehry on Saadiyat Island.",
       "description": "Inside the new Guggenheim Abu Dhabi museum of modern and contemporary art designed by Frank Gehry on Saadiyat Island.",
@@ -352,19 +378,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/11/arts/11cul-best-art-promo/11cul-best-art-promo-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Justin Chang",
-      "content": "Fresh Air film critic Justin Chang shares his 10 favorite movies of the year. His top two? The Japanese-French co-production All of a Sudden and the South Korean drama Possible Love .",
-      "description": "Fresh Air film critic Justin Chang shares his 10 favorite movies of the year. His top two? The Japanese-French co-production All of a Sudden and the South Korean drama Possible Love .",
-      "publishedAt": "2026-12-11T10:00:00Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "In a disappointing year for Hollywood, international films are the best of 2026",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6070531/justin-chang-best-movies-2026",
-      "urlToImage": null
-    },
-    {
       "author": "Dave Davies",
       "content": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
       "description": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
@@ -375,6 +388,19 @@
       },
       "title": "Can the lessons of 1929 help us avert another economic crisis?",
       "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+      "urlToImage": null
+    },
+    {
+      "author": "Justin Chang",
+      "content": "Fresh Air film critic Justin Chang shares his 10 favorite movies of the year. His top two? The Japanese-French co-production All of a Sudden and the South Korean drama Possible Love .",
+      "description": "Fresh Air film critic Justin Chang shares his 10 favorite movies of the year. His top two? The Japanese-French co-production All of a Sudden and the South Korean drama Possible Love .",
+      "publishedAt": "2026-12-11T10:00:00Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "In a disappointing year for Hollywood, international films are the best of 2026",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6070531/justin-chang-best-movies-2026",
       "urlToImage": null
     },
     {
@@ -2082,5 +2108,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 160
+  "totalResults": 162
 }
