@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Associated Press",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-12T06:26:22Z",
+      "source": {
+        "id": "sportsnet",
+        "name": "Sportsnet"
+      },
+      "title": "Sharks beat Kings in feisty meeting between California rivals",
+      "url": "https://www.sportsnet.ca/nhl/article/sharks-beat-kings-in-feisty-meeting-between-california-rivals/",
+      "urlToImage": "https://www.sportsnet.ca/wp-content/uploads/2026/12/sharks-kings-1.jpg"
+    },
+    {
       "author": "Courtney Jacobsen",
       "content": null,
       "description": null,
@@ -1751,7 +1764,7 @@
         "id": "sportsnet",
         "name": "Sportsnet"
       },
-      "title": "NHL Board of Governors (home, Dec. 11)",
+      "title": "NHL Board of Governors (home+nhl, Dec. 11)",
       "url": "https://www.sportsnet.ca/?sn-collection=nhl-board-of-governors-home-dec-10",
       "urlToImage": null
     },
@@ -6486,25 +6499,12 @@
       "title": "NHL roundup: Barron nets OT winner as Blues outlast Predators",
       "url": "https://www.sportsnet.ca/nhl/article/nhl-roundup-barron-nets-ot-winner-as-blues-outlast-predators/",
       "urlToImage": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177398413.jpg"
-    },
-    {
-      "author": "Sportsnet Video",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-07T04:10:04Z",
-      "source": {
-        "id": "sportsnet",
-        "name": "Sportsnet"
-      },
-      "title": "NHL Highlights: Ducks 4, Jets 3",
-      "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-ducks-4-jets-3/",
-      "urlToImage": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409368411112.jpg"
     }
   ],
   "articles_count": 500,
   "category": "sports",
   "country": "ca",
-  "fetched_at": "2026-12-12T06:18:37.574452Z",
+  "fetched_at": "2026-12-12T07:18:38.155933Z",
   "providers": [
     "rss"
   ],
