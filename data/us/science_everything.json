@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Chandelis Duster",
+      "content": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+      "description": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+      "publishedAt": "2026-12-12T20:20:28Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "urlToImage": null
+    },
+    {
       "author": "Will McCurdy",
       "content": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
       "description": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
@@ -545,28 +558,14 @@
       "title": "California voters pass billionaire's measure to bankroll his own medical lab",
       "url": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab",
       "urlToImage": null
-    },
-    {
-      "author": "Nathan Rott",
-      "content": "Science reporters Nate Rott and Sanden Totten talk about the growing risk of anxiety among college students, a simulation of growing potatoes on the Moon, and the genetic secrets in whale snot.",
-      "description": "Science reporters Nate Rott and Sanden Totten talk about the growing risk of anxiety among college students, a simulation of growing potatoes on the Moon, and the genetic secrets in whale snot.",
-      "publishedAt": "2026-11-26T22:55:53Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "This week in science: anxiety in college students, potatoes on the moon and whale snot",
-      "url": "https://www.npr.org/2026/11/26/nx-s1-6044622/this-week-in-science-anxiety-in-college-students-potatoes-on-the-moon-and-whale-snot",
-      "urlToImage": null
     }
   ],
   "articles_count": 43,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-12T20:18:16.359521Z",
+  "fetched_at": "2026-12-12T21:18:49.295913Z",
   "providers": [
     "rss"
   ],
-  "query": "science OR research OR discovery OR space OR astronomy",
-  "source": "rss_fallback"
+  "source": "rss"
 }
