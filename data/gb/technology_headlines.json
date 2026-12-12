@@ -2,6 +2,19 @@
   "articles": [
     {
       "author": null,
+      "content": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "publishedAt": "2026-12-12T07:37:42Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
+    },
+    {
+      "author": null,
       "content": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
       "description": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
       "publishedAt": "2026-12-12T01:00:00Z",
@@ -12,19 +25,6 @@
       "title": "Tech Now",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
       "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0psqx7s.jpg"
-    },
-    {
-      "author": null,
-      "content": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "description": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "publishedAt": "2026-12-12T00:28:04Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Ryanair reports data breach affecting 500,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
     },
     {
       "author": null,
@@ -1419,19 +1419,6 @@
     },
     {
       "author": null,
-      "content": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-      "description": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-      "publishedAt": "2026-12-05T07:48:33Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Meet the face behind a viral AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png"
-    },
-    {
-      "author": null,
       "content": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
       "description": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
       "publishedAt": "2026-12-05T01:00:17Z",
@@ -1652,10 +1639,10 @@
       "urlToImage": "https://i.guim.co.uk/img/media/e480adfe7860e9e4439f965fe15e55a5e4ff13f0/555_0_5960_4770/master/5960.jpg?width=140&quality=85&auto=format&fit=max&s=50878ed33290d246ee0c626a144dabdb"
     }
   ],
-  "articles_count": 127,
+  "articles_count": 126,
   "category": "technology",
   "country": "gb",
-  "fetched_at": "2026-12-12T07:18:38.155933Z",
+  "fetched_at": "2026-12-12T08:18:28.894976Z",
   "providers": [
     "rss"
   ],
