@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Will McCurdy",
+      "content": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+      "description": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+      "publishedAt": "2026-12-12T10:01:33Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Marina Koren",
+      "content": "The group is cosmically funky, consisting of a red dwarf and two white dwarfs.",
+      "description": "The group is cosmically funky, consisting of a red dwarf and two white dwarfs.",
+      "publishedAt": "2026-12-12T10:00:55Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists",
+      "url": "https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html",
+      "urlToImage": null
+    },
+    {
       "author": "Benjamin Mueller",
       "content": "Federal payments were much more likely to be held up if a grant contained disfavored terms, according to new research.",
       "description": "Federal payments were much more likely to be held up if a grant contained disfavored terms, according to new research.",
@@ -534,10 +560,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 41,
+  "articles_count": 43,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-12T09:18:18.444769Z",
+  "fetched_at": "2026-12-12T10:18:20.586868Z",
   "providers": [
     "rss"
   ],
