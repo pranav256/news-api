@@ -15,22 +15,6 @@
     "technology",
     "entertainment"
   ],
-  "queries": {
-    "general": "breaking OR news OR politics OR world OR national",
-    "business": "market OR economy OR finance OR stock OR business",
-    "health": "medical OR health OR research OR wellness OR disease",
-    "science": "science OR research OR discovery OR space OR astronomy",
-    "sports": "sports OR match OR tournament OR score OR cricket OR football",
-    "technology": "technology OR AI OR software OR startup OR tech",
-    "entertainment": "entertainment OR movie OR cinema OR music OR film"
-  },
-  "country_sources": {
-    "in": "the-times-of-india,the-hindu,ndtv,india-today,business-standard",
-    "us": "cnn,fox-news,nbc-news,abc-news,cbs-news,usa-today,the-washington-post",
-    "gb": "bbc-news,the-guardian,independent,telegraph,daily-mail,reuters",
-    "ca": "cbc-news,the-globe-and-mail,financial-post",
-    "au": "abc-news-au,news-com-au"
-  },
   "rss_feeds": {
     "in": {
       "general": [

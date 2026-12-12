@@ -21,8 +21,6 @@ const USER_AGENT: &str = "news-api-static-feed/3.0 (+https://github.com/pranav25
 pub struct Sources {
     pub countries: Vec<String>,
     pub categories: Vec<String>,
-    pub queries: BTreeMap<String, String>,
-    pub country_sources: BTreeMap<String, String>,
     pub rss_feeds: BTreeMap<String, BTreeMap<String, Vec<(String, String)>>>,
     pub ctv_health_url: String,
 }
@@ -36,7 +34,6 @@ impl Sources {
 pub struct Options {
     pub root: PathBuf,
     pub dry_run: bool,
-    pub rss_only: bool,
     pub workers: usize,
 }
 
@@ -444,188 +441,6 @@ fn public_feeds(
     Ok(feeds)
 }
 
-pub fn load_keys(environment: &BTreeMap<String, String>) -> Vec<String> {
-    let mut candidates: Vec<String> = environment
-        .get("NEWSAPI_KEYS")
-        .into_iter()
-        .flat_map(|keys| keys.split(|c: char| c == ',' || c.is_whitespace()))
-        .map(str::to_owned)
-        .collect();
-    for name in [
-        "FIRSTAPI",
-        "SECONDAPI",
-        "THIRDAPI",
-        "FOURTHAPI",
-        "FIFTHAPI",
-        "SIXTHAPI",
-        "SEVENTHAPI",
-    ] {
-        if let Some(key) = environment.get(name) {
-            candidates.push(key.trim().to_owned());
-        }
-    }
-    let mut seen = HashSet::new();
-    candidates
-        .into_iter()
-        .filter(|key| !key.is_empty() && seen.insert(key.clone()))
-        .collect()
-}
-
-pub fn run_budget(keys: usize) -> usize {
-    keys * 95 / 12
-}
-
-struct Api {
-    keys: Vec<String>,
-    disabled: HashSet<usize>,
-    next: usize,
-    used: usize,
-    limit: usize,
-    errors: Vec<String>,
-}
-
-impl Api {
-    fn new(keys: Vec<String>) -> Self {
-        Self {
-            limit: run_budget(keys.len()),
-            keys,
-            disabled: HashSet::new(),
-            next: 0,
-            used: 0,
-            errors: Vec::new(),
-        }
-    }
-
-    fn fetch(
-        &mut self,
-        client: &Client,
-        sources: &Sources,
-        country: &str,
-        category: &str,
-        deep: bool,
-    ) -> Option<Value> {
-        self.fetch_from(
-            client,
-            sources,
-            country,
-            category,
-            deep,
-            "https://newsapi.org/v2",
-        )
-    }
-
-    fn fetch_from(
-        &mut self,
-        client: &Client,
-        sources: &Sources,
-        country: &str,
-        category: &str,
-        deep: bool,
-        base: &str,
-    ) -> Option<Value> {
-        if self.keys.is_empty() || self.used >= self.limit {
-            return None;
-        }
-        let endpoint = if deep { "everything" } else { "top-headlines" };
-        let label = format!("{country}/{category}/{endpoint}");
-        let start = self.next;
-        self.next = (start + 1) % self.keys.len();
-        let mut attempts = 0;
-        for offset in 0..self.keys.len() {
-            let index = (start + offset) % self.keys.len();
-            if self.disabled.contains(&index) {
-                continue;
-            }
-            if attempts >= 3 {
-                break;
-            }
-            if self.used >= self.limit {
-                return None;
-            }
-            self.used += 1;
-            attempts += 1;
-            let mut query = vec![("pageSize", "100"), ("page", "1"), ("language", "en")];
-            if deep {
-                query.extend([
-                    ("q", sources.queries[category].as_str()),
-                    ("sources", sources.country_sources[country].as_str()),
-                    ("sortBy", "publishedAt"),
-                ]);
-            } else {
-                query.extend([("country", country), ("category", category)]);
-            }
-            let response: Result<Value> = (|| {
-                let response = client
-                    .get(format!("{base}/{endpoint}"))
-                    .header("X-Api-Key", &self.keys[index])
-                    .query(&query)
-                    .timeout(Duration::from_secs(30))
-                    .send()?;
-                let status = response.status();
-                let mut bytes = Vec::new();
-                response.take(MAX_BYTES + 1).read_to_end(&mut bytes)?;
-                if bytes.len() as u64 > MAX_BYTES {
-                    bail!("NewsAPI response exceeds size limit");
-                }
-                let value: Value = serde_json::from_slice(&bytes)?;
-                if !status.is_success() && value["status"] == "ok" {
-                    bail!("NewsAPI returned HTTP {status}");
-                }
-                Ok(value)
-            })();
-            let (code, mut message, permanent) = match response {
-                Ok(value) if value["status"] == "ok" => {
-                    if let Some(articles) = value["articles"].as_array() {
-                        if articles.is_empty() || !valid_articles(&value).is_empty() {
-                            return Some(value);
-                        }
-                    }
-                    (
-                        String::new(),
-                        "Malformed NewsAPI articles collection".into(),
-                        true,
-                    )
-                }
-                Ok(value) => {
-                    let code = text(&value, "code").to_owned();
-                    let permanent = [
-                        "parameterInvalid",
-                        "parametersMissing",
-                        "sourceDoesNotExist",
-                        "sourcesTooMany",
-                    ]
-                    .contains(&code.as_str());
-                    (code, text(&value, "message").to_owned(), permanent)
-                }
-                Err(error) => (String::new(), error.to_string(), false),
-            };
-            if [
-                "apiKeyDisabled",
-                "apiKeyExhausted",
-                "apiKeyInvalid",
-                "apiKeyMissing",
-                "rateLimited",
-            ]
-            .contains(&code.as_str())
-            {
-                self.disabled.insert(index);
-            }
-            for key in &self.keys {
-                message = message.replace(key, "[REDACTED]");
-            }
-            eprintln!("{label} key#{} attempt {attempts}: {message}", index + 1);
-            if permanent {
-                break;
-            }
-            if attempts < 3 {
-                std::thread::sleep(Duration::from_millis(250));
-            }
-        }
-        self.errors.push(format!("{label}: all attempts failed"));
-        None
-    }
-}
-
 fn payload(
     source: &str,
     country: &str,
@@ -699,18 +514,7 @@ pub fn run(options: &Options, sources: &Sources) -> Result<i32> {
         .timeout(Duration::from_secs(timeout))
         .connect_timeout(Duration::from_secs(timeout.min(10)))
         .build()?;
-    let keys = if options.rss_only {
-        Vec::new()
-    } else {
-        load_keys(&std::env::vars().collect())
-    };
-    let mut api = Api::new(keys);
-    println!(
-        "Rust news scraper: {} workers, {} API keys, {}/run API budget",
-        options.workers,
-        api.keys.len(),
-        api.limit
-    );
+    println!("Rust news scraper: {} workers", options.workers);
     let mut state = State::default();
     let feeds = public_feeds(&client, sources, options.workers, &fetched_at, &mut state)?;
     let data_dir = options.root.join("data");
@@ -719,11 +523,7 @@ pub fn run(options: &Options, sources: &Sources) -> Result<i32> {
         let mut country_refreshed = false;
         for category in &sources.categories {
             let feed = &feeds[&(country.clone(), category.clone())];
-            let response = api.fetch(&client, sources, country, category, false);
             let mut providers = Vec::new();
-            if response.is_some() {
-                providers.push("newsapi");
-            }
             if feed.rss_succeeded > 0 {
                 providers.push("rss");
             }
@@ -731,9 +531,7 @@ pub fn run(options: &Options, sources: &Sources) -> Result<i32> {
                 providers.push("publisher_listing");
             }
             let succeeded = !providers.is_empty();
-            let mut articles = response.as_ref().map(valid_articles).unwrap_or_default();
-            articles.extend(feed.articles.clone());
-            articles = deduplicate(articles);
+            let mut articles = feed.articles.clone();
             if succeeded {
                 articles = merge_recent(
                     articles,
@@ -786,11 +584,7 @@ pub fn run(options: &Options, sources: &Sources) -> Result<i32> {
     for country in &sources.countries {
         for category in &sources.categories {
             let feed = &feeds[&(country.clone(), category.clone())];
-            let response = api.fetch(&client, sources, country, category, true);
             let mut providers = Vec::new();
-            if response.is_some() {
-                providers.push("newsapi");
-            }
             if feed.rss_succeeded > 0 {
                 providers.push("rss");
             }
@@ -804,23 +598,8 @@ pub fn run(options: &Options, sources: &Sources) -> Result<i32> {
             let path = data_dir
                 .join(country)
                 .join(format!("{category}_everything.json"));
-            let mut articles = response.as_ref().map(valid_articles).unwrap_or_default();
-            articles.extend(feed.articles.clone());
-            let articles = merge_recent(deduplicate(articles), &load_json(&path), now);
-            let source = if response.is_some() {
-                "everything"
-            } else {
-                "rss_fallback"
-            };
-            let mut data = payload(
-                source,
-                country,
-                category,
-                &fetched_at,
-                &articles,
-                &providers,
-            );
-            data["query"] = json!(sources.queries[category]);
+            let articles = merge_recent(feed.articles.clone(), &load_json(&path), now);
+            let data = payload("rss", country, category, &fetched_at, &articles, &providers);
             save_json(&data, &path, options.dry_run)?;
             if !options.dry_run {
                 state.files.push(relative(&options.root, &path));
@@ -832,20 +611,15 @@ pub fn run(options: &Options, sources: &Sources) -> Result<i32> {
         .iter()
         .filter(|outcome| outcome["status"] == "updated")
         .count();
-    let partial = state.refreshed == 0
-        || !api.errors.is_empty()
-        || !state.rss_errors.is_empty()
-        || !state.listing_errors.is_empty();
-    let errors: Vec<_> = api
-        .errors
+    let partial =
+        state.refreshed == 0 || !state.rss_errors.is_empty() || !state.listing_errors.is_empty();
+    let errors: Vec<_> = state
+        .rss_errors
         .iter()
-        .chain(&state.rss_errors)
         .chain(&state.listing_errors)
         .collect();
     let status = json!({"schema_version":1,"generated_at":timestamp(),"run_started_at":fetched_at,
-        "status":if partial {"partial"} else {"ok"},"api_keys_detected":api.keys.len(),
-        "newsapi_requests_used":api.used,"newsapi_requests_allowed":api.limit,
-        "rss_feeds_failed":state.rss_errors.len(),"api_requests_failed":api.errors.len(),
+        "status":if partial {"partial"} else {"ok"},"rss_feeds_failed":state.rss_errors.len(),
         "rss_feeds_attempted":feeds.values().map(|feed|feed.rss_attempted).sum::<usize>(),
         "rss_feeds_succeeded":feeds.values().map(|feed|feed.rss_succeeded).sum::<usize>(),
         "listing_pages_attempted":state.listing_attempted,"listing_pages_succeeded":state.listing_succeeded,

@@ -33,12 +33,13 @@ jobs:
       run: |
         cargo +stable fmt --check
         cargo +stable clippy --locked --all-targets -- -D warnings
+        cargo +stable test --locked
 
     - name: Build Rust scraper
       run: cargo +stable build --release --locked
 
     - name: Run scraper
-      run: ./target/release/news-api --rss-only
+      run: ./target/release/news-api
 
     - name: Commit and push if changed
       run: |

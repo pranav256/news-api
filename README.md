@@ -49,8 +49,7 @@ const { articles } = await response.json();
 console.log(articles.map(({ title, url }) => ({ title, url })));
 ```
 
-Public files use a NewsAPI-compatible response shape and preserve the paths used
-by the original Flask application:
+Public files use this response shape:
 
 ```json
 {
@@ -67,7 +66,7 @@ these are headline feeds, not a full-article archive.
 ## From publisher to JSON
 
 Every hour, cron-job.org dispatches a GitHub Actions workflow. The workflow checks
-Rust formatting and linting, builds the scraper, fetches sources with four network workers,
+Rust formatting, linting, and tests, builds the scraper, fetches sources with four network workers,
 and commits the generated feeds when they change. The JSON files are the store:
 there is no database to run.
 
@@ -79,7 +78,6 @@ the binary at build time.
 Canadian health coverage also uses [CTV News's public health listing](https://www.ctvnews.ca/health/).
 The scraper reads metadata embedded in the listing once per refresh and reuses
 it across outputs. It does not fetch individual article bodies or run page scripts.
-The `--rss-only` flag includes this listing and disables NewsAPI requests.
 
 ### When a source goes quiet
 
@@ -89,7 +87,7 @@ The `--rss-only` flag includes this listing and disables NewsAPI requests.
   when article URLs match. A successful empty refresh clears the feed.
 - Invalid payloads and interrupted downloads count as failures, not empty feeds.
 - Combined top stories include retained category feeds during partial outages.
-- Writes are atomic. If no headline or deep feed refreshes, the run fails.
+- Writes are atomic. If no category feed refreshes, the run fails.
 - Publishing stages only generated feeds and rebases over concurrent updates.
   A conflict stops publication without overwriting remote changes.
 
@@ -104,8 +102,8 @@ every feed is current.
 | `{country}/{category}.json` | Public headline response |
 | `{country}/all.json` | Combined top stories |
 | `data/{country}/{category}_headlines.json` | Headlines with provider and timestamp metadata |
-| `data/{country}/{category}_everything.json` | Category feed and its recent history in RSS-only mode |
-| `data/status.json` | Refresh results, provider errors, and request usage |
+| `data/{country}/{category}_everything.json` | Category feed and its recent history |
+| `data/status.json` | Refresh results and provider errors |
 
 <details>
 <summary>Status fields for feed consumers</summary>
@@ -137,7 +135,7 @@ listing errors appear in `errors` alongside RSS errors.
 Install a current stable Rust toolchain, then run:
 
 ```bash
-cargo run --release --locked -- --rss-only --output-dir ./preview
+cargo run --release --locked -- --output-dir ./preview
 ```
 
 The `preview` directory receives both public and rich JSON files. Omit
@@ -145,7 +143,6 @@ The `preview` directory receives both public and rich JSON files. Omit
 
 | Option | Use it to |
 | --- | --- |
-| `--rss-only` | Fetch public feeds and the CTV listing without NewsAPI keys |
 | `--output-dir DIR` | Write feeds to another directory |
 | `--workers 1..16` | Set network concurrency; default is `4`, `1` is sequential |
 | `--dry-run` | Fetch and process feeds without writing files |
@@ -154,27 +151,13 @@ The scraper and hourly workflow require no Python installation. The former
 Python scraper remains on the
 [`python` branch](https://github.com/pranav256/news-api/tree/python) for reference.
 
-Run the formatting and lint checks locally:
+Run the formatting, lint, and test checks locally:
 
 ```bash
 cargo fmt --check
 cargo clippy --locked --all-targets -- -D warnings
+cargo test --locked
 ```
-
-<details>
-<summary>Optional: use NewsAPI locally</summary>
-
-The published workflow runs with `--rss-only` and does not read API secrets.
-For local NewsAPI requests, omit that flag and configure non-empty unique keys
-through `NEWSAPI_KEYS` (comma- or whitespace-separated), or `FIRSTAPI`,
-`SECONDAPI`, `THIRDAPI`, `FOURTHAPI`, `FIFTHAPI`, `SIXTHAPI`, and `SEVENTHAPI`.
-
-Requests are capped per run with a safety reserve. Keys rotate between retries
-without printing their values. RSS requests do not consume the NewsAPI budget.
-When keys and request budgets allow, these runs can merge headline and deep-search
-results; RSS-only `everything` files do not perform keyword searches.
-
-</details>
 
 ## Refresh schedule and maintenance
 
