@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Remy Tumin",
+      "content": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
+      "description": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
+      "publishedAt": "2026-12-14T11:54:02Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+      "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/12/multimedia/00xp-montessori-PROMO-hvzw/00xp-montessori-PROMO-hvzw-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Lisa Friedman",
+      "content": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
+      "description": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
+      "publishedAt": "2026-12-14T11:45:15Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-bp-north-sea-mqzk/14biz-bp-north-sea-mqzk-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Claire Moses",
+      "content": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "description": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "publishedAt": "2026-12-14T11:40:20Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Natalie Kitroeff, Paul Mozur, Mary Wilson, Adrienne Hurst, Olivia Natt, Lexie Diao, Rikki Novetsky, Lisa Chow, Diane Wong, Dan Powell, Will Reid and Chris Wood",
       "content": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
       "description": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
@@ -12,19 +51,6 @@
       "title": "How a Tiny Chip Became America’s Biggest Weapon",
       "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-china-chips-012-hpcg/14daily-china-chips-012-hpcg-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Lisa Friedman",
-      "content": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
-      "description": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
-      "publishedAt": "2026-12-14T10:49:22Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
-      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-bp-north-sea-mqzk/14biz-bp-north-sea-mqzk-mediumSquareAt3X.jpg"
     },
     {
       "author": "Sapna Maheshwari and Benjamin Mullin",
@@ -90,19 +116,6 @@
       "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
       "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/04/business/00private-markets/00private-markets-mediumSquareAt3X.png"
-    },
-    {
-      "author": "Remy Tumin",
-      "content": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
-      "description": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
-      "publishedAt": "2026-12-14T10:00:11Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
-      "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/12/multimedia/00xp-montessori-PROMO-hvzw/00xp-montessori-PROMO-hvzw-mediumSquareAt3X.jpg"
     },
     {
       "author": "Keith Bradsher",
@@ -1939,5 +1952,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 149
+  "totalResults": 150
 }
