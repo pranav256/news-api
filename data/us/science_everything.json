@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Mark Arsenault, Katrina Miller, Alan Blinder, Jeff Adelson and Irena Hwang",
+      "content": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
+      "description": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
+      "publishedAt": "2026-12-15T01:00:11Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "The Universities Coming Out Ahead Under Trump",
+      "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-science-winners-promo-gjwk/15nat-science-winners-promo-gjwk-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Emily Anthes",
+      "content": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "description": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "publishedAt": "2026-12-15T01:00:06Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "New Species of Shrew Discovered in Colorado",
+      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+      "urlToImage": null
+    },
+    {
       "author": "Ari Daniel",
       "content": "Certain sea snails adorn their shells with other objects, from urchin spines to bits of shell from other species — and they do so more selectively than researchers once thought.",
       "description": "Certain sea snails adorn their shells with other objects, from urchin spines to bits of shell from other species — and they do so more selectively than researchers once thought.",
@@ -584,12 +610,25 @@
       "title": "Researchers use seabirds as spies to learn how many are being killed by fishing boats",
       "url": "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats",
       "urlToImage": null
+    },
+    {
+      "author": "Geoff Brumfiel",
+      "content": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+      "description": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+      "publishedAt": "2026-11-30T20:10:35Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "urlToImage": null
     }
   ],
-  "articles_count": 45,
+  "articles_count": 48,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-15T00:18:45.522064Z",
+  "fetched_at": "2026-12-15T01:18:21.541867Z",
   "providers": [
     "rss"
   ],
