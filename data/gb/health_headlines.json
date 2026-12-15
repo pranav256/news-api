@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.",
+      "description": "The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.",
+      "publishedAt": "2026-12-15T10:02:22Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+      "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg"
+    },
+    {
       "author": "Miatta Mbriwa",
       "content": "Affluent shoppers splashing out up to £12,000 on treatments at department stores during festive spending sprees Wealthy shoppers are increasingly getting a Botox fix alongside their Christmas shopping, with aesthetic clinics inside luxury department stores such as Harrods and Liberty reporting a surge in nonsurgical treatments that can run to thousands of pounds a visit. Aesthetic doctors and practitioners say affluent consumers are using in-store clinics for “tweakments” such as Botox, filler and laser treatments to ready their faces for party season without going under the knife. Continue reading...",
       "description": "Affluent shoppers splashing out up to £12,000 on treatments at department stores during festive spending sprees Wealthy shoppers are increasingly getting a Botox fix alongside their Christmas shopping, with aesthetic clinics inside luxury department stores such as Harrods and Liberty reporting a surge in nonsurgical treatments that can run to thousands of pounds a visit. Aesthetic doctors and practitioners say affluent consumers are using in-store clinics for “tweakments” such as Botox, filler and laser treatments to ready their faces for party season without going under the knife. Continue reading...",
@@ -25,19 +38,6 @@
       "title": "Burnham plans to embed AI across UK public services and economy",
       "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
       "urlToImage": "https://i.guim.co.uk/img/media/41e566c2989d63a34bb98f7ddc7a50d69bfc144c/479_0_4793_3834/master/4793.jpg?width=140&quality=85&auto=format&fit=max&s=ccb3c81d7e73de451f6889233b2c23a2"
-    },
-    {
-      "author": null,
-      "content": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
-      "description": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
-      "publishedAt": "2026-12-15T07:03:36Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Stories of social care failings enough to make blood boil, says government review",
-      "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg"
     },
     {
       "author": "Andrew Gregory Health editor",
@@ -1343,7 +1343,7 @@
   "articles_count": 103,
   "category": "health",
   "country": "gb",
-  "fetched_at": "2026-12-15T09:18:29.012010Z",
+  "fetched_at": "2026-12-15T10:18:43.780679Z",
   "providers": [
     "rss"
   ],

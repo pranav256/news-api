@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "description": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "publishedAt": "2026-12-15T10:02:26Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg"
+    },
+    {
+      "author": null,
+      "content": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+      "description": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+      "publishedAt": "2026-12-15T10:00:20Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ea2/live/94a7b220-f792-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "author": "Leon Poultney",
+      "content": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space • The best treadmills for your home, tested Cycling can benefit your health in myriad ways, whether it’s the mood-boosting properties of inhaling fresh air , the social element of riding with friends or the simple act of improving cardiovascular fitness with every pedal stroke. The UK weather doesn’t always play ball, though, so for those who don’t want a dire forecast to result in a missed workout, indoor training replicates the exercise (if not the fresh air). Continue reading...",
+      "description": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space • The best treadmills for your home, tested Cycling can benefit your health in myriad ways, whether it’s the mood-boosting properties of inhaling fresh air , the social element of riding with friends or the simple act of improving cardiovascular fitness with every pedal stroke. The UK weather doesn’t always play ball, though, so for those who don’t want a dire forecast to result in a missed workout, indoor training replicates the exercise (if not the fresh air). Continue reading...",
+      "publishedAt": "2026-12-15T10:00:12Z",
+      "source": {
+        "id": "the-guardian",
+        "name": "The Guardian"
+      },
+      "title": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
+      "url": "https://www.theguardian.com/thefilter/2026/jan/09/best-exercise-bike-uk",
+      "urlToImage": "https://i.guim.co.uk/img/media/71008f7264e32aede34a6ce0fccde941079067d5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f17a5894336334e96fd27012c54544f1"
+    },
+    {
       "author": "Robert Booth UK technology editor",
       "content": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogger, sometimes giving up on their main task entirely and deciding the game is all that matters. Continue reading...",
       "description": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogger, sometimes giving up on their main task entirely and deciding the game is all that matters. Continue reading...",
@@ -9,22 +48,9 @@
         "id": "the-guardian",
         "name": "The Guardian"
       },
-      "title": "AI systems tasked with cyber-attacks can be distracted with video games, study finds",
+      "title": "Even AI agents get distracted by video games, study finds",
       "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
       "urlToImage": "https://i.guim.co.uk/img/media/da7728fb7147f7a512325151ad18b5c87e77acd6/0_19_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=db3918994568f8ca329bdd3eebfc0a2c"
-    },
-    {
-      "author": null,
-      "content": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "description": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "publishedAt": "2026-12-15T08:33:30Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg"
     },
     {
       "author": "Jessica Elgot Deputy political editor in Miami",
@@ -54,14 +80,14 @@
     },
     {
       "author": "Jessica Elgot in Miami",
-      "content": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
-      "description": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
+      "content": "PM hopes to finalise deal on international safeguards when UK hosts G20 next year but says getting US and China onboard will be ‘challenge’ Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
+      "description": "PM hopes to finalise deal on international safeguards when UK hosts G20 next year but says getting US and China onboard will be ‘challenge’ Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China to reach agreement. He was due to meet the Chinese president, Xi Jinping, for talks later on Monday, having earlier said it was “crucial” that Beijing was onboard with any international accord. Continue reading...",
       "publishedAt": "2026-12-14T22:54:36Z",
       "source": {
         "id": "the-guardian",
         "name": "The Guardian"
       },
-      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
       "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
       "urlToImage": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714"
     },
@@ -1483,45 +1509,6 @@
       "urlToImage": "https://i.guim.co.uk/img/media/3155e988839103aea4d0ad63e63777c21a8c45a4/484_0_4840_3872/master/4840.jpg?width=140&quality=85&auto=format&fit=max&s=e354c932bc30d0f9b471a0e15dac6b87"
     },
     {
-      "author": null,
-      "content": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "publishedAt": "2026-12-08T10:17:17Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
-    },
-    {
-      "author": "Veronica Esposito",
-      "content": "A new exhibition shares work from artists who have found inventive ways to create using the internet from webcam feeds to TikTok influencer videos In the late 90s, internet art was becoming more mainstream, along with the rest of the web. As the stock prices of start up darlings like Pets.com soared higher and higher, the Minneapolis’s Walker Arts Center launched Gallery 9, its digital arts collection, and in New York City the Guggenheim added its first digital piece to its permanent collection in 1998, to be joined by many more over the years. Enter the Whitney’s artport, debuting in 2001 and giving the institution a space to begin formally exhibiting net art. It has continued to go strong for 25 years now, leading the institution to offer a look back in the major gallery exhibition artport: A History of Internet Art. Continue reading...",
-      "description": "A new exhibition shares work from artists who have found inventive ways to create using the internet from webcam feeds to TikTok influencer videos In the late 90s, internet art was becoming more mainstream, along with the rest of the web. As the stock prices of start up darlings like Pets.com soared higher and higher, the Minneapolis’s Walker Arts Center launched Gallery 9, its digital arts collection, and in New York City the Guggenheim added its first digital piece to its permanent collection in 1998, to be joined by many more over the years. Enter the Whitney’s artport, debuting in 2001 and giving the institution a space to begin formally exhibiting net art. It has continued to go strong for 25 years now, leading the institution to offer a look back in the major gallery exhibition artport: A History of Internet Art. Continue reading...",
-      "publishedAt": "2026-12-08T10:00:56Z",
-      "source": {
-        "id": "the-guardian",
-        "name": "The Guardian"
-      },
-      "title": "‘A space of open browser windows’: the Whitney pays tribute to internet art",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/08/the-whitney-internet-art-exhibition",
-      "urlToImage": "https://i.guim.co.uk/img/media/8b190ff30ba48f4debba50fa082581bc18227954/87_0_1971_1577/master/1971.jpg?width=140&quality=85&auto=format&fit=max&s=15a38d5962919c42cf14859386ac6451"
-    },
-    {
-      "author": null,
-      "content": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-      "description": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-      "publishedAt": "2026-12-08T09:59:39Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14e9/live/a2dfedd0-f300-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "author": "Samuel Gibbs Consumer technology editor",
       "content": "New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers for superb sound quality into a compact and light package, capable of filling your room with immersive music without taking up half your TV unit. The new Beam Ultra takes the longstanding fan favourite Beam and adds better dialogue from a dedicated centre channel and two speakers in the top for Dolby Atmos height effects. The new model sits alongside the £449 Beam (Gen 2) costing £699 (€699/$699/A$1,099) – a significant price hike but £300 less than the top Arc Ultra model. Continue reading...",
       "description": "New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers for superb sound quality into a compact and light package, capable of filling your room with immersive music without taking up half your TV unit. The new Beam Ultra takes the longstanding fan favourite Beam and adds better dialogue from a dedicated centre channel and two speakers in the top for Dolby Atmos height effects. The new model sits alongside the £449 Beam (Gen 2) costing £699 (€699/$699/A$1,099) – a significant price hike but £300 less than the top Arc Ultra model. Continue reading...",
@@ -1744,5 +1731,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 134
+  "totalResults": 133
 }
