@@ -1,10 +1,23 @@
 {
   "articles": [
     {
+      "author": "Leila Fadel",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-16T09:03:06Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+      "urlToImage": null
+    },
+    {
       "author": "Yan Zhuang",
       "content": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
       "description": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
-      "publishedAt": "2026-12-16T07:15:02Z",
+      "publishedAt": "2026-12-16T07:15:03Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -5550,25 +5563,12 @@
       "title": "As drug prices spiral higher, patients face sobering choices",
       "url": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
       "urlToImage": null
-    },
-    {
-      "author": "The Associated Press",
-      "content": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
-      "description": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
-      "publishedAt": "2026-12-09T08:40:12Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-      "urlToImage": null
     }
   ],
   "articles_count": 428,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-16T08:18:51.343590Z",
+  "fetched_at": "2026-12-16T09:18:49.896885Z",
   "providers": [
     "rss"
   ],
