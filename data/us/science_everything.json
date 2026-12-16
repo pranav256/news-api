@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Clay Risen",
+      "content": "A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.",
+      "description": "A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.",
+      "publishedAt": "2026-12-16T16:12:15Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died",
+      "url": "https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Alexandra Tey",
+      "content": "David Wingate spent decades restoring a barren island as part of his efforts to rescue the Bermuda petrel, a seabird known as the cahow. He was 91.",
+      "description": "David Wingate spent decades restoring a barren island as part of his efforts to rescue the Bermuda petrel, a seabird known as the cahow. He was 91.",
+      "publishedAt": "2026-12-16T15:29:51Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Man Who Saved a Rare Seabird From Extinction Has Died",
+      "url": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html",
+      "urlToImage": null
+    },
+    {
       "author": "Rebecca Robbins",
       "content": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
       "description": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
@@ -25,19 +51,6 @@
       "title": "Why Are Nvidia’s Chips So Important to the A.I. Race?",
       "url": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/10/science/10SCI-AI-CHIPS/10SCI-AI-CHIPS-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Clay Risen",
-      "content": "A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.",
-      "description": "A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.",
-      "publishedAt": "2026-12-16T10:03:30Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died",
-      "url": "https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html",
-      "urlToImage": null
     },
     {
       "author": "Mark Arsenault, Katrina Miller, Alan Blinder, Jeff Adelson and Irena Hwang",
@@ -219,19 +232,6 @@
       },
       "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
       "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-      "urlToImage": null
-    },
-    {
-      "author": "Alexandra Tey",
-      "content": "David Wingate spent decades restoring a barren island as part of his efforts to rescue the Bermuda petrel, a seabird known as the cahow. He was 91.",
-      "description": "David Wingate spent decades restoring a barren island as part of his efforts to rescue the Bermuda petrel, a seabird known as the cahow. He was 91.",
-      "publishedAt": "2026-12-14T17:57:31Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Man Who Saved a Bird From Extinction Has Died",
-      "url": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html",
       "urlToImage": null
     },
     {
@@ -534,19 +534,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-TeenCannabis-01-jtmk/00dc-TeenCannabis-01-jtmk-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Franz Lidz",
-      "content": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
-      "description": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
-      "publishedAt": "2026-12-09T16:00:06Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
-      "url": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
-      "urlToImage": null
-    },
-    {
       "author": "Barbara Moran",
       "content": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
       "description": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
@@ -612,10 +599,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 47,
+  "articles_count": 46,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-16T15:18:34.906390Z",
+  "fetched_at": "2026-12-16T16:18:20.675575Z",
   "providers": [
     "rss"
   ],
