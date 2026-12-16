@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Cade Metz",
+      "content": "In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.",
+      "description": "In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.",
+      "publishedAt": "2026-12-16T10:06:55Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Why Are Nvidia’s Chips So Important to the A.I. Race?",
+      "url": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/10/science/10SCI-AI-CHIPS/10SCI-AI-CHIPS-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Clay Risen",
+      "content": "A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.",
+      "description": "A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.",
+      "publishedAt": "2026-12-16T10:03:30Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died",
+      "url": "https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html",
+      "urlToImage": null
+    },
+    {
       "author": "Mark Arsenault, Katrina Miller, Alan Blinder, Jeff Adelson and Irena Hwang",
       "content": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
       "description": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
@@ -586,10 +612,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 45,
+  "articles_count": 47,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-16T09:18:49.896885Z",
+  "fetched_at": "2026-12-16T10:18:58.538832Z",
   "providers": [
     "rss"
   ],
