@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Brad Plumer",
+      "content": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
+      "description": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
+      "publishedAt": "2026-12-16T21:01:58Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
+      "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
+      "urlToImage": "https://static01.nyt.com/images/2023/08/31/multimedia/16cli-geothermal/00cli-geothermal-01-ckth-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Rebecca Robbins and Gina Kolata",
       "content": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
       "description": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
@@ -12,19 +25,6 @@
       "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
       "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
       "urlToImage": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Brad Plumer",
-      "content": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
-      "description": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
-      "publishedAt": "2026-12-16T19:39:03Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
-      "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
-      "urlToImage": "https://static01.nyt.com/images/2023/08/31/multimedia/16cli-geothermal/00cli-geothermal-01-ckth-mediumSquareAt3X.jpg"
     },
     {
       "author": "Rebecca Robbins",
@@ -602,7 +602,7 @@
   "articles_count": 46,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-16T20:18:35.227027Z",
+  "fetched_at": "2026-12-16T21:19:05.626393Z",
   "providers": [
     "rss"
   ],
