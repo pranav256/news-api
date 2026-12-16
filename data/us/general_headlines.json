@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Yan Zhuang",
+      "content": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
+      "description": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
+      "publishedAt": "2026-12-16T07:02:18Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+      "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-chips-theft-ljzq/16xp-chips-theft-ljzq-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "The Associated Press",
+      "content": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "description": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "publishedAt": "2026-12-16T06:48:18Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "urlToImage": null
+    },
+    {
+      "author": "Heather Knight, Madison Malone Kircher and Soumya Karlamangla",
+      "content": "The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.",
+      "description": "The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.",
+      "publishedAt": "2026-12-16T06:25:38Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage",
+      "url": "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-sf-road-rage-mwpl/15nat-sf-road-rage-mwpl-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Erika Solomon and Sanam Mahoozi",
       "content": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
       "description": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
@@ -38,19 +77,6 @@
       "title": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
       "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-legal-mvgz/15nat-pretti-legal-mvgz-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Heather Knight, Madison Malone Kircher and Soumya Karlamangla",
-      "content": "The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.",
-      "description": "The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.",
-      "publishedAt": "2026-12-16T03:05:47Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage",
-      "url": "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-sf-road-rage-bwjf/15nat-sf-road-rage-bwjf-mediumSquareAt3X.jpg"
     },
     {
       "author": "Katie Rogers",
@@ -5537,25 +5563,12 @@
       "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
       "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
       "urlToImage": null
-    },
-    {
-      "author": "The Associated Press",
-      "content": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
-      "description": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
-      "publishedAt": "2026-12-09T06:49:16Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-      "urlToImage": null
     }
   ],
-  "articles_count": 427,
+  "articles_count": 428,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-16T06:18:58.842069Z",
+  "fetched_at": "2026-12-16T07:18:24.444420Z",
   "providers": [
     "rss"
   ],
