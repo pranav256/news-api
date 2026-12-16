@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "John Koblin",
+      "content": "The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.",
+      "description": "The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.",
+      "publishedAt": "2026-12-16T20:13:49Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
+      "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/00biz-kimmel-hfo-02-mbjz/00biz-kimmel-hfo-02-mbjz-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Julia Jacobs",
+      "content": "After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.",
+      "description": "After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.",
+      "publishedAt": "2026-12-16T19:40:05Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Christmas Camels Send PETA and Radio City A-Quarreling",
+      "url": "https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/16/multimedia/16cul-rockettes-peta-04-flqt/16cul-rockettes-peta-04-flqt-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Malia Mendez",
+      "content": "After criticism from players, Epic Games is forcefully defending its use of artificial intelligence in game design, animation and art.",
+      "description": "After criticism from players, Epic Games is forcefully defending its use of artificial intelligence in game design, animation and art.",
+      "publishedAt": "2026-12-16T19:39:04Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "‘You’d Be Silly Not to Use A.I.’: Fortnite’s Creators Push Back",
+      "url": "https://www.nytimes.com/2026/12/16/arts/epic-games-artificial-intelligence.html",
+      "urlToImage": null
+    },
+    {
       "author": "Remy Tumin and Graham Dickie",
       "content": "The artist Roseblud put out a call for extras to be in a fake marching band. He ended up leading a real, volunteer music ensemble across the Brooklyn Bridge.",
       "description": "The artist Roseblud put out a call for extras to be in a fake marching band. He ended up leading a real, volunteer music ensemble across the Brooklyn Bridge.",
@@ -56,7 +95,7 @@
       "author": "Thomas Rogers",
       "content": "After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?",
       "description": "After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?",
-      "publishedAt": "2026-12-16T11:00:13Z",
+      "publishedAt": "2026-12-16T11:00:14Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -92,19 +131,6 @@
       "urlToImage": null
     },
     {
-      "author": "Julia Jacobs",
-      "content": "After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.",
-      "description": "After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.",
-      "publishedAt": "2026-12-16T10:05:57Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Christmas Camels Send PETA and Radio City A-Quarreling",
-      "url": "https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/16/multimedia/16cul-rockettes-peta-04-flqt/16cul-rockettes-peta-04-flqt-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Maya Phillips",
       "content": "The biggest battles, the most egregious crossovers and the other defining turning points in pop culture’s most sprawling and successful universe.",
       "description": "The biggest battles, the most egregious crossovers and the other defining turning points in pop culture’s most sprawling and successful universe.",
@@ -134,7 +160,7 @@
       "author": "Walker Mimms",
       "content": "The new Memphis Art Museum is only Round 1. Save room for spiritual folk art, anguished New Deal murals, French Impressionism and decoy birds.",
       "description": "The new Memphis Art Museum is only Round 1. Save room for spiritual folk art, anguished New Deal murals, French Impressionism and decoy birds.",
-      "publishedAt": "2026-12-16T10:04:00Z",
+      "publishedAt": "2026-12-16T10:04:01Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -2107,10 +2133,10 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/09/multimedia/09-the-good-list-nl-lede/09-the-good-list-nl-lede-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 162,
+  "articles_count": 164,
   "category": "entertainment",
   "country": "us",
-  "fetched_at": "2026-12-16T19:18:41.369677Z",
+  "fetched_at": "2026-12-16T20:18:35.227027Z",
   "providers": [
     "rss"
   ],
