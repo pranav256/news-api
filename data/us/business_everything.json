@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Jenny Gross and Asim Hafeez",
+      "content": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
+      "description": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
+      "publishedAt": "2026-12-16T11:42:17Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/00biz-hormuz-deaths-accountability-20-tcwg/00biz-hormuz-deaths-accountability-20-tcwg-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Cade Metz, Chris Whitworth, June Kim and Karl Mollohan",
       "content": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
       "description": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
@@ -25,19 +38,6 @@
       "title": "How to Protect Your Private Information From Hackers",
       "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/00inv-ransomware-service2-qlmk/00inv-ransomware-service2-qlmk-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Jenny Gross and Asim Hafeez",
-      "content": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
-      "description": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
-      "publishedAt": "2026-12-16T10:04:22Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
-      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/00biz-hormuz-deaths-accountability-20-tcwg/00biz-hormuz-deaths-accountability-20-tcwg-mediumSquareAt3X.jpg"
     },
     {
       "author": "Tawnell D. Hobbs, Danielle Ivory and Yanan Sun",
@@ -1954,7 +1954,7 @@
   "articles_count": 150,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-16T11:18:14.893931Z",
+  "fetched_at": "2026-12-16T12:18:40.661971Z",
   "providers": [
     "rss"
   ],
