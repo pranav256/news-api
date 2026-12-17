@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Emily Anthes",
+      "content": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "description": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "publishedAt": "2026-12-17T21:29:18Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "New Species of Shrew Discovered in Colorado",
+      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+      "urlToImage": null
+    },
+    {
       "author": "Victor Mather",
       "content": "Bizarre gardening accidents aside, a new study found that vocalists have the highest mortality rate in rock bands.",
       "description": "Bizarre gardening accidents aside, a new study found that vocalists have the highest mortality rate in rock bands.",
@@ -30,7 +43,7 @@
       "author": "Rebecca Robbins and Carolyn Y. Johnson",
       "content": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
       "description": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
-      "publishedAt": "2026-12-17T16:41:04Z",
+      "publishedAt": "2026-12-17T16:41:05Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -116,19 +129,6 @@
       "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
       "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
       "urlToImage": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Emily Anthes",
-      "content": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
-      "description": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
-      "publishedAt": "2026-12-16T16:39:17Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "New Species of Shrew Discovered in Colorado",
-      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
-      "urlToImage": null
     },
     {
       "author": "Clay Risen",
@@ -269,7 +269,7 @@
         "id": "npr",
         "name": "NPR"
       },
-      "title": "Snail are selective with their shell adornments",
+      "title": "Snails are selective with their shell adornments",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6071962/snail-are-selective-with-their-shell-adornments",
       "urlToImage": null
     },
@@ -456,32 +456,6 @@
       "urlToImage": null
     },
     {
-      "author": "Geoff Brumfiel",
-      "content": "Astronomers have used AI to find a large dwarf planet circling the outer reaches of our solar system.",
-      "description": "Astronomers have used AI to find a large dwarf planet circling the outer reaches of our solar system.",
-      "publishedAt": "2026-12-10T22:08:49Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "AI finds a dwarf planet",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070738/ai-finds-a-dwarf-planet",
-      "urlToImage": null
-    },
-    {
-      "author": "Gina Kolata",
-      "content": "The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.",
-      "description": "The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.",
-      "publishedAt": "2026-12-10T21:49:53Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Can Parkinson’s Be Stopped When It First Starts?",
-      "url": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/08/multimedia/00SCI-EARLY-PARKINSONS-04-qgbz/00SCI-EARLY-PARKINSONS-04-qgbz-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Barbara Moran",
       "content": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
       "description": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
@@ -532,21 +506,8 @@
       "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
       "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
       "urlToImage": null
-    },
-    {
-      "author": "Nathan Rott",
-      "content": "A new study explores a feat of evolution and engineering that most of us have in our fridge: the bird egg.",
-      "description": "A new study explores a feat of evolution and engineering that most of us have in our fridge: the bird egg.",
-      "publishedAt": "2026-12-07T21:46:46Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "This 'structural marvel' is likely sitting in your fridge right now",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6060824/this-structural-marvel-is-likely-sitting-in-your-fridge-right-now",
-      "urlToImage": null
     }
   ],
   "status": "ok",
-  "totalResults": 42
+  "totalResults": 39
 }
