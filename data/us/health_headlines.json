@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Rebecca Robbins and Carolyn Y. Johnson",
+      "content": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
+      "description": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
+      "publishedAt": "2026-12-17T16:41:04Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+      "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-cancer-vaccine-top-kvbz/17biz-cancer-vaccine-top-kvbz-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Selena Simmons-Duffin",
       "content": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
       "description": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
@@ -9,7 +22,7 @@
         "id": "npr",
         "name": "NPR"
       },
-      "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
       "urlToImage": null
     },
@@ -25,19 +38,6 @@
       "title": "Forget the resolutions. 5 shifts to unlock joy",
       "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
       "urlToImage": null
-    },
-    {
-      "author": "Rebecca Robbins and Carolyn Y. Johnson",
-      "content": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
-      "description": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
-      "publishedAt": "2026-12-17T11:45:05Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
-      "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-cancer-vaccine-top-kvbz/17biz-cancer-vaccine-top-kvbz-mediumSquareAt3X.jpg"
     },
     {
       "author": "Kyle Norris",
@@ -178,7 +178,7 @@
         "id": "npr",
         "name": "NPR"
       },
-      "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+      "title": "High hospital prices in this Red state inspired an unusual new law",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
       "urlToImage": null
     },
@@ -550,7 +550,7 @@
   "articles_count": 42,
   "category": "health",
   "country": "us",
-  "fetched_at": "2026-12-17T16:18:25.732673Z",
+  "fetched_at": "2026-12-17T17:18:29.192068Z",
   "providers": [
     "rss"
   ],
