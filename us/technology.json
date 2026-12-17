@@ -1,6 +1,58 @@
 {
   "articles": [
     {
+      "author": "Ana Swanson, Maggie Haberman, Jonathan Swan, Tony Romm and Catie Edmondson",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-17T18:08:21Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+      "urlToImage": null
+    },
+    {
+      "author": "David McCabe, Natasha Singer and Dana Goldstein",
+      "content": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+      "description": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+      "publishedAt": "2026-12-17T18:03:34Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+      "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Kalley Huang",
+      "content": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+      "description": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+      "publishedAt": "2026-12-17T17:41:16Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Senators Ask Nvidia’s Board and Others to Testify",
+      "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Cecilia Kang",
+      "content": "During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.",
+      "description": "During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.",
+      "publishedAt": "2026-12-17T17:20:07Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Emily Mullin",
       "content": null,
       "description": null,
@@ -12,19 +64,6 @@
       "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
       "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "urlToImage": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg"
-    },
-    {
-      "author": "Cecilia Kang",
-      "content": "During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.",
-      "description": "During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.",
-      "publishedAt": "2026-12-17T16:54:03Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg"
     },
     {
       "author": "Jack Ewing",
@@ -103,19 +142,6 @@
       "title": "What are the export controls at issue in Lutnick’s testimony?",
       "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
       "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-export-controls-ztkq/17lutnick-live-export-controls-ztkq-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Ana Swanson",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-17T13:15:30Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Here’s the latest.",
-      "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
-      "urlToImage": null
     },
     {
       "author": "Isabella Ward",
@@ -288,14 +314,14 @@
     },
     {
       "author": "Shannon Bond",
-      "content": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-      "description": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "content": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "description": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
       "publishedAt": "2026-12-17T10:00:00Z",
       "source": {
         "id": "npr",
         "name": "NPR"
       },
-      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+      "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
       "urlToImage": null
     },
@@ -729,7 +755,7 @@
       "urlToImage": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg"
     },
     {
-      "author": "Boutayna Chokrane",
+      "author": "Luke Larsen",
       "content": null,
       "description": null,
       "publishedAt": "2026-12-16T06:00:00Z",
@@ -737,12 +763,12 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
-      "url": "https://www.wired.com/story/nike-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
+      "title": "Dell Coupon Codes: 20% Off for December 2026",
+      "url": "https://www.wired.com/story/dell-coupon-code/",
+      "urlToImage": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg"
     },
     {
-      "author": "Les Shu",
+      "author": "Harry Rabinowitz",
       "content": null,
       "description": null,
       "publishedAt": "2026-12-16T06:00:00Z",
@@ -750,9 +776,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "Motorola Coupon Code for December 2026",
-      "url": "https://www.wired.com/story/motorola-coupon-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png"
+      "title": "LG Promo Code: 20% Off for December 2026",
+      "url": "https://www.wired.com/story/lg-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
     },
     {
       "author": "Molly Higgins",
@@ -781,6 +807,19 @@
       "urlToImage": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
     },
     {
+      "author": "Boutayna Chokrane",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+      "url": "https://www.wired.com/story/nike-promo-code/",
+      "urlToImage": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
+    },
+    {
       "author": "Molly Higgins",
       "content": null,
       "description": null,
@@ -794,7 +833,7 @@
       "urlToImage": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg"
     },
     {
-      "author": "Luke Larsen",
+      "author": "Les Shu",
       "content": null,
       "description": null,
       "publishedAt": "2026-12-16T06:00:00Z",
@@ -802,22 +841,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "Dell Coupon Codes: 20% Off for December 2026",
-      "url": "https://www.wired.com/story/dell-coupon-code/",
-      "urlToImage": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg"
-    },
-    {
-      "author": "Harry Rabinowitz",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "LG Promo Code: 20% Off for December 2026",
-      "url": "https://www.wired.com/story/lg-promo-code/",
-      "urlToImage": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
+      "title": "Motorola Coupon Code for December 2026",
+      "url": "https://www.wired.com/story/motorola-coupon-code/",
+      "urlToImage": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png"
     },
     {
       "author": "Boutayna Chokrane",
@@ -2498,5 +2524,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 192
+  "totalResults": 194
 }
