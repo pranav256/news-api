@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Alexandra E. Petri and Rebecca Chao",
+      "content": "The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.",
+      "description": "The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.",
+      "publishedAt": "2026-12-17T08:30:19Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down",
+      "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png"
+    },
+    {
       "author": "Lisa Friedman",
       "content": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
       "description": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
@@ -12,19 +25,6 @@
       "title": "Iran War Pushed Global Coal Use to a Record High",
       "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Alexandra E. Petri and Rebecca Chao",
-      "content": "The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
-      "description": "The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
-      "publishedAt": "2026-12-17T04:18:39Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
-      "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png"
     },
     {
       "author": "Neil Vigdor",
@@ -1850,7 +1850,7 @@
   "articles_count": 142,
   "category": "business",
   "country": "us",
-  "fetched_at": "2026-12-17T08:18:52.793854Z",
+  "fetched_at": "2026-12-17T09:18:53.518438Z",
   "providers": [
     "rss"
   ],
