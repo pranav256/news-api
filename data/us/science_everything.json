@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Peter Wallsten",
+      "content": "President Trump has shaken the American research engine to its core.",
+      "description": "President Trump has shaken the American research engine to its core.",
+      "publishedAt": "2026-12-18T20:03:45Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "9 Ways Science Is Under Siege",
+      "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif"
+    },
+    {
+      "author": "Maxine Joselow",
+      "content": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
+      "description": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
+      "publishedAt": "2026-12-18T19:30:42Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+      "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
       "content": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
       "description": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
@@ -547,10 +573,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 42,
+  "articles_count": 44,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-18T19:18:34.604764Z",
+  "fetched_at": "2026-12-18T20:18:40.103695Z",
   "providers": [
     "rss"
   ],
