@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "publishedAt": "2026-12-18T17:01:26Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg"
+    },
+    {
       "author": "Emma Joyce, photography by Jonathan Stokkland and Pier Carthew",
       "content": "Sydney’s Powerhouse Parramatta has sealed and buried a time capsule of 100 objects, which will be reopened in 100 years. Items were donated by scientists, researchers, students, entrepreneurs and members of the public to mark the opening of the museum. Here’s a peek at what’s inside – from a packet of native seeds and a 3D printed Minecraft sword to the first publicly released genome sequence of SARS-CoV-2 Check out Powerhouse Parramatta’s Book of Record for all the stories behind the objects Continue reading...",
       "description": "Sydney’s Powerhouse Parramatta has sealed and buried a time capsule of 100 objects, which will be reopened in 100 years. Items were donated by scientists, researchers, students, entrepreneurs and members of the public to mark the opening of the museum. Here’s a peek at what’s inside – from a packet of native seeds and a 3D printed Minecraft sword to the first publicly released genome sequence of SARS-CoV-2 Check out Powerhouse Parramatta’s Book of Record for all the stories behind the objects Continue reading...",
@@ -155,19 +168,6 @@
       "title": "BBC Inside Science",
       "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
       "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
-    },
-    {
-      "author": null,
-      "content": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "publishedAt": "2026-12-17T20:51:07Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg"
     },
     {
       "author": "Guardian Staff",
@@ -1070,7 +1070,7 @@
   "articles_count": 82,
   "category": "science",
   "country": "gb",
-  "fetched_at": "2026-12-18T16:18:32.183191Z",
+  "fetched_at": "2026-12-18T17:18:58.156070Z",
   "providers": [
     "rss"
   ],
