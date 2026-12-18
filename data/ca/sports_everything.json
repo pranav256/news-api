@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "globalnewsdigital",
+      "content": "Toronto Raptors all-star Scottie Barnes has a hyperextended knee.",
+      "description": "Toronto Raptors all-star Scottie Barnes has a hyperextended knee.",
+      "publishedAt": "2026-12-18T22:38:30Z",
+      "source": {
+        "id": "global-news",
+        "name": "Global News"
+      },
+      "title": "Raptors’ all-star Barnes has hyperextended knee",
+      "url": "https://globalnews.ca/news/12199070/raptors-all-star-barnes-has-hyperextended-knee/",
+      "urlToImage": "https://globalnews.ca/wp-content/uploads/2026/12/16cff08514e7644849d90691c6d38182b1f3759ee11af65d3093fa7ed04fe726_d28f3c.jpg?quality=65&strip=all&w=720&h=480&crop=1"
+    },
+    {
+      "author": "Sportsnet Staff",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-18T22:31:54Z",
+      "source": {
+        "id": "sportsnet",
+        "name": "Sportsnet"
+      },
+      "title": "Raptors’ Collin Murray-Boyles returning vs. Warriors, Jamison Battle out",
+      "url": "https://www.sportsnet.ca/nba/article/raptors-collin-murray-boyles-returning-vs-warriors-jamison-battle-out/",
+      "urlToImage": "https://www.sportsnet.ca/wp-content/uploads/2026/11/cmb-1.jpg"
+    },
+    {
       "author": "Sportsnet Video",
       "content": null,
       "description": null,
@@ -6473,38 +6499,12 @@
       "title": "NFL Highlights: Panthers 52, Saints 35",
       "url": "https://www.sportsnet.ca/nfl/video/nfl-highlights-panthers-52-saints-35/",
       "urlToImage": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409665447112.jpg"
-    },
-    {
-      "author": "Sportsnet Video",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-13T23:45:12Z",
-      "source": {
-        "id": "sportsnet",
-        "name": "Sportsnet"
-      },
-      "title": "NFL Highlights: Commanders 22, Texans 19 (OT)",
-      "url": "https://www.sportsnet.ca/nfl/video/nfl-highlights-commanders-22-texans-19-ot/",
-      "urlToImage": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409664585112.jpg"
-    },
-    {
-      "author": "Sportsnet Video",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-13T23:44:05Z",
-      "source": {
-        "id": "sportsnet",
-        "name": "Sportsnet"
-      },
-      "title": "NFL Highlights: Buccaneers 33, Ravens 32",
-      "url": "https://www.sportsnet.ca/nfl/video/nfl-highlights-buccaneers-33-ravens-32/",
-      "urlToImage": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409664590112.jpg"
     }
   ],
   "articles_count": 500,
   "category": "sports",
   "country": "ca",
-  "fetched_at": "2026-12-18T22:19:17.455552Z",
+  "fetched_at": "2026-12-18T23:19:02.311316Z",
   "providers": [
     "rss"
   ],

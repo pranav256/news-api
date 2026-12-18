@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Brianna Morris-Grant",
+      "content": "The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.",
+      "description": "The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.",
+      "publishedAt": "2026-12-18T22:35:45Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Kmart becomes latest to reveal customer data breach via third party",
+      "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+      "urlToImage": null
+    },
+    {
       "author": "Shannon Corvo",
       "content": "The \"massive engineering feat\" constructed with horse and carts opened to low fanfare, but is now part of everyday life.",
       "description": "The \"massive engineering feat\" constructed with horse and carts opened to low fanfare, but is now part of everyday life.",
@@ -48,7 +61,7 @@
         "id": "abc-news-australia",
         "name": "ABC News Australia"
       },
-      "title": "Canberrans are being generous ahead of holidays despite rising costs",
+      "title": "Canberrans can't afford to donate their normal contributions this festive season",
       "url": "https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644",
       "urlToImage": null
     },
@@ -638,19 +651,6 @@
       "urlToImage": null
     },
     {
-      "author": "Cam Wilson",
-      "content": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
-      "description": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
-      "publishedAt": "2026-12-17T18:00:00Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Australia's first known AI-assisted hack hit Coles harder than reported",
-      "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
-      "urlToImage": null
-    },
-    {
       "author": "Millie Muroi",
       "content": "The recent advent calendar of hacks shows Santa might be delivering a present for the Reserve Bank … just not in the way most of us want.",
       "description": "The recent advent calendar of hacks shows Santa might be delivering a present for the Reserve Bank … just not in the way most of us want.",
@@ -675,6 +675,19 @@
       "title": "A locked door, a triple bankrupt and the $100m housing charity",
       "url": "https://www.smh.com.au/business/companies/a-locked-door-a-triple-bankrupt-and-the-100m-housing-charity-20261218-p61n8c.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1%2C$y_0/t_crop_custom/q_86%2Cf_auto/7492c32089b123cfe0c4552af41c9e585d1ad6174133911f97f952f876a6e6ca"
+    },
+    {
+      "author": "Cam Wilson",
+      "content": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
+      "description": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
+      "publishedAt": "2026-12-17T18:00:00Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Australia's first known AI-assisted hack hit Coles harder than reported",
+      "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+      "urlToImage": null
     },
     {
       "author": "Richard Partington Senior economics correspondent",
@@ -3668,5 +3681,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 282
+  "totalResults": 283
 }
