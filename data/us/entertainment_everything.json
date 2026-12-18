@@ -1,10 +1,36 @@
 {
   "articles": [
     {
+      "author": "Alex Marshall",
+      "content": "A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.",
+      "description": "A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.",
+      "publishedAt": "2026-12-18T18:00:00Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "5,000 Years of London History in 12 Objects",
+      "url": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-london-museum-kiosk-bkzh/18cul-london-museum-kiosk-bkzh-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Danielle Gelfand and Lila Barth",
+      "content": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
+      "description": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
+      "publishedAt": "2026-12-18T17:42:21Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+      "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+      "urlToImage": null
+    },
+    {
       "author": "Zachary Small",
       "content": "Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.",
       "description": "Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.",
-      "publishedAt": "2026-12-18T17:09:51Z",
+      "publishedAt": "2026-12-18T17:25:36Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -27,17 +53,17 @@
       "urlToImage": null
     },
     {
-      "author": "Alex Marshall",
-      "content": "A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.",
-      "description": "A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.",
-      "publishedAt": "2026-12-18T16:16:57Z",
+      "author": "Ash Wu",
+      "content": "His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.",
+      "description": "His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.",
+      "publishedAt": "2026-12-18T16:02:00Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
       },
-      "title": "5,000 Years of London History in 12 Objects",
-      "url": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-london-museum-kiosk-bkzh/18cul-london-museum-kiosk-bkzh-mediumSquareAt3X.jpg"
+      "title": "Ron Kolm Has Died. He Poked Fun at the Literary Establishment.",
+      "url": "https://www.nytimes.com/2026/12/18/books/ron-kolm-dead.html",
+      "urlToImage": null
     },
     {
       "author": "Carlos Aguilar",
@@ -64,19 +90,6 @@
       "title": "Five Science Fiction Movies to Stream Now",
       "url": "https://www.nytimes.com/2026/12/18/movies/science-fiction-movies-streaming.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/17/arts/terrestrial1/terrestrial1-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Ash Wu",
-      "content": "His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.",
-      "description": "His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.",
-      "publishedAt": "2026-12-18T15:54:16Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Ron Kolm Has Died. He Poked Fun at the Literary Establishment.",
-      "url": "https://www.nytimes.com/2026/12/18/books/ron-kolm-dead.html",
-      "urlToImage": null
     },
     {
       "author": "James Poniewozik and Caroline Darya Framke",
@@ -285,19 +298,6 @@
       "title": "Rosalía on Bringing ‘Lux’ From Arenas to Our Office",
       "url": "https://www.nytimes.com/2026/12/18/arts/music/rosalia-lux-popcast-encore-interview.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/rosalia-promo-2-plkw/rosalia-promo-2-plkw-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Danielle Gelfand and Lila Barth",
-      "content": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
-      "description": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
-      "publishedAt": "2026-12-18T10:01:21Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
-      "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-      "urlToImage": null
     },
     {
       "author": "Mekado Murphy, Gabriel Blanco, Edward Vega, Jordan Winters and Sutton Raphael",
@@ -2183,25 +2183,12 @@
       "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
       "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
       "urlToImage": null
-    },
-    {
-      "author": "Joe Timmerman",
-      "content": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
-      "description": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
-      "publishedAt": "2026-12-11T17:55:20Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "Public Square: How a story about an election became a series about community",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-      "urlToImage": null
     }
   ],
-  "articles_count": 169,
+  "articles_count": 168,
   "category": "entertainment",
   "country": "us",
-  "fetched_at": "2026-12-18T17:18:58.156070Z",
+  "fetched_at": "2026-12-18T18:18:51.449373Z",
   "providers": [
     "rss"
   ],

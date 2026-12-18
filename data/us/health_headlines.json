@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Reed Abelson and Christopher Rowland",
+      "content": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+      "description": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+      "publishedAt": "2026-12-18T18:13:57Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Two Years After Brain Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Margot Sanger-Katz, Sarah Kliff and Alicia Parlapiano",
       "content": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
       "description": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
@@ -482,19 +495,6 @@
       "urlToImage": null
     },
     {
-      "author": "Sarah Kramer and Shuran Huang",
-      "content": "Dr. Peter McCann has known that he wanted to be a doctor since childhood. But once he leaves the operating room for the final time, what comes next?",
-      "description": "Dr. Peter McCann has known that he wanted to be a doctor since childhood. But once he leaves the operating room for the final time, what comes next?",
-      "publishedAt": "2026-12-09T19:45:08Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement",
-      "url": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/11/03/obituaries/00sp-Scrolly-Exit-Surgeon-4-promo/00sp-Scrolly-Exit-Surgeon-4-promo-mediumSquareAt3X.png"
-    },
-    {
       "author": "Jan Hoffman",
       "content": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
       "description": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
@@ -511,7 +511,7 @@
   "articles_count": 39,
   "category": "health",
   "country": "us",
-  "fetched_at": "2026-12-18T17:18:58.156070Z",
+  "fetched_at": "2026-12-18T18:18:51.449373Z",
   "providers": [
     "rss"
   ],
