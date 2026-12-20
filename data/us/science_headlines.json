@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Peter Wallsten",
+      "content": "President Trump has shaken the American research engine to its core.",
+      "description": "President Trump has shaken the American research engine to its core.",
+      "publishedAt": "2026-12-20T13:41:48Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "10 Ways Science Is Under Siege",
+      "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif"
+    },
+    {
       "author": "Sarah Kliff and Irena Hwang",
       "content": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
       "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
@@ -12,19 +25,6 @@
       "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
       "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
       "urlToImage": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Peter Wallsten",
-      "content": "President Trump has shaken the American research engine to its core.",
-      "description": "President Trump has shaken the American research engine to its core.",
-      "publishedAt": "2026-12-20T10:38:02Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "10 Ways Science Is Under Siege",
-      "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif"
     },
     {
       "author": "Taylor Mitchell Brown",
@@ -524,7 +524,7 @@
   "articles_count": 40,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-20T13:18:46.876011Z",
+  "fetched_at": "2026-12-20T14:19:17.515628Z",
   "providers": [
     "rss"
   ],
