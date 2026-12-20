@@ -1,6 +1,84 @@
 {
   "articles": [
     {
+      "author": "Max Read",
+      "content": "Plus: Surprise days off and a co-worker who throws herself a party.",
+      "description": "Plus: Surprise days off and a co-worker who throws herself a party.",
+      "publishedAt": "2026-12-20T10:01:43Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Do My Colleagues Want to Ruin My Health?",
+      "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/20/multimedia/20bizsun-workfriend-kcvl/20bizsun-workfriend-kcvl-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Eli Saslow and Erin Schaff",
+      "content": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "description": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "publishedAt": "2026-12-20T10:01:38Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+      "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Brian J. O’Connor",
+      "content": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+      "description": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+      "publishedAt": "2026-12-20T10:00:45Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+      "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/20/multimedia/20bizsun-retiring-forced-out-01-mvtc/20bizsun-retiring-forced-out-01-mvtc-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Rebecca F. Elliott, Tyler Pager and Anatoly Kurmanaev",
+      "content": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+      "description": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+      "publishedAt": "2026-12-20T10:00:38Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Sarah Kliff and Irena Hwang",
+      "content": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "publishedAt": "2026-12-20T10:00:19Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Stephan Bisaha",
+      "content": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "publishedAt": "2026-12-20T10:00:00Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "What to know about Trump Accounts — and its $1,000 gift",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "urlToImage": null
+    },
+    {
       "author": "Chandelis Duster",
       "content": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
       "description": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
@@ -1702,47 +1780,8 @@
       "title": "How to borrow smartly for the holidays",
       "url": "https://www.npr.org/2026/12/13/nx-s1-6070891/how-to-borrow-smartly-for-the-holidays",
       "urlToImage": null
-    },
-    {
-      "author": "Lora Kelley",
-      "content": "Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.",
-      "description": "Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.",
-      "publishedAt": "2026-12-13T10:00:40Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
-      "url": "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/13/business/13shoptalk-thatsAI-illo/13shoptalk-thatsAI-illo-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Jordyn Holman",
-      "content": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.",
-      "description": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.",
-      "publishedAt": "2026-12-13T10:00:34Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",
-      "url": "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-corneroffice-magnum-01-wkzb/13biz-corneroffice-magnum-01-wkzb-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Kim Bhasin",
-      "content": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
-      "description": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
-      "publishedAt": "2026-12-13T10:00:30Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
-      "url": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-holiday-fraud-cgtk/13biz-holiday-fraud-cgtk-mediumSquareAt3X.jpg"
     }
   ],
   "status": "ok",
-  "totalResults": 134
+  "totalResults": 137
 }
