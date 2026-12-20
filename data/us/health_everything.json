@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Sarah Kliff and Irena Hwang",
+      "content": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "publishedAt": "2026-12-20T18:38:26Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Cancer Research Has Been Disrupted Under Trump",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Penelope Green",
       "content": "Her motto was “I can do hard things,” and she did, working long shifts and making remote home visits. On Oct. 31, she went for a run and didn’t return.",
       "description": "Her motto was “I can do hard things,” and she did, working long shifts and making remote home visits. On Oct. 31, she went for a run and didn’t return.",
@@ -25,19 +38,6 @@
       "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
       "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
       "urlToImage": null
-    },
-    {
-      "author": "Sarah Kliff and Irena Hwang",
-      "content": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
-      "description": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
-      "publishedAt": "2026-12-20T12:26:37Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg"
     },
     {
       "author": "Felix Contreras",
@@ -498,7 +498,7 @@
   "articles_count": 38,
   "category": "health",
   "country": "us",
-  "fetched_at": "2026-12-20T18:18:57.628025Z",
+  "fetched_at": "2026-12-20T19:18:49.405317Z",
   "providers": [
     "rss"
   ],
