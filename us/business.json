@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Cory Weinberg",
+      "content": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "description": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "publishedAt": "2026-12-21T16:37:33Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/21/business/00open-source/00open-source-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Roni Caryn Rabin",
+      "content": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+      "description": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+      "publishedAt": "2026-12-21T16:37:18Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+      "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21WELL-DOCTORS3-kfvq/21WELL-DOCTORS3-kfvq-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Leo Sands and Grace Kay",
       "content": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
       "description": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
@@ -12,19 +38,6 @@
       "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
       "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Cory Weinberg",
-      "content": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
-      "description": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
-      "publishedAt": "2026-12-21T15:54:44Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/21/business/00open-source/00open-source-mediumSquareAt3X.jpg"
     },
     {
       "author": "Jonathan Mahler and Jim Rutenberg",
@@ -1770,5 +1783,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 136
+  "totalResults": 137
 }
