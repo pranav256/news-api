@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+      "description": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+      "publishedAt": "2026-12-21T18:03:26Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Winter storm threatens holiday travel in US",
+      "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "author": null,
+      "content": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "publishedAt": "2026-12-21T17:47:35Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
+    },
+    {
       "author": "Alex Bellos",
       "content": "The answers to today’s puzzles Earlier today I set you some puzzles. Here they are again with solutions. 1. A Christmas Cracker five 4s five 8s five 5s six 1s six 2s six 6s six 7s (4×4)+44/4 8+8+88/8 5×5+(5+5)/5 (1+1+1) (1+1+1) 2+2+22+2/2 6×(6−(6/(6+6)))−6 7 + 7 + 7 + 7 − 7/7 Continue reading...",
       "description": "The answers to today’s puzzles Earlier today I set you some puzzles. Here they are again with solutions. 1. A Christmas Cracker five 4s five 8s five 5s six 1s six 2s six 6s six 7s (4×4)+44/4 8+8+88/8 5×5+(5+5)/5 (1+1+1) (1+1+1) 2+2+22+2/2 6×(6−(6/(6+6)))−6 7 + 7 + 7 + 7 − 7/7 Continue reading...",
@@ -12,19 +38,6 @@
       "title": "Did you solve it? A right box of crackers",
       "url": "https://www.theguardian.com/science/2026/dec/21/did-you-solve-it-a-right-box-of-crackers",
       "urlToImage": "https://i.guim.co.uk/img/media/acb72dbe2c2f224261927ec369f1d66c86e1d64d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=c0c4d3ffd5da30db351a9af306881460"
-    },
-    {
-      "author": null,
-      "content": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "publishedAt": "2026-12-21T16:45:04Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg"
     },
     {
       "author": null,
@@ -93,8 +106,8 @@
     },
     {
       "author": "Alex Bellos",
-      "content": "Stocking fillers for the mind Today’s puzzles are an assortment of differently-flavoured festive treats. 1. A Christmas Cracker five 4s five 8s five 5s six 1s six 2s six 6s six 7s Continue reading...",
-      "description": "Stocking fillers for the mind Today’s puzzles are an assortment of differently-flavoured festive treats. 1. A Christmas Cracker five 4s five 8s five 5s six 1s six 2s six 6s six 7s Continue reading...",
+      "content": "Stocking fillers for the mind UPDATE: you can read the answers here Today’s puzzles are an assortment of differently-flavoured festive treats. 1. A Christmas Cracker five 4s five 8s five 5s six 1s six 2s six 6s six 7s Continue reading...",
+      "description": "Stocking fillers for the mind UPDATE: you can read the answers here Today’s puzzles are an assortment of differently-flavoured festive treats. 1. A Christmas Cracker five 4s five 8s five 5s six 1s six 2s six 6s six 7s Continue reading...",
       "publishedAt": "2026-12-21T07:10:27Z",
       "source": {
         "id": "the-guardian",
@@ -1275,10 +1288,10 @@
       "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88c3/live/6d5a64f0-ac39-11f1-bc1f-3f186ca4140c.jpg"
     }
   ],
-  "articles_count": 98,
+  "articles_count": 99,
   "category": "science",
   "country": "gb",
-  "fetched_at": "2026-12-21T17:18:39.700523Z",
+  "fetched_at": "2026-12-21T18:19:14.820158Z",
   "providers": [
     "rss"
   ],
