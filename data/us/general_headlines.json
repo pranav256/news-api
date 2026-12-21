@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Guy Ben-Aharon",
+      "content": "I directed a play about the Holocaust. It brought up questions about today.",
+      "description": "I directed a play about the Holocaust. It brought up questions about today.",
+      "publishedAt": "2026-12-21T06:00:05Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Every Day I Stumble Over My History",
+      "url": "https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.html",
+      "urlToImage": null
+    },
+    {
       "author": "Gavin Edwards",
       "content": "His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.",
       "description": "His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.",
@@ -469,19 +482,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-11-30-black-turnout-index/2026-11-30-black-turnout-index-mediumSquareAt3X-v12.png"
     },
     {
-      "author": "Stephan Bisaha",
-      "content": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
-      "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
-      "publishedAt": "2026-12-20T10:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "What to know about Trump Accounts — and their $1,000 gift",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-      "urlToImage": null
-    },
-    {
       "author": "Eric McDaniel",
       "content": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
       "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
@@ -492,6 +492,19 @@
       },
       "title": "4 million Americans have no vote in Congress. Who represents them?",
       "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+      "urlToImage": null
+    },
+    {
+      "author": "Stephan Bisaha",
+      "content": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "publishedAt": "2026-12-20T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "What to know about Trump Accounts — and their $1,000 gift",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
       "urlToImage": null
     },
     {
@@ -5318,10 +5331,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 409,
+  "articles_count": 410,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-21T05:18:38.808035Z",
+  "fetched_at": "2026-12-21T06:18:26.587980Z",
   "providers": [
     "rss"
   ],
