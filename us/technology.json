@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Paresh Dave",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-21T21:52:38Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "urlToImage": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg"
+    },
+    {
       "author": "Luke Larsen",
       "content": null,
       "description": null,
@@ -196,19 +209,6 @@
       "urlToImage": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg"
     },
     {
-      "author": "Dan Goodin, Ars Technica",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-21T11:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
-      "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
-      "urlToImage": "https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg"
-    },
-    {
       "author": "John Brandon",
       "content": null,
       "description": null,
@@ -220,6 +220,19 @@
       "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
       "url": "https://www.wired.com/review/klipsch-flexus-core-300/",
       "urlToImage": "https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg"
+    },
+    {
+      "author": "Dan Goodin, Ars Technica",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+      "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+      "urlToImage": "https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg"
     },
     {
       "author": "Will Knight",
@@ -2355,5 +2368,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 181
+  "totalResults": 182
 }
