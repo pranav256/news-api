@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Jean Bell",
+      "content": "Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.",
+      "description": "Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.",
+      "publishedAt": "2026-12-21T22:57:57Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "More than 330 older Victorians stranded in hospital",
+      "url": "https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792",
+      "urlToImage": null
+    },
+    {
       "author": "Joanna Prendergast and Chris Lewis",
       "content": "As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.",
       "description": "As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.",
@@ -28,8 +41,8 @@
     },
     {
       "author": "Jack Colantuono",
-      "content": "A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became a their unexpected sanctuary for three years.",
-      "description": "A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became a their unexpected sanctuary for three years.",
+      "content": "A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.",
+      "description": "A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.",
       "publishedAt": "2026-12-21T20:33:13Z",
       "source": {
         "id": "abc-news-australia",
@@ -859,19 +872,6 @@
       "urlToImage": null
     },
     {
-      "author": "Jeremy Story Carter",
-      "content": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
-      "description": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
-      "publishedAt": "2026-12-19T18:00:00Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
-      "url": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
-      "urlToImage": null
-    },
-    {
       "author": "Colin Kruger",
       "content": "First AI came for our money, then our confidential data. Now it wants your Christmas roast. It’s been that kind of year.",
       "description": "First AI came for our money, then our confidential data. Now it wants your Christmas roast. It’s been that kind of year.",
@@ -883,6 +883,19 @@
       "title": "How the year of AI-pocalypse ate your Christmas lunch",
       "url": "https://www.smh.com.au/business/companies/how-the-year-of-ai-pocalypse-ate-your-christmas-lunch-20261220-p61j82.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.51708984375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_89/t_crop_custom/q_86%2Cf_auto/ae892b4e42f18863cf5f8b17c523e359dcfa7a59c39b1ea0e3e96226f4cdd7c7"
+    },
+    {
+      "author": "Jeremy Story Carter",
+      "content": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
+      "description": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
+      "url": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
+      "urlToImage": null
     },
     {
       "author": "Mary Tran",
@@ -3642,5 +3655,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 280
+  "totalResults": 281
 }
