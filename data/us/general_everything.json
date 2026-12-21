@@ -1,10 +1,49 @@
 {
   "articles": [
     {
+      "author": "The New York Times",
+      "content": "From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.",
+      "description": "From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.",
+      "publishedAt": "2026-12-21T15:16:21Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
+      "url": "https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html",
+      "urlToImage": null
+    },
+    {
+      "author": "Nicole Hong and Amy Julia Harris",
+      "content": "As administrators rethink the university’s approach to Greek life after gang rape allegations, they face powerful resistance from alumni donors.",
+      "description": "As administrators rethink the university’s approach to Greek life after gang rape allegations, they face powerful resistance from alumni donors.",
+      "publishedAt": "2026-12-21T15:04:24Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Inside the Alumni Campaign to Protect Cornell’s Fraternities",
+      "url": "https://www.nytimes.com/2026/12/21/nyregion/cornell-fraternities-donors-jane-doe.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/00met-cornell-frat-finances-top-01-tzkm/00met-cornell-frat-finances-top-01-tzkm-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Shane Goldmacher",
+      "content": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.",
+      "description": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.",
+      "publishedAt": "2026-12-21T14:59:32Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21pol-minnesota-senate-mpjq/21pol-minnesota-senate-mpjq-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Jeffery C. Mays and Sally Goldenberg",
       "content": "Mayor Zohran Mamdani’s critics say he has been unsure in navigating racial and ethnic dynamics in one of the most diverse cities in the world.",
       "description": "Mayor Zohran Mamdani’s critics say he has been unsure in navigating racial and ethnic dynamics in one of the most diverse cities in the world.",
-      "publishedAt": "2026-12-21T14:14:08Z",
+      "publishedAt": "2026-12-21T14:53:16Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -12,6 +51,19 @@
       "title": "Mamdani Struggles to Handle the Heat of New York’s Racial Politics",
       "url": "https://www.nytimes.com/2026/12/21/nyregion/mamdani-jacky-liang-racial-politics.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/20/multimedia/20met-mamdani-racial-politics-01-kcjt/20met-mamdani-racial-politics-01-kcjt-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Michael D. Shear",
+      "content": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.",
+      "description": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.",
+      "publishedAt": "2026-12-21T14:52:19Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-sentencing-1-qpwz/21int-uk-drug-rape-sentencing-1-qpwz-mediumSquareAt3X.jpg"
     },
     {
       "author": "Casey Morell",
@@ -25,19 +77,6 @@
       "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
       "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
       "urlToImage": null
-    },
-    {
-      "author": "Nicole Hong and Amy Julia Harris",
-      "content": "As administrators rethink the university’s approach to Greek life after gang rape allegations, they face powerful resistance from alumni donors.",
-      "description": "As administrators rethink the university’s approach to Greek life after gang rape allegations, they face powerful resistance from alumni donors.",
-      "publishedAt": "2026-12-21T13:58:19Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Inside the Alumni Campaign to Protect Cornell’s Fraternities",
-      "url": "https://www.nytimes.com/2026/12/21/nyregion/cornell-fraternities-donors-jane-doe.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/00met-cornell-frat-finances-top-01-tzkm/00met-cornell-frat-finances-top-01-tzkm-mediumSquareAt3X.jpg"
     },
     {
       "author": "Oren Cass",
@@ -56,12 +95,12 @@
       "author": "Gavin Edwards",
       "content": "His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.",
       "description": "His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.",
-      "publishedAt": "2026-12-21T13:23:18Z",
+      "publishedAt": "2026-12-21T13:23:19Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
       },
-      "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Has Died",
+      "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Dies at 92",
       "url": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
       "urlToImage": "https://static01.nyt.com/images/2026/06/01/multimedia/00Valli-ADV-zhml/00Valli-ADV-zhml-mediumSquareAt3X.jpg"
     },
@@ -209,19 +248,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/18/magazine/00mag-Ellisons-Takeaways/00mag-Ellisons-Takeaways-mediumSquareAt3X.jpg"
     },
     {
-      "author": "The New York Times",
-      "content": "From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.",
-      "description": "From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.",
-      "publishedAt": "2026-12-21T10:01:35Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
-      "url": "https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html",
-      "urlToImage": null
-    },
-    {
       "author": "Rebecca F. Elliott, Jesus Jiménez and Karen Weise",
       "content": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
       "description": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
@@ -287,19 +313,6 @@
       "urlToImage": null
     },
     {
-      "author": "Maham Javaid",
-      "content": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
-      "description": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
-      "publishedAt": "2026-12-21T10:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-      "urlToImage": null
-    },
-    {
       "author": "Lauren Sommer",
       "content": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse.",
       "description": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse.",
@@ -336,6 +349,19 @@
       },
       "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
       "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
+      "urlToImage": null
+    },
+    {
+      "author": "Maham Javaid",
+      "content": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+      "description": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+      "publishedAt": "2026-12-21T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
       "urlToImage": null
     },
     {
@@ -5394,51 +5420,12 @@
       "title": "‘The Holiday’ Is 20 Years Old. Let’s Chat About It.",
       "url": "https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html",
       "urlToImage": null
-    },
-    {
-      "author": "Emmanuel Morgan",
-      "content": "Robert Downey Jr. isn’t Iron Man, the timelines are fractured and other points to remember before the new film hits theaters on Friday.",
-      "description": "Robert Downey Jr. isn’t Iron Man, the timelines are fractured and other points to remember before the new film hits theaters on Friday.",
-      "publishedAt": "2026-12-14T14:44:17Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Everything You Need to Know Before Seeing ‘Avengers: Doomsday’",
-      "url": "https://www.nytimes.com/2026/12/14/movies/avengers-doomsday-marvel-doctor-doom-mutiverse.html",
-      "urlToImage": null
-    },
-    {
-      "author": "Durrie Bouscaren",
-      "content": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
-      "description": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
-      "publishedAt": "2026-12-14T14:33:06Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-      "urlToImage": null
-    },
-    {
-      "author": "Bhaskar Sunkara",
-      "content": "The best way to build a successful pro-worker presidential campaign.",
-      "description": "The best way to build a successful pro-worker presidential campaign.",
-      "publishedAt": "2026-12-14T14:19:49Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "A.O.C. Is Out of the Presidential Race. To Whom Can Progressives Turn?",
-      "url": "https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/14/multimedia/14sunkara1-qjkg/14sunkara1-qjkg-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 418,
+  "articles_count": 417,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-21T14:18:58.137978Z",
+  "fetched_at": "2026-12-21T15:19:12.627488Z",
   "providers": [
     "rss"
   ],
