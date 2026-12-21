@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Tripp Mickle",
+      "content": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "description": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "publishedAt": "2026-12-21T18:47:31Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-Nvidia-vkcb/21biz-Nvidia-vkcb-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "David Gilbert",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-21T18:11:26Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "urlToImage": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg"
+    },
+    {
       "author": "David Gilbert",
       "content": null,
       "description": null,
@@ -144,19 +170,6 @@
       "urlToImage": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg"
     },
     {
-      "author": "John Brandon",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-21T11:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
-      "url": "https://www.wired.com/review/klipsch-flexus-core-300/",
-      "urlToImage": "https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg"
-    },
-    {
       "author": "Dan Goodin, Ars Technica",
       "content": null,
       "description": null,
@@ -168,6 +181,19 @@
       "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
       "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
       "urlToImage": "https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg"
+    },
+    {
+      "author": "John Brandon",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
+      "url": "https://www.wired.com/review/klipsch-flexus-core-300/",
+      "urlToImage": "https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg"
     },
     {
       "author": "Will Knight",
@@ -646,9 +672,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "urlToImage": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg"
+      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+      "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
+      "urlToImage": "https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg"
     },
     {
       "author": "WIRED Staff",
@@ -659,9 +685,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-      "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
-      "urlToImage": "https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg"
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "urlToImage": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg"
     },
     {
       "author": "Adrienne So",
@@ -2313,21 +2339,8 @@
       "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
       "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
       "urlToImage": "https://media.wired.com/photos/6b2060bcccf851cd388bb2ef/master/pass/Chipotle-Has-New-Grills-Business-173671209.jpg"
-    },
-    {
-      "author": "Jordan Michelman",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-14T18:32:41Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
-      "url": "https://www.wired.com/review/tru-tone-christmas-lights/",
-      "urlToImage": "https://media.wired.com/photos/6b2033e903c664ea12417564/master/pass/Review--Tru-Tone-Christmas-Lights.jpg"
     }
   ],
   "status": "ok",
-  "totalResults": 179
+  "totalResults": 180
 }
