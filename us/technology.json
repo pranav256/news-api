@@ -1,10 +1,10 @@
 {
   "articles": [
     {
-      "author": "Leo Sands",
+      "author": "Leo Sands and Grace Kay",
       "content": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
       "description": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-      "publishedAt": "2026-12-21T14:16:04Z",
+      "publishedAt": "2026-12-21T16:06:32Z",
       "source": {
         "id": "the-new-york-times",
         "name": "The New York Times"
@@ -12,6 +12,19 @@
       "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
       "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Cory Weinberg",
+      "content": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "description": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "publishedAt": "2026-12-21T15:54:44Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/21/business/00open-source/00open-source-mediumSquareAt3X.jpg"
     },
     {
       "author": "John Semley",
@@ -534,19 +547,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg"
     },
     {
-      "author": "Rhett Allain",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-18T11:30:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-      "urlToImage": "https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg"
-    },
-    {
       "author": "Kat Merck",
       "content": null,
       "description": null,
@@ -558,6 +558,19 @@
       "title": "The Best Internet and Cell Phone Bundles (2026)",
       "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
       "urlToImage": "https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg"
+    },
+    {
+      "author": "Rhett Allain",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-18T11:30:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
+      "urlToImage": "https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg"
     },
     {
       "author": "Max Read, Erin Griffith, Whitney Jones, Sawyer Roque, Hayden Fralin, Brendan Klinkenberg, Katie McMurran, Dan Powell, Elisheba Ittoop, Rowan Niemisto and Diane Wong",
@@ -607,9 +620,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-      "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
-      "urlToImage": "https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg"
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "urlToImage": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg"
     },
     {
       "author": "WIRED Staff",
@@ -620,9 +633,9 @@
         "id": "wired",
         "name": "Wired"
       },
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "urlToImage": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg"
+      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+      "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
+      "urlToImage": "https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg"
     },
     {
       "author": "Adrienne So",
@@ -2352,34 +2365,8 @@
       "title": "Google Takes on Meta’s Muse With Gemini Agent",
       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
       "urlToImage": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg"
-    },
-    {
-      "author": "Cory Weinberg",
-      "content": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
-      "description": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
-      "publishedAt": "2026-12-14T16:04:10Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
-      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Jack Ewing and Sarah Rice",
-      "content": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
-      "description": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
-      "publishedAt": "2026-12-14T15:49:50Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
-      "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/15/multimedia/14biz-ev-battery-01-czvw/14biz-ev-battery-01-czvw-mediumSquareAt3X.jpg"
     }
   ],
   "status": "ok",
-  "totalResults": 183
+  "totalResults": 182
 }
