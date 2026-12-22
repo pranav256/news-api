@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Clay Risen",
+      "content": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
+      "description": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
+      "publishedAt": "2026-12-22T16:21:33Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
+      "urlToImage": null
+    },
+    {
       "author": "Chico Harlan and Hiroko Tabuchi",
       "content": "Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.",
       "description": "Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.",
@@ -51,19 +64,6 @@
       "title": "One Way to Get a Climate Grant Back: Call It Something Else",
       "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21cli-grants-01-wbkz/21cli-grants-01-wbkz-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Clay Risen",
-      "content": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
-      "description": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
-      "publishedAt": "2026-12-21T22:25:39Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-      "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-      "urlToImage": null
     },
     {
       "author": "Pien Huang",
@@ -417,19 +417,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/10/multimedia/00cul-broadway-galileo-cvwz/00cul-broadway-galileo-cvwz-mediumSquareAt3X-v2.jpg"
     },
     {
-      "author": "Carolyn Y. Johnson and Carl Zimmer",
-      "content": "Researchers once feared A.I. would enable greater deception in research. Now it is helping to ferret out inaccuracies and raising concerns about the quality of published findings.",
-      "description": "Researchers once feared A.I. would enable greater deception in research. Now it is helping to ferret out inaccuracies and raising concerns about the quality of published findings.",
-      "publishedAt": "2026-12-15T17:06:08Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "A.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers",
-      "url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/15/multimedia/15SCI-AI-FRAUD-DISCOVERY-01-bhzf/15SCI-AI-FRAUD-DISCOVERY-01-bhzf-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Rafael Nam",
       "content": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
       "description": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
@@ -534,10 +521,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 41,
+  "articles_count": 40,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-22T16:18:57.441276Z",
+  "fetched_at": "2026-12-22T17:19:07.819131Z",
   "providers": [
     "rss"
   ],
