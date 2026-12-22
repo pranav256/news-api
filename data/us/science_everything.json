@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Kenneth Chang",
+      "content": "Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.",
+      "description": "Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.",
+      "publishedAt": "2026-12-22T20:41:26Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing",
+      "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+      "urlToImage": null
+    },
+    {
       "author": "The New York Times",
       "content": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
       "description": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
@@ -12,19 +25,6 @@
       "title": "The 26 Coolest Scientific Achievements of 2026",
       "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
       "urlToImage": null
-    },
-    {
-      "author": "Kenneth Chang",
-      "content": "Both parts of the giant rocket returned to the launchpad in Texas, a major feat in the company’s quest for fully reusable spacecraft.",
-      "description": "Both parts of the giant rocket returned to the launchpad in Texas, a major feat in the company’s quest for fully reusable spacecraft.",
-      "publishedAt": "2026-12-22T20:04:15Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing",
-      "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/22/multimedia/22sci-spacex-starship-vzlk/22sci-spacex-starship-vzlk-mediumSquareAt3X.jpg"
     },
     {
       "author": "Clay Risen",
@@ -417,19 +417,6 @@
       "urlToImage": null
     },
     {
-      "author": "Michael Paulson",
-      "content": "The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.",
-      "description": "The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.",
-      "publishedAt": "2026-12-15T21:00:14Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
-      "url": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/10/multimedia/00cul-broadway-galileo-cvwz/00cul-broadway-galileo-cvwz-mediumSquareAt3X-v2.jpg"
-    },
-    {
       "author": "Rafael Nam",
       "content": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
       "description": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
@@ -534,10 +521,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 41,
+  "articles_count": 40,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-22T20:19:02.968388Z",
+  "fetched_at": "2026-12-22T21:18:33.427105Z",
   "providers": [
     "rss"
   ],
