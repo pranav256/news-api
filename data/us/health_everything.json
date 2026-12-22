@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Tiffany May",
+      "content": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
+      "description": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
+      "publishedAt": "2026-12-22T00:32:50Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+      "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Clay Risen",
       "content": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
       "description": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
@@ -51,19 +64,6 @@
       "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
       "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
       "urlToImage": null
-    },
-    {
-      "author": "Tiffany May",
-      "content": "Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.",
-      "description": "Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.",
-      "publishedAt": "2026-12-21T09:46:25Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
-      "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg"
     },
     {
       "author": "Sarah Kliff and Irena Hwang",
@@ -472,7 +472,7 @@
   "articles_count": 36,
   "category": "health",
   "country": "us",
-  "fetched_at": "2026-12-22T00:18:33.447875Z",
+  "fetched_at": "2026-12-22T01:18:57.609061Z",
   "providers": [
     "rss"
   ],
