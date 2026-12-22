@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": "Mary Harrington",
+      "content": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.",
+      "description": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.",
+      "publishedAt": "2026-12-22T21:43:49Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "What Medieval Monks Can Teach Us About A.I.",
+      "url": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/22/opinion/22harrington-image/22harrington-image-mediumSquareAt3X.jpg"
+    },
+    {
+      "author": "Eric Schmitt, Tyler Pager, Annie Correal and Carol Rosenberg",
+      "content": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+      "description": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+      "publishedAt": "2026-12-22T21:33:56Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg"
+    },
+    {
+      "author": "Neil MacFarquhar and Ephrat Livni",
+      "content": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "description": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "publishedAt": "2026-12-22T21:23:33Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Luke Broadwater and Michael Gold",
       "content": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.",
       "description": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.",
@@ -12,19 +51,6 @@
       "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
       "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Eric Schmitt, Tyler Pager, Annie Correal and Carol Rosenberg",
-      "content": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
-      "description": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
-      "publishedAt": "2026-12-22T21:03:33Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg"
     },
     {
       "author": "Ana Swanson and David McCabe",
@@ -64,19 +90,6 @@
       "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
       "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-liberal-jews-kvhf/22nat-liberal-jews-kvhf-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Neil MacFarquhar and Ephrat Livni",
-      "content": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-      "description": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-      "publishedAt": "2026-12-22T20:44:52Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg"
     },
     {
       "author": "Tyler Pager and Hamed Aleaziz",
@@ -701,19 +714,6 @@
       "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
       "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/16/us/00int-colombia-gun-monument-cover/00int-colombia-gun-monument-cover-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Mary Harrington",
-      "content": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.",
-      "description": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.",
-      "publishedAt": "2026-12-22T10:01:31Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "What Medieval Monks Can Teach Us About A.I.",
-      "url": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/22/opinion/22harrington-image/22harrington-image-mediumSquareAt3X.jpg"
     },
     {
       "author": "Steven Kurutz and Lauren Lancaster",
@@ -5680,77 +5680,12 @@
       "title": "BBC lawyers to question Trump under oath next month in defamation case",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
       "urlToImage": null
-    },
-    {
-      "author": "Rebecca Robbins and Gina Kolata",
-      "content": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
-      "description": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
-      "publishedAt": "2026-12-15T22:16:14Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Kirk Siegler",
-      "content": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
-      "description": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
-      "publishedAt": "2026-12-15T22:06:56Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-      "urlToImage": null
-    },
-    {
-      "author": "Dana Goldstein",
-      "content": "Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.",
-      "description": "Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.",
-      "publishedAt": "2026-12-15T21:39:28Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Pennsylvania Will Join the National Voucher Program Dividing Democrats",
-      "url": "https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-vouchers-mhbf/03nat-vouchers-mhbf-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Alan Blinder",
-      "content": "The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.",
-      "description": "The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.",
-      "publishedAt": "2026-12-15T21:32:56Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
-      "url": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-arkansas-justice-tmhk/15nat-arkansas-justice-tmhk-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Alan Levinovitz",
-      "content": "We often treat a diagnosis as a prelude to medical intervention, but the diagnosis itself is an intervention, with its own risks and benefits.",
-      "description": "We often treat a diagnosis as a prelude to medical intervention, but the diagnosis itself is an intervention, with its own risks and benefits.",
-      "publishedAt": "2026-12-15T21:27:48Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "A Diagnosis Can Be a Blessing or a Curse",
-      "url": "https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/15/opinion/15Levinovitz-image/15Levinovitz-image-mediumSquareAt3X.jpg"
     }
   ],
-  "articles_count": 442,
+  "articles_count": 437,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-22T21:18:33.427105Z",
+  "fetched_at": "2026-12-22T22:18:54.990232Z",
   "providers": [
     "rss"
   ],
