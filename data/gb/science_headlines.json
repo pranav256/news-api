@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "Ian Sample Science editor",
+      "content": "Scientists have reconstructed 94bn DNA base pairs of the parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christmas: the hemiparasitic shrub has taken the world record for the largest genome of any organism to be sequenced and assembled. The festive entry to the Guinness World Records reflects the plant’s extraordinary 94bn letter genome , a vast code of life that edges out the previous record holder, the South American lungfish, with a still impressive 91bn. The human genome, by comparison, comes in at a measly 3bn letters. Continue reading...",
+      "description": "Scientists have reconstructed 94bn DNA base pairs of the parasitic plant, about 30 times bigger than the human genome A distracting thought for those dragged under the mistletoe this Christmas: the hemiparasitic shrub has taken the world record for the largest genome of any organism to be sequenced and assembled. The festive entry to the Guinness World Records reflects the plant’s extraordinary 94bn letter genome , a vast code of life that edges out the previous record holder, the South American lungfish, with a still impressive 91bn. The human genome, by comparison, comes in at a measly 3bn letters. Continue reading...",
+      "publishedAt": "2026-12-23T12:57:04Z",
+      "source": {
+        "id": "the-guardian",
+        "name": "The Guardian"
+      },
+      "title": "Mistletoe claims the world record for largest genome ever assembled",
+      "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+      "urlToImage": "https://i.guim.co.uk/img/media/0f57fa9ee1778f8bfa87066f7074e7f674abc92c/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=df32c5cad6f2bd3bf0de95ab903bf666"
+    },
+    {
+      "author": null,
+      "content": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "publishedAt": "2026-12-23T12:54:11Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Severe weather threatens busy US holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg"
+    },
+    {
       "author": null,
       "content": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
       "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
@@ -77,19 +103,6 @@
       "title": "Mistletoe claims world record for its super-sized genome",
       "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
       "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg"
-    },
-    {
-      "author": null,
-      "content": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "publishedAt": "2026-12-23T03:45:09Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Severe weather threatens busy US holiday travel",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg"
     },
     {
       "author": null,
@@ -1405,10 +1418,10 @@
       "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88c3/live/6d5a64f0-ac39-11f1-bc1f-3f186ca4140c.jpg"
     }
   ],
-  "articles_count": 108,
+  "articles_count": 109,
   "category": "science",
   "country": "gb",
-  "fetched_at": "2026-12-23T12:19:07.086414Z",
+  "fetched_at": "2026-12-23T13:19:14.904189Z",
   "providers": [
     "rss"
   ],
