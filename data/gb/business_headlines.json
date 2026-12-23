@@ -2,14 +2,27 @@
   "articles": [
     {
       "author": null,
-      "content": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
-      "description": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "content": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "publishedAt": "2026-12-23T15:14:00Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg"
+    },
+    {
+      "author": null,
+      "content": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "publishedAt": "2026-12-23T12:36:17Z",
       "source": {
         "id": "bbc-news",
         "name": "BBC News"
       },
-      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
     },
@@ -38,19 +51,6 @@
       "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
       "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
       "urlToImage": "https://i.guim.co.uk/img/media/91f36547f296b269fd33d104c0bd27ef66827b23/697_0_3748_2999/master/3748.jpg?width=140&quality=85&auto=format&fit=max&s=3099dfb7b1477b6b6a230fd5d4fe0566"
-    },
-    {
-      "author": null,
-      "content": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-      "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-      "publishedAt": "2026-12-23T10:39:00Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg"
     },
     {
       "author": null,
@@ -2019,7 +2019,7 @@
   "articles_count": 155,
   "category": "business",
   "country": "gb",
-  "fetched_at": "2026-12-23T14:19:07.815555Z",
+  "fetched_at": "2026-12-23T15:19:00.642647Z",
   "providers": [
     "rss"
   ],
