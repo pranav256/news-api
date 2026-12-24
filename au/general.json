@@ -1,6 +1,58 @@
 {
   "articles": [
     {
+      "author": "Leah MacLennan",
+      "content": "Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.",
+      "description": "Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.",
+      "publishedAt": "2026-12-24T20:56:17Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "How a sand grain's travel history tells a story about Earth's evolution",
+      "url": "https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468",
+      "urlToImage": null
+    },
+    {
+      "author": "Daniel Lo Surdo",
+      "content": "Wind gusts reached 117km/h in Sydney this morning, as a coastal low brings huge rainfall, monster tides and flash flooding, and authorities warn against unnecessary travel.",
+      "description": "Wind gusts reached 117km/h in Sydney this morning, as a coastal low brings huge rainfall, monster tides and flash flooding, and authorities warn against unnecessary travel.",
+      "publishedAt": "2026-12-24T20:52:48Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "‘One shower after another’: Sydney braces for sodden Christmas as winds lash coastline",
+      "url": "https://www.smh.com.au/national/nsw/one-shower-after-another-sydney-braces-for-sodden-christmas-as-winds-lash-coastline-20261225-p61or0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "urlToImage": "https://static.ffx.io/images/$zoom_1%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_125%2C$y_278/t_crop_custom/q_86%2Cf_auto/9854fa738dc03f6f7cf3484a5c35eb88adc7de78"
+    },
+    {
+      "author": null,
+      "content": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.",
+      "description": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.",
+      "publishedAt": "2026-12-24T20:34:38Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "At least 115 people killed in Congo during days of flooding",
+      "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+      "urlToImage": null
+    },
+    {
+      "author": null,
+      "content": "The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.",
+      "description": "The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.",
+      "publishedAt": "2026-12-24T20:21:39Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "The Coalition wanted to pass six bills before Christmas. It managed three",
+      "url": "https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466",
+      "urlToImage": null
+    },
+    {
       "author": "Hannah Walsh",
       "content": "The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.",
       "description": "The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.",
@@ -131,19 +183,6 @@
       "urlToImage": null
     },
     {
-      "author": "Harry Frost",
-      "content": "A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.",
-      "description": "A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.",
-      "publishedAt": "2026-12-24T18:30:00Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Calls to expand use of air traffic control simulator to fix shortages",
-      "url": "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352",
-      "urlToImage": null
-    },
-    {
       "author": null,
       "content": "Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.",
       "description": "Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.",
@@ -206,6 +245,19 @@
       },
       "title": "The long and fraught road to rebooting Harry Potter",
       "url": "https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768",
+      "urlToImage": null
+    },
+    {
+      "author": "Harry Frost",
+      "content": "A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.",
+      "description": "A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.",
+      "publishedAt": "2026-12-24T18:30:00Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Calls to expand use of air traffic control simulator to fix shortages",
+      "url": "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352",
       "urlToImage": null
     },
     {
@@ -6447,58 +6499,6 @@
       "title": "Ukraine ‘playing with fire’ with backing for rebels fighting Russians a world away",
       "url": "https://www.smh.com.au/world/africa/ukraine-playing-with-fire-with-backing-for-rebels-fighting-russians-a-world-away-20261222-p61o3n.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_49/t_crop_custom/q_86%2Cf_auto/5dbf752cdc5b2e117af4c2de29e2633f1fbd227a"
-    },
-    {
-      "author": "Peter FitzSimons",
-      "content": "Sydney is about to get a supermoon on Christmas Eve – something that last happened in 1787.",
-      "description": "Sydney is about to get a supermoon on Christmas Eve – something that last happened in 1787.",
-      "publishedAt": "2026-12-22T08:30:00Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Moon-umental: Sydney set for brightest yuletide orb in 239 years",
-      "url": "https://www.smh.com.au/national/moon-umental-sydney-set-for-brightest-yuletide-orb-in-239-years-20261222-p61o5z.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.7586%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_79/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/10b5715753a8106a55e65826056ddcc60a369c7d"
-    },
-    {
-      "author": "Jamie Freestone, Rebecca Peppiatt",
-      "content": "Footage posted to social media showed a 25-year-old man being approached by a group of teens outside Red Rooster in Falcon in August.",
-      "description": "Footage posted to social media showed a 25-year-old man being approached by a group of teens outside Red Rooster in Falcon in August.",
-      "publishedAt": "2026-12-22T08:26:35Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Teenager sentenced over Mandurah rock attack that left man seizing in car park",
-      "url": "https://www.smh.com.au/national/western-australia/teenager-sentenced-over-mandurah-rock-attack-that-left-man-seizing-in-car-park-20261222-p61ob6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/b300c691d4329eba878820a17a35c2c3c29da1d18837fb6e9bb74bb80ee0b558"
-    },
-    {
-      "author": "Alexander Darling, James Costa",
-      "content": "Victoria’s temparatures are expected to drop on Wednesday as a cool change sweeps across the state bringing as much as 45 milimetres of rain.",
-      "description": "Victoria’s temparatures are expected to drop on Wednesday as a cool change sweeps across the state bringing as much as 45 milimetres of rain.",
-      "publishedAt": "2026-12-22T08:13:14Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Residents flee out-of-control fire in Victoria’s west after state swelters through near-40-degree day",
-      "url": "https://www.smh.com.au/national/victoria/temperatures-nears-40-degrees-as-fires-rage-outside-ballarat-and-on-melbourne-s-western-fringe-20261222-p61oah.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_0.596%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/c3bcaacee9757942ecbf1f99f2c1fe86f2c9b142"
-    },
-    {
-      "author": "James Hall",
-      "content": "Fearing for their safety, staff at Matthew Pullen’s multicultural workplace were said to be appalled to learn of his alleged links to a neo-Nazi group.",
-      "description": "Fearing for their safety, staff at Matthew Pullen’s multicultural workplace were said to be appalled to learn of his alleged links to a neo-Nazi group.",
-      "publishedAt": "2026-12-22T08:09:14Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "Queensland Rail employee excluded from work amid probe into neo-Nazi links",
-      "url": "https://www.smh.com.au/national/queensland/queensland-rail-employee-excluded-from-work-amid-probe-into-neo-nazi-links-20261222-p61oae.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-      "urlToImage": "https://static.ffx.io/images/$zoom_2.25212739848282%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_50%2C$y_66/t_crop_custom/q_86%2Cf_auto/250bb21d2399a683a635b2eff52bfd68dc0d8117"
     }
   ],
   "status": "ok",

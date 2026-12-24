@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
+      "description": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
+      "publishedAt": "2026-12-24T21:00:00Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "BBC Inside Science",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
+    },
+    {
+      "author": null,
+      "content": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "publishedAt": "2026-12-24T20:54:43Z",
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
+    },
+    {
       "author": "Ian Sample Science editor",
       "content": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found most provided safe medical advice when first prompted, but backtracked to more dangerous positions if users resisted the recommendations as conversations went on. Continue reading...",
       "description": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found most provided safe medical advice when first prompted, but backtracked to more dangerous positions if users resisted the recommendations as conversations went on. Continue reading...",
@@ -1146,19 +1172,6 @@
     },
     {
       "author": null,
-      "content": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
-      "description": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
-      "publishedAt": "2026-12-17T21:00:00Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "BBC Inside Science",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
-    },
-    {
-      "author": null,
       "content": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "publishedAt": "2026-12-17T16:38:34Z",
@@ -1341,19 +1354,6 @@
     },
     {
       "author": null,
-      "content": "One of the greatest problems in the history of mathematics has been solved by AI.",
-      "description": "One of the greatest problems in the history of mathematics has been solved by AI.",
-      "publishedAt": "2026-11-26T21:00:00Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "BBC Inside Science",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
-    },
-    {
-      "author": null,
       "content": "The crash was \"like something out of a disaster movie\", the BBC's science editor Rebecca Morelle says.",
       "description": "The crash was \"like something out of a disaster movie\", the BBC's science editor Rebecca Morelle says.",
       "publishedAt": "2026-11-25T20:11:46Z",
@@ -1434,7 +1434,7 @@
   "articles_count": 110,
   "category": "science",
   "country": "gb",
-  "fetched_at": "2026-12-24T20:18:51.814542Z",
+  "fetched_at": "2026-12-24T21:18:52.478354Z",
   "providers": [
     "rss"
   ],
