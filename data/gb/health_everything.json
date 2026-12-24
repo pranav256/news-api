@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Ian Sample Science editor",
+      "content": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found most provided safe medical advice when first prompted, but backtracked to more dangerous positions if users resisted the recommendations as conversations went on. Continue reading...",
+      "description": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and others found most provided safe medical advice when first prompted, but backtracked to more dangerous positions if users resisted the recommendations as conversations went on. Continue reading...",
+      "publishedAt": "2026-12-24T19:00:31Z",
+      "source": {
+        "id": "the-guardian",
+        "name": "The Guardian"
+      },
+      "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "urlToImage": "https://i.guim.co.uk/img/media/16a4dc1f9dbe3c665e44e1c4f3cfd03fbd5517f5/2684_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=0befea364fe8c36c1699dc9ea5ad2083"
+    },
+    {
       "author": null,
       "content": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
       "description": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
@@ -1081,19 +1094,6 @@
     },
     {
       "author": null,
-      "content": "The 58-year-old comedian says he is \"embracing life\" following his successful cancer treatment in Cardiff.",
-      "description": "The 58-year-old comedian says he is \"embracing life\" following his successful cancer treatment in Cardiff.",
-      "publishedAt": "2026-12-17T18:31:52Z",
-      "source": {
-        "id": "bbc-news",
-        "name": "BBC News"
-      },
-      "title": "Comedian Rhod Gilbert paid off my overdraft, says BBC's Elis James",
-      "url": "https://www.bbc.co.uk/news/articles/c8e3969k2r59o?at_medium=RSS&at_campaign=rss",
-      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7be/live/03dd0170-fa4c-11f1-b462-6bbda1ac84cb.png"
-    },
-    {
-      "author": null,
       "content": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
       "description": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
       "publishedAt": "2026-12-17T13:38:04Z",
@@ -1499,7 +1499,7 @@
   "articles_count": 115,
   "category": "health",
   "country": "gb",
-  "fetched_at": "2026-12-24T18:18:44.045711Z",
+  "fetched_at": "2026-12-24T19:18:32.866034Z",
   "providers": [
     "rss"
   ],

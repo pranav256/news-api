@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Stuart A. Thompson and Grace Kay",
+      "content": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "description": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "publishedAt": "2026-12-24T19:09:46Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png"
+    },
+    {
       "author": "Christopher Cox",
       "content": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
       "description": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
@@ -859,19 +872,6 @@
       "urlToImage": "https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg"
     },
     {
-      "author": "Boone Ashworth",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-21T11:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-      "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-      "urlToImage": "https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg"
-    },
-    {
       "author": "Caroline Haskins",
       "content": null,
       "description": null,
@@ -909,6 +909,19 @@
       "title": "Why People Hate Data Centers This Time Around",
       "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "urlToImage": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg"
+    },
+    {
+      "author": "Boone Ashworth",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+      "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+      "urlToImage": "https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg"
     },
     {
       "author": "Dan Goodin, Ars Technica",
@@ -1715,47 +1728,8 @@
       "title": "Congress Sends Bill Banning Chinese Cars to Trump",
       "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
       "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Aarian Marshall",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-17T19:02:36Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-      "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
-      "urlToImage": "https://media.wired.com/photos/6b241f438cfbc2d116caae03/master/pass/GettyImages-2189879262.jpg"
-    },
-    {
-      "author": "Joel Khalili",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-17T18:42:51Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "urlToImage": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg"
-    },
-    {
-      "author": "Shannon Bond",
-      "content": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-      "description": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-      "publishedAt": "2026-12-17T18:25:13Z",
-      "source": {
-        "id": "npr",
-        "name": "NPR"
-      },
-      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-      "urlToImage": null
     }
   ],
   "status": "ok",
-  "totalResults": 135
+  "totalResults": 133
 }
