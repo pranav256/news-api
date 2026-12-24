@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Orlando Mayorquín and Thomas Fuller",
+      "content": "Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.",
+      "description": "Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.",
+      "publishedAt": "2026-12-24T02:34:30Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
+      "url": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/23/multimedia/23nat-eastwood-carmel-01-fkhc/23nat-eastwood-carmel-01-fkhc-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Farah Stockman",
       "content": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
       "description": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
@@ -638,19 +651,6 @@
       "urlToImage": null
     },
     {
-      "author": "Cory Turner",
-      "content": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-      "description": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-      "publishedAt": "2026-12-23T10:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "Trump upended education in America. What can a new Congress do about it?",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-      "urlToImage": null
-    },
-    {
       "author": "Hansi Lo Wang",
       "content": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
       "description": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
@@ -661,6 +661,19 @@
       },
       "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+      "urlToImage": null
+    },
+    {
+      "author": "Cory Turner",
+      "content": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
+      "description": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
+      "publishedAt": "2026-12-23T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "Trump upended education in America. What can a new Congress do about it?",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
       "urlToImage": null
     },
     {
@@ -5318,10 +5331,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 409,
+  "articles_count": 410,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-24T02:18:40.114841Z",
+  "fetched_at": "2026-12-24T03:18:54.947851Z",
   "providers": [
     "rss"
   ],

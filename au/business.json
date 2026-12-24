@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "author": null,
+      "content": "Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.",
+      "description": "Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.",
+      "publishedAt": "2026-12-24T03:13:01Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
+      "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
+      "urlToImage": null
+    },
+    {
+      "author": "Andrew Chounding",
+      "content": "West Arthur Wind Farm set to be one of WA's most significant when completed.",
+      "description": "West Arthur Wind Farm set to be one of WA's most significant when completed.",
+      "publishedAt": "2026-12-24T02:48:54Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Farmers confident hosting $2b wind energy project will help their properties",
+      "url": "https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054",
+      "urlToImage": null
+    },
+    {
+      "author": "Stephen Bartholomeusz",
+      "content": "With America’s inflation high and cracks appearing in the AI boom, the last thing Donald Trump needs heading into 2027 is a new trade confrontation with China. He may not have a choice.",
+      "description": "With America’s inflation high and cracks appearing in the AI boom, the last thing Donald Trump needs heading into 2027 is a new trade confrontation with China. He may not have a choice.",
+      "publishedAt": "2026-12-24T02:44:43Z",
+      "source": {
+        "id": "the-sydney-morning-herald",
+        "name": "The Sydney Morning Herald"
+      },
+      "title": "Trump’s trade war is about to boomerang as new clash with China looms",
+      "url": "https://www.smh.com.au/business/the-economy/trump-s-trade-war-is-about-to-boomerang-as-new-clash-with-china-looms-20261224-p61olx.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "urlToImage": "https://static.ffx.io/images/$zoom_0.2111%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_126%2C$y_0/t_crop_custom/q_86%2Cf_auto/ba4e6b2d74013745e811385dc1afb1d89b20ad4d"
+    },
+    {
       "author": "Lauren Bohane, Michael Condon, Emma Field, and Selina Green",
       "content": "The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.",
       "description": "The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.",
@@ -22,7 +61,7 @@
         "id": "abc-news-australia",
         "name": "ABC News Australia"
       },
-      "title": "US says trade truce with China extended for six months",
+      "title": "US says trade truce with China extended, but Beijing is silent",
       "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
       "urlToImage": null
     },
@@ -664,19 +703,6 @@
       "urlToImage": null
     },
     {
-      "author": null,
-      "content": "Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.",
-      "description": "Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.",
-      "publishedAt": "2026-12-22T18:00:00Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Australians risk disease and death due to cooling costs in extreme heat",
-      "url": "https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098",
-      "urlToImage": null
-    },
-    {
       "author": "Toni Ambrogetti",
       "content": "Adam Gleeson and Kathryn O’Grady promised unbeatable returns. Instead, they spent investors’ money on a luxury horse estate, entertainment and travel.",
       "description": "Adam Gleeson and Kathryn O’Grady promised unbeatable returns. Instead, they spent investors’ money on a luxury horse estate, entertainment and travel.",
@@ -688,6 +714,19 @@
       "title": "‘They destroyed our future’: The glamorous couple behind a $1 million scam",
       "url": "https://www.smh.com.au/business/consumer-affairs/they-destroyed-our-future-the-glamorous-couple-behind-a-1-million-scam-20261223-p61l4z.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/q_86%2Cf_auto/f56c93d13434f3f0aed0edddbb14fd2d1b93abc1"
+    },
+    {
+      "author": null,
+      "content": "Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.",
+      "description": "Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "source": {
+        "id": "abc-news-australia",
+        "name": "ABC News Australia"
+      },
+      "title": "Australians risk disease and death due to cooling costs in extreme heat",
+      "url": "https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098",
+      "urlToImage": null
     },
     {
       "author": "Sarah Butler",
@@ -3249,45 +3288,6 @@
       "title": "Auric unveils $441M earnings blueprint for WA gold hub",
       "url": "https://www.smh.com.au/business/companies/auric-unveils-441m-earnings-blueprint-for-wa-gold-hub-20261217-p61nbc.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "urlToImage": "https://static.ffx.io/images/$zoom_0.7354%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_95/t_crop_custom/q_86%2Cf_auto/7d76103c83a6579908315fc6b380cff82481a1c4080dc9bd318198ccf8e4e846"
-    },
-    {
-      "author": "Brooke Tindall and Madeline Grace",
-      "content": "East coast prawn trawlers have had a challenging year with mixed catch rates and high fuel prices, but demand remains high despite the Christmas favourite fetching a premium.",
-      "description": "East coast prawn trawlers have had a challenging year with mixed catch rates and high fuel prices, but demand remains high despite the Christmas favourite fetching a premium.",
-      "publishedAt": "2026-12-17T03:11:58Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Prawn prices rise as trawlers face challenging year",
-      "url": "https://www.abc.net.au/news/2026-12-17/christmas-seafood-demand-strong-despite-price-hikes/107505056",
-      "urlToImage": null
-    },
-    {
-      "author": "Andrew Todd",
-      "content": "Broken Hill Gold has confirmed significant gold from the first assays at its Icebreaker discovery in SA, hitting an 83.7m intercept at 0.8 g/t gold, with copper assays pending.",
-      "description": "Broken Hill Gold has confirmed significant gold from the first assays at its Icebreaker discovery in SA, hitting an 83.7m intercept at 0.8 g/t gold, with copper assays pending.",
-      "publishedAt": "2026-12-17T03:04:15Z",
-      "source": {
-        "id": "the-sydney-morning-herald",
-        "name": "The Sydney Morning Herald"
-      },
-      "title": "84m gold hit in SA hints at copper-gold giant for Broken Hill",
-      "url": "https://www.smh.com.au/business/companies/84m-gold-hit-in-sa-hints-at-copper-gold-giant-for-broken-hill-20261217-p61nb2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "urlToImage": "https://static.ffx.io/images/$zoom_1.0579420579420578%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_156/t_crop_custom/q_86%2Cf_auto/9546ec27ad8bae128c9a0eb8bc4fb3ebd11d22dd84352521b4f661d0ff9b4fe6"
-    },
-    {
-      "author": "Madeleine Rojahn",
-      "content": "The owners of Canberra apartment complexes have been blocked from accessing bank accounts after a major strata manager collapsed, leaving them unable to pay gardeners, cleaners and other subcontractors.",
-      "description": "The owners of Canberra apartment complexes have been blocked from accessing bank accounts after a major strata manager collapsed, leaving them unable to pay gardeners, cleaners and other subcontractors.",
-      "publishedAt": "2026-12-17T02:39:45Z",
-      "source": {
-        "id": "abc-news-australia",
-        "name": "ABC News Australia"
-      },
-      "title": "Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access",
-      "url": "https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988",
-      "urlToImage": null
     },
     {
       "author": "Greg Jericho",
