@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Michael S. Rosenwald",
+      "content": "He accrued more than 130 patents and won nearly every major award in chemistry — except the Nobel Prize, which upset his colleagues. His attitude: “Who cares?”",
+      "description": "He accrued more than 130 patents and won nearly every major award in chemistry — except the Nobel Prize, which upset his colleagues. His attitude: “Who cares?”",
+      "publishedAt": "2026-12-25T19:18:27Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "George M. Whitesides Has Died. He Treated Chemistry as Creative Play.",
+      "url": "https://www.nytimes.com/2026/12/25/science/george-whitesides-dead.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/24/multimedia/24obit-whitesides-kctj/24obit-whitesides-kctj-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Jonathan Lambert",
       "content": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
       "description": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
@@ -340,19 +353,6 @@
     },
     {
       "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
-      "content": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
-      "description": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
-      "publishedAt": "2026-12-18T15:35:07Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
-      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg"
-    },
-    {
-      "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
       "content": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
       "description": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
       "publishedAt": "2026-12-18T10:03:13Z",
@@ -433,7 +433,7 @@
   "articles_count": 33,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-25T19:18:58.904032Z",
+  "fetched_at": "2026-12-25T20:18:44.617392Z",
   "providers": [
     "rss"
   ],
