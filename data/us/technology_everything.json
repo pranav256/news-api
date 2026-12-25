@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "David Nield",
+      "content": null,
+      "description": null,
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "urlToImage": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg"
+    },
+    {
+      "author": "Sarah Bahr",
+      "content": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+      "description": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+      "publishedAt": "2026-12-25T11:58:54Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+      "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "urlToImage": null
+    },
+    {
       "author": "John Brandon",
       "content": null,
       "description": null,
@@ -64,19 +90,6 @@
       "title": "Everything to Look for When Buying a New Laptop Right Now",
       "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
       "urlToImage": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG"
-    },
-    {
-      "author": "Sarah Bahr",
-      "content": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
-      "description": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
-      "publishedAt": "2026-12-25T10:00:17Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-      "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-      "urlToImage": null
     },
     {
       "author": "Javier Carbajal",
@@ -1418,58 +1431,6 @@
       "urlToImage": null
     },
     {
-      "author": "Miles Klee",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "urlToImage": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/master/pass/Duolingo-Mass-Exodus-Business.jpg"
-    },
-    {
-      "author": "Rob Copeland",
-      "content": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-      "description": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-      "publishedAt": "2026-12-18T11:54:02Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg"
-    },
-    {
-      "author": "Rhett Allain",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-18T11:30:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-      "urlToImage": "https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg"
-    },
-    {
-      "author": "Kat Merck",
-      "content": null,
-      "description": null,
-      "publishedAt": "2026-12-18T11:30:00Z",
-      "source": {
-        "id": "wired",
-        "name": "Wired"
-      },
-      "title": "The Best Internet and Cell Phone Bundles (2026)",
-      "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-      "urlToImage": "https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg"
-    },
-    {
       "author": "Max Read, Erin Griffith, Whitney Jones, Sawyer Roque, Hayden Fralin, Brendan Klinkenberg, Katie McMurran, Dan Powell, Elisheba Ittoop, Rowan Niemisto and Diane Wong",
       "content": "“This time last year, the Riemann theorem was merely a hypothesis.”",
       "description": "“This time last year, the Riemann theorem was merely a hypothesis.”",
@@ -1496,10 +1457,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 115,
+  "articles_count": 112,
   "category": "technology",
   "country": "us",
-  "fetched_at": "2026-12-25T11:18:58.884931Z",
+  "fetched_at": "2026-12-25T12:19:07.243633Z",
   "providers": [
     "rss"
   ],
