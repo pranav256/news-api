@@ -1,53 +1,45 @@
 {
-  "errors": [
-    "in/general Indian Express: HTTP status client error (403 Forbidden) for url (https://indianexpress.com/section/india/feed/)",
-    "in/business Indian Express: HTTP status client error (403 Forbidden) for url (https://indianexpress.com/section/business/feed/)",
-    "in/health Indian Express: HTTP status client error (403 Forbidden) for url (https://indianexpress.com/section/lifestyle/health/feed/)",
-    "in/science Indian Express: HTTP status client error (403 Forbidden) for url (https://indianexpress.com/section/technology/science/feed/)",
-    "in/sports Indian Express: HTTP status client error (403 Forbidden) for url (https://indianexpress.com/section/sports/feed/)",
-    "in/technology Indian Express: HTTP status client error (403 Forbidden) for url (https://indianexpress.com/section/technology/feed/)",
-    "in/entertainment Indian Express: HTTP status client error (403 Forbidden) for url (https://indianexpress.com/section/entertainment/feed/)"
-  ],
+  "errors": [],
   "feeds": [
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "general",
       "country": "in",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
       "status": "updated"
     },
     {
-      "articles_count": 268,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "articles_count": 433,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "business",
       "country": "in",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
       "status": "updated"
     },
     {
-      "articles_count": 178,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "articles_count": 348,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "health",
       "country": "in",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
       "status": "updated"
     },
     {
-      "articles_count": 61,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "articles_count": 261,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "science",
       "country": "in",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -55,21 +47,21 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "sports",
       "country": "in",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
       "status": "updated"
     },
     {
-      "articles_count": 264,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "articles_count": 431,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "technology",
       "country": "in",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -77,10 +69,10 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "entertainment",
       "country": "in",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -88,10 +80,10 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "all",
       "country": "in",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "combined"
       ],
@@ -99,10 +91,10 @@
     },
     {
       "articles_count": 393,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "general",
       "country": "us",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -110,10 +102,10 @@
     },
     {
       "articles_count": 96,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "business",
       "country": "us",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -121,10 +113,10 @@
     },
     {
       "articles_count": 40,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "health",
       "country": "us",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -132,10 +124,10 @@
     },
     {
       "articles_count": 32,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "science",
       "country": "us",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -143,10 +135,10 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "sports",
       "country": "us",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -154,98 +146,10 @@
     },
     {
       "articles_count": 119,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "technology",
       "country": "us",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
-      "providers": [
-        "rss"
-      ],
-      "status": "updated"
-    },
-    {
-      "articles_count": 148,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
-      "category": "entertainment",
-      "country": "us",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
-      "providers": [
-        "rss"
-      ],
-      "status": "updated"
-    },
-    {
-      "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
-      "category": "all",
-      "country": "us",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
-      "providers": [
-        "combined"
-      ],
-      "status": "updated"
-    },
-    {
-      "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
-      "category": "general",
-      "country": "gb",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
-      "providers": [
-        "rss"
-      ],
-      "status": "updated"
-    },
-    {
-      "articles_count": 125,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
-      "category": "business",
-      "country": "gb",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
-      "providers": [
-        "rss"
-      ],
-      "status": "updated"
-    },
-    {
-      "articles_count": 112,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
-      "category": "health",
-      "country": "gb",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
-      "providers": [
-        "rss"
-      ],
-      "status": "updated"
-    },
-    {
-      "articles_count": 113,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
-      "category": "science",
-      "country": "gb",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
-      "providers": [
-        "rss"
-      ],
-      "status": "updated"
-    },
-    {
-      "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
-      "category": "sports",
-      "country": "gb",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
-      "providers": [
-        "rss"
-      ],
-      "status": "updated"
-    },
-    {
-      "articles_count": 91,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
-      "category": "technology",
-      "country": "gb",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -253,10 +157,10 @@
     },
     {
       "articles_count": 147,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "entertainment",
-      "country": "gb",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "country": "us",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -264,10 +168,98 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
+      "category": "all",
+      "country": "us",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
+      "providers": [
+        "combined"
+      ],
+      "status": "updated"
+    },
+    {
+      "articles_count": 500,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
+      "category": "general",
+      "country": "gb",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
+      "providers": [
+        "rss"
+      ],
+      "status": "updated"
+    },
+    {
+      "articles_count": 123,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
+      "category": "business",
+      "country": "gb",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
+      "providers": [
+        "rss"
+      ],
+      "status": "updated"
+    },
+    {
+      "articles_count": 111,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
+      "category": "health",
+      "country": "gb",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
+      "providers": [
+        "rss"
+      ],
+      "status": "updated"
+    },
+    {
+      "articles_count": 113,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
+      "category": "science",
+      "country": "gb",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
+      "providers": [
+        "rss"
+      ],
+      "status": "updated"
+    },
+    {
+      "articles_count": 500,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
+      "category": "sports",
+      "country": "gb",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
+      "providers": [
+        "rss"
+      ],
+      "status": "updated"
+    },
+    {
+      "articles_count": 90,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
+      "category": "technology",
+      "country": "gb",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
+      "providers": [
+        "rss"
+      ],
+      "status": "updated"
+    },
+    {
+      "articles_count": 146,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
+      "category": "entertainment",
+      "country": "gb",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
+      "providers": [
+        "rss"
+      ],
+      "status": "updated"
+    },
+    {
+      "articles_count": 500,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "all",
       "country": "gb",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "combined"
       ],
@@ -275,21 +267,21 @@
     },
     {
       "articles_count": 319,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "general",
       "country": "ca",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
       "status": "updated"
     },
     {
-      "articles_count": 152,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "articles_count": 148,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "business",
       "country": "ca",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -297,10 +289,10 @@
     },
     {
       "articles_count": 68,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "health",
       "country": "ca",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss",
         "publisher_listing"
@@ -309,10 +301,10 @@
     },
     {
       "articles_count": 35,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "science",
       "country": "ca",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -320,10 +312,10 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "sports",
       "country": "ca",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -331,10 +323,10 @@
     },
     {
       "articles_count": 62,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "technology",
       "country": "ca",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -342,10 +334,10 @@
     },
     {
       "articles_count": 40,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "entertainment",
       "country": "ca",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -353,10 +345,10 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "all",
       "country": "ca",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "combined"
       ],
@@ -364,10 +356,10 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "general",
       "country": "au",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -375,10 +367,10 @@
     },
     {
       "articles_count": 235,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "business",
       "country": "au",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -386,10 +378,10 @@
     },
     {
       "articles_count": 63,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "health",
       "country": "au",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -397,10 +389,10 @@
     },
     {
       "articles_count": 50,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "science",
       "country": "au",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -408,10 +400,10 @@
     },
     {
       "articles_count": 349,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "sports",
       "country": "au",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -419,21 +411,21 @@
     },
     {
       "articles_count": 135,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "technology",
       "country": "au",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
       "status": "updated"
     },
     {
-      "articles_count": 133,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "articles_count": 130,
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "entertainment",
       "country": "au",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "rss"
       ],
@@ -441,10 +433,10 @@
     },
     {
       "articles_count": 500,
-      "attempted_at": "2026-12-25T01:19:02.605802Z",
+      "attempted_at": "2026-12-25T02:19:04.813728Z",
       "category": "all",
       "country": "au",
-      "last_successful_refresh": "2026-12-25T01:19:02.605802Z",
+      "last_successful_refresh": "2026-12-25T02:19:04.813728Z",
       "providers": [
         "combined"
       ],
@@ -570,14 +562,14 @@
     "data/au/technology_everything.json",
     "data/au/entertainment_everything.json"
   ],
-  "generated_at": "2026-12-25T01:19:11.598772Z",
+  "generated_at": "2026-12-25T02:19:13.447471Z",
   "listing_pages_attempted": 1,
   "listing_pages_failed": 0,
   "listing_pages_succeeded": 1,
   "rss_feeds_attempted": 86,
-  "rss_feeds_failed": 7,
-  "rss_feeds_succeeded": 79,
-  "run_started_at": "2026-12-25T01:19:02.605802Z",
+  "rss_feeds_failed": 0,
+  "rss_feeds_succeeded": 86,
+  "run_started_at": "2026-12-25T02:19:04.813728Z",
   "schema_version": 1,
-  "status": "partial"
+  "status": "ok"
 }
