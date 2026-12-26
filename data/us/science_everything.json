@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Awais Aftab",
+      "content": "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.",
+      "description": "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.",
+      "publishedAt": "2026-12-26T10:00:34Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Can Diet Weaken, or Strengthen, Mental Health?",
+      "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/29/science/22SCI-Aftab-Metabolism/22SCI-Aftab-Metabolism-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Ari Daniel",
       "content": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
       "description": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
@@ -352,19 +365,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
-      "content": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
-      "description": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
-      "publishedAt": "2026-12-18T10:03:13Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
-      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/00cli-colossal-takeaways-02-cgjh/00cli-colossal-takeaways-02-cgjh-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Jordan-Marie Smith",
       "content": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
       "description": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
@@ -420,7 +420,7 @@
   "articles_count": 32,
   "category": "science",
   "country": "us",
-  "fetched_at": "2026-12-26T09:18:58.709584Z",
+  "fetched_at": "2026-12-26T10:19:18.412016Z",
   "providers": [
     "rss"
   ],
