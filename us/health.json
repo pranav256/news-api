@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "author": "The Associated Press",
+      "content": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "description": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "publishedAt": "2026-12-27T19:07:38Z",
+      "source": {
+        "id": "npr",
+        "name": "NPR"
+      },
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "urlToImage": null
+    },
+    {
+      "author": "Reed Abelson and Tara Siegel Bernard",
+      "content": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+      "description": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+      "publishedAt": "2026-12-27T18:52:02Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg"
+    },
+    {
       "author": "Eric Boodman and Adam Sella",
       "content": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
       "description": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
@@ -248,19 +274,6 @@
       "urlToImage": null
     },
     {
-      "author": "Reed Abelson and Tara Siegel Bernard",
-      "content": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-      "description": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-      "publishedAt": "2026-12-22T19:28:12Z",
-      "source": {
-        "id": "the-new-york-times",
-        "name": "The New York Times"
-      },
-      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-      "urlToImage": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg"
-    },
-    {
       "author": "Apoorva Mandavilli",
       "content": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.",
       "description": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.",
@@ -496,5 +509,5 @@
     }
   ],
   "status": "ok",
-  "totalResults": 38
+  "totalResults": 39
 }
