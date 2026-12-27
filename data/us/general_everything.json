@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "author": "Steven Rattner",
+      "content": "The year’s biggest political and economic trends.",
+      "description": "The year’s biggest political and economic trends.",
+      "publishedAt": "2026-12-27T06:00:11Z",
+      "source": {
+        "id": "the-new-york-times",
+        "name": "The New York Times"
+      },
+      "title": "The Year 2026, in 10 Charts",
+      "url": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
+      "urlToImage": "https://static01.nyt.com/images/2026/12/27/opinion/27rattner-still/27rattner-still-mediumSquareAt3X-v4.png"
+    },
+    {
       "author": "Andrew Higgins",
       "content": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
       "description": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
@@ -378,19 +391,6 @@
       "urlToImage": "https://static01.nyt.com/images/2026/12/23/multimedia/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv-mediumSquareAt3X.jpg"
     },
     {
-      "author": "Katherine Hafner",
-      "content": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
-      "description": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
-      "publishedAt": "2026-12-26T10:00:00Z",
-      "source": {
-        "id": "npr-news",
-        "name": "NPR News"
-      },
-      "title": "How one family went from auto shop owners to environmental campaigners",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-      "urlToImage": null
-    },
-    {
       "author": "Danielle Kurtzleben",
       "content": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
       "description": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
@@ -401,6 +401,19 @@
       },
       "title": "Ahead of 2028, Vance navigates the VP trap",
       "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "urlToImage": null
+    },
+    {
+      "author": "Katherine Hafner",
+      "content": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+      "description": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+      "publishedAt": "2026-12-26T10:00:00Z",
+      "source": {
+        "id": "npr-news",
+        "name": "NPR News"
+      },
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
       "urlToImage": null
     },
     {
@@ -4655,10 +4668,10 @@
       "urlToImage": null
     }
   ],
-  "articles_count": 358,
+  "articles_count": 359,
   "category": "general",
   "country": "us",
-  "fetched_at": "2026-12-27T05:18:57.906922Z",
+  "fetched_at": "2026-12-27T06:18:36.695896Z",
   "providers": [
     "rss"
   ],
